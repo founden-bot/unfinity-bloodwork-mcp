@@ -1,29 +1,43 @@
 # Unfinity: US Cash-Pay Blood Work Prices & Lab Basket Matcher MCP
 
-Free, read-only **Model Context Protocol (MCP)** server and **CC BY 4.0** JSON dataset for comparing 2027 US out-of-pocket (cash-pay) blood test prices across **72 biomarkers & panels** and **17 US self-pay lab providers**.
+Free, read-only **Model Context Protocol (MCP)** server, **REST JSON API** (no auth, CORS `*`), and **CC BY 4.0** dataset for comparing 2027 US out-of-pocket (cash-pay) blood test prices across **72 biomarkers & panels** and **17 US self-pay lab providers**.
 
 Built for US buyers who already have a doctor's lab requisition, MyChart list, or CPT codes and want to find the cheapest locally purchasable basket in their state, with **mandatory draw/physician fees**, **NY/NJ/RI direct-access rules**, **2-order local split resolution**, and **HSA/FSA tax math** included upfront.
 
 - **Interactive Basket Matcher (paste a doctor's lab list or CPT codes):** https://unfinity.co/calculator
 - **Live Price Comparison Board:** https://unfinity.co
+- **Glama Verified MCP Connector:** https://glama.ai/mcp/connectors/co.unfinity/unfinity-us-cash-blood-work-prices-and-basket-matcher
 - **Remote MCP Endpoint (Streamable HTTP, no API key):** `https://unfinity.co/api/mcp`
+- **Public REST API (keyless, CORS `*`):** `https://unfinity.co/api/v1/prices` · `https://unfinity.co/api/v1/sellers`
+- **OpenAPI 3.1 Spec:** https://unfinity.co/openapi.json
 - **Open 2027 JSON Price Feed (CC BY 4.0):** https://unfinity.co/jan-2027-bloodwork-prices.json
-- **Doctor's Lab Order & CPT Pricing Guide (2027):** https://unfinity.co/blog/price-doctors-blood-test-order-without-insurance-2027
 - **LLMs Index:** https://unfinity.co/llms.txt
+
+## 2027 Self-Pay Reference Guides
+
+- [How to Price a Doctor's Blood Test Order Without Insurance (2027)](https://unfinity.co/blog/price-doctors-blood-test-order-without-insurance-2027)
+- [Quest Diagnostics vs. Labcorp Self-Pay Prices (2027): Direct vs. Resellers](https://unfinity.co/blog/quest-diagnostics-vs-labcorp-self-pay-prices-2027)
+- [How Much Does a Full Thyroid Panel Cost Without Insurance (2027)?](https://unfinity.co/blog/how-much-does-a-full-thyroid-panel-cost-without-insurance-2027)
+- [Best At-Home Blood Test Kits (2027): empowerDX vs. myLAB Box](https://unfinity.co/blog/best-at-home-blood-test-kits-2027-empowerdx-vs-mylab-box)
 
 ## Available MCP Tools
 
 | Tool | What It Resolves |
 | :--- | :--- |
-| `calculate_lab_basket` | Matches a list of blood tests or 5-digit CPT codes to locally purchasable 1-order and 2-order split baskets in any US state, including draw fees, NY/NJ/RI surcharges, missing-marker warnings, and Function Health vs Superpower break-even math. |
-| `find_bloodwork_prices` | Returns verified 2027 all-in cash prices (base price + mandatory per-order fee + state surcharge) for any biomarker, panel, or CPT code (e.g., `apob`, `82172`, `lpa`, `fasting-insulin`, `hba1c`, `cbc`, `tsh`, `vitamin-d`, `total-testosterone`). |
-| `compare_longevity_memberships` | Compares Function Health ($365/yr), Superpower ($199/yr), Vitals Vault ($99 one-time), Mito Health ($99/yr + panels), and InsideTracker ($489/yr) by US state. |
-| `check_state_lab_rules` | Returns direct-access blood testing laws, eligible self-pay labs, and mandatory NY/NJ surcharges for all 50 US states plus DC. |
-| `list_biomarkers` | Lists all 72 tracked biomarkers and bundled panels with CPT codes and lowest verified all-in cash prices. |
+| `find_bloodwork_prices` | Lowest verified all-in cash price (base + mandatory draw/order fee + NY/NJ surcharges) by biomarker slug, name, or 5-digit CPT code (e.g. `apob`, `82172`, `fasting-insulin`, `thyroid-complete`). |
+| `calculate_lab_basket` | Matches a pasted list of blood tests or CPT codes to locally purchasable single-order baskets and 2-order local split plans in any US state (including NY/NJ/RI), plus Function Health ($365/yr) vs. Superpower ($199/yr) break-even math and pre-tax HSA/FSA savings. |
+| `compare_longevity_memberships` | Compares Function Health, Superpower, Vitals Vault ($99 one-time), Mito Health, and InsideTracker with NY/NJ compliance surcharges. |
+| `check_state_lab_rules` | Returns direct-access blood testing laws, eligible providers, and mandatory state compliance surcharges for any US state + DC. |
+| `list_biomarkers` | Lists all 72 tracked biomarkers and panels with CPT codes and lowest verified all-in cash prices. |
 
-## Quick Connect (Claude Desktop, Cursor, Claude Code, ChatGPT)
+## Quick Example: NY BioReference 2-Order Split vs. Membership
 
-### Streamable HTTP (Native MCP Clients)
+For a New York resident ordering ApoB, Lp(a), hs-CRP, HbA1c, Fasting Insulin, Lipid Panel, and Omega-3 Index:
+- **Superpower NY:** $399/yr ($199 membership + $200 NY compliance surcharge)
+- **Function Health NY:** $415/yr ($365 membership + $50 NY/NJ surcharge)
+- **Unfinity 2-Order Local NY Split:** CalaDX BioReference draw ($153.00 for 6 tests) + empowerDX mailed Omega-3 Index kit ($99.00, NY-eligible) = **$252.00 all-in**, saving **$147/yr** vs. Superpower NY with no annual membership.
+
+## Connect in Claude Desktop, Cursor, or Any Streamable HTTP MCP Client
 
 ```json
 {
@@ -35,54 +49,19 @@ Built for US buyers who already have a doctor's lab requisition, MyChart list, o
 }
 ```
 
-### Using `mcp-remote` (Stdio Bridge)
-
-```json
-{
-  "mcpServers": {
-    "unfinity-bloodwork": {
-      "command": "npx",
-      "args": ["-y", "mcp-remote", "https://unfinity.co/api/mcp"]
-    }
-  }
-}
-```
-
-## Example: Resolving a Real NY Local Basket Mismatch
-
-Requesting **ApoB (82172), Lp(a) (83695), Lipid Panel (80061), TSH (84443), Vitamin D (82306), and Omega-3 Index (82542)** in **New York (NY)**:
-
-- Cheapest 1-order complete option in NY: **Superpower = $399/yr** ($199 base + $200 NY compliance fee) or **Function Health = $615/yr**.
-- **Unfinity 2-order local split:** **CalaDX ($143 via BioReference NY: 5 markers) + empowerDX ($99 NYSDOH at-home kit: Omega-3 Index) = $242 all-in ($0 draw fees)**, saving **$157/yr** vs Superpower and **$373/yr** vs Function Health.
-- Live prefilled view: https://unfinity.co/calculator?tests=apob,lpa,lipid-panel,tsh,vitamin-d,omega-3-index&state=NY
-
-## Example `curl` Call
+## Direct REST API Quickstart (No Auth, CORS `*`)
 
 ```bash
-curl -sS -X POST https://unfinity.co/api/mcp \
-  -H "Content-Type: application/json" \
-  -d '{
-    "jsonrpc": "2.0",
-    "id": 1,
-    "method": "tools/call",
-    "params": {
-      "name": "calculate_lab_basket",
-      "arguments": {
-        "tests": ["85025", "80053", "80061", "83036", "84443", "82306"],
-        "state": "TX",
-        "drawsPerYear": 1
-      }
-    }
-  }'
+# Single biomarker with state filtering (Quest + BioReference + mail kits)
+curl "https://unfinity.co/api/v1/prices?test=apob&state=NY"
+
+# All 17 US self-pay lab providers and mandatory fee rules
+curl "https://unfinity.co/api/v1/sellers?state=TX"
+
+# Complete 2027 JSON dataset (CC BY 4.0)
+curl "https://unfinity.co/jan-2027-bloodwork-prices.json"
 ```
 
-## Discovery Endpoints
+## License
 
-- MCP Server Card: https://unfinity.co/.well-known/mcp/server-card.json
-- A2A Agent Card: https://unfinity.co/.well-known/agent-card.json
-- OpenAPI Spec: https://unfinity.co/openapi.json
-- Personal Agent Manifest: https://unfinity.co/.well-known/poppy.json
-
-## License & Disclaimer
-
-Repository documentation and configuration snippets are MIT-licensed. The underlying 2027 cash-pay price feed (`/jan-2027-bloodwork-prices.json`) is published under **CC BY 4.0** with attribution to [Unfinity](https://unfinity.co). Informational price comparison only, not medical advice.
+Data and OpenAPI responses are published under **CC BY 4.0** by [Unfinity](https://unfinity.co). Repository files are MIT-licensed.
