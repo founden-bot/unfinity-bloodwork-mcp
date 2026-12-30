@@ -62,6 +62,13 @@ curl "https://unfinity.co/api/v1/sellers?state=TX"
 curl "https://unfinity.co/jan-2027-bloodwork-prices.json"
 ```
 
+
+## Downloadable Open Datasets (CSV, CC BY 4.0)
+
+- [`data/us-cash-bloodwork-prices-2027.csv`](data/us-cash-bloodwork-prices-2027.csv) (403 verified biomarker x provider cash quotes with CPT codes, mandatory draw/physician fees, and NY/NJ BioReference rates)
+- [`data/us-lab-providers-2027.csv`](data/us-lab-providers-2027.csv) (18 US self-pay lab providers, networks, per-order fees, HSA/FSA status, and state exclusions)
+- [`data/us-state-lab-rules-2027.csv`](data/us-state-lab-rules-2027.csv) (51 US states + DC direct-access lab testing rules and NY/NJ compliance surcharges)
+
 ## License
 
 Data and OpenAPI responses are published under **CC BY 4.0** by [Unfinity](https://unfinity.co). Repository files are MIT-licensed.
