@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.unfinity/bloodwork-prices",
+  "title": "Unfinity: US Cash Blood Work Prices & Basket Matcher",
+  "description": "Free read-only MCP server comparing 2027 US cash-pay blood test prices, CPT code lab baskets, mandatory draw fees, and NY/NJ/RI direct-access lab rules across 72 biomarkers and 17 US labs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://unfinity.co/calculator",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://unfinity.co/api/mcp"
+    }
+  ]
+}
