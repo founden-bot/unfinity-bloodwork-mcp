@@ -1,0 +1,56 @@
+cpt_code,test_name,category,cms_clfs_release,cms_medicare_rate_usd,lowest_cash_all_in_tx_usd,lowest_cash_provider_tx,cash_to_medicare_ratio_tx,lowest_cash_all_in_ny_usd,lowest_cash_provider_ny,fasting_recommended,unfinity_cpt_url,cms_source_url,verified_on
+80048,Basic Metabolic Panel (BMP-8),metabolic,CY2026 Q4V1 (26CLABQ4),8.46,10.50,Own Your Labs,1.24,,,yes,https://unfinity.co/cpt/80048,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+80053,Comprehensive Metabolic Panel (CMP-14),metabolic,CY2026 Q4V1 (26CLABQ4),10.56,12.50,Own Your Labs,1.18,23.40,CalaDX,yes,https://unfinity.co/cpt/80053,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+80061,Standard Lipid Panel (Cholesterol),cardiovascular,CY2026 Q4V1 (26CLABQ4),13.39,12.50,Own Your Labs,0.93,18.00,CalaDX,yes,https://unfinity.co/cpt/80061,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+80076,"Liver Function & FIB-4 Panel (ALT, AST, ALP, Bilirubin, GGT)",metabolic,CY2026 Q4V1 (26CLABQ4),8.17,26.00,Marek Diagnostics,3.18,,,yes,https://unfinity.co/cpt/80076,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+81001,Complete Urinalysis (Routine),metabolic,CY2026 Q4V1 (26CLABQ4),3.17,11.50,Own Your Labs,3.63,,,no,https://unfinity.co/cpt/81001,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+82172,Apolipoprotein Blood Test (ApoB / ApoA1),cardiovascular,CY2026 Q4V1 (26CLABQ4),21.09,21.50,Own Your Labs,1.02,31.50,CalaDX,yes,https://unfinity.co/cpt/82172,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+82306,"Vitamin D, 25-Hydroxy (Total D2 & D3)",vitamins-iron,CY2026 Q4V1 (26CLABQ4),29.60,26.10,CalaDX,0.88,49.50,CalaDX,no,https://unfinity.co/cpt/82306,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+82533,Cortisol (Morning Serum),hormones,CY2026 Q4V1 (26CLABQ4),16.30,20.70,CalaDX,1.27,31.50,CalaDX,no,https://unfinity.co/cpt/82533,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+82542,Omega-3 & Omega-6 Fatty Acids Index,cardiovascular,CY2026 Q4V1 (26CLABQ4),24.09,65.00,Marek Diagnostics,2.70,99.00,empowerDX,no,https://unfinity.co/cpt/82542,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+82607,Vitamin B12 (Cobalamin),vitamins-iron,CY2026 Q4V1 (26CLABQ4),15.08,21.00,Own Your Labs,1.39,26.10,CalaDX,no,https://unfinity.co/cpt/82607,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+82610,Cystatin C with eGFR (Kidney Function),metabolic,CY2026 Q4V1 (26CLABQ4),18.52,37.80,CalaDX,2.04,24.30,CalaDX,no,https://unfinity.co/cpt/82610,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+82627,DHEA-Sulfate (DHEA-S),hormones,CY2026 Q4V1 (26CLABQ4),22.23,23.40,CalaDX,1.05,39.60,CalaDX,no,https://unfinity.co/cpt/82627,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+82642,Dihydrotestosterone (DHT),hormones,CY2026 Q4V1 (26CLABQ4),29.28,45.00,CalaDX,1.54,70.20,CalaDX,no,https://unfinity.co/cpt/82642,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+82652,"Calcitriol (1,25-Dihydroxy Active Vitamin D)",vitamins-iron,CY2026 Q4V1 (26CLABQ4),38.50,62.00,Marek Diagnostics,1.61,,,no,https://unfinity.co/cpt/82652,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+82670,Estradiol (E2) & Sensitive LC/MS-MS,hormones,CY2026 Q4V1 (26CLABQ4),27.94,30.00,Marek Diagnostics,1.07,75.60,CalaDX,no,https://unfinity.co/cpt/82670,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+82728,Ferritin (Iron Storage),vitamins-iron,CY2026 Q4V1 (26CLABQ4),13.63,18.80,Own Your Labs,1.38,27.90,CalaDX,no,https://unfinity.co/cpt/82728,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+82746,Folate (Vitamin B9),vitamins-iron,CY2026 Q4V1 (26CLABQ4),14.70,18.90,CalaDX,1.29,26.10,CalaDX,yes,https://unfinity.co/cpt/82746,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+82947,Fasting Blood Glucose,metabolic,CY2026 Q4V1 (26CLABQ4),3.93,9.50,Own Your Labs,2.42,14.40,CalaDX,yes,https://unfinity.co/cpt/82947,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+82977,Gamma-Glutamyl Transferase (GGT),metabolic,CY2026 Q4V1 (26CLABQ4),7.20,11.50,Own Your Labs,1.60,16.20,CalaDX,no,https://unfinity.co/cpt/82977,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+83001,Follicle-Stimulating Hormone (FSH),hormones,CY2026 Q4V1 (26CLABQ4),18.58,18.00,CalaDX,0.97,34.20,CalaDX,no,https://unfinity.co/cpt/83001,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+83002,Luteinizing Hormone (LH),hormones,CY2026 Q4V1 (26CLABQ4),18.52,18.00,CalaDX,0.97,34.20,CalaDX,no,https://unfinity.co/cpt/83002,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+83036,Hemoglobin A1c (HbA1c),metabolic,CY2026 Q4V1 (26CLABQ4),9.71,11.00,Own Your Labs,1.13,22.50,CalaDX,no,https://unfinity.co/cpt/83036,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+83090,Homocysteine,cardiovascular,CY2026 Q4V1 (26CLABQ4),17.92,25.20,CalaDX,1.41,33.30,CalaDX,yes,https://unfinity.co/cpt/83090,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+83516,Celiac Disease Antibody Panel (tTG-IgA),screening,CY2026 Q4V1 (26CLABQ4),11.53,119.00,Labcorp OnDemand,10.32,279.00,empowerDX,no,https://unfinity.co/cpt/83516,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+83520,Anti-Mullerian Hormone (AMH),hormones,CY2026 Q4V1 (26CLABQ4),17.27,38.70,CalaDX,2.24,38.70,CalaDX,no,https://unfinity.co/cpt/83520,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+83525,Fasting Insulin,metabolic,CY2026 Q4V1 (26CLABQ4),11.43,17.10,CalaDX,1.50,25.20,CalaDX,yes,https://unfinity.co/cpt/83525,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+83540,"Iron, TIBC & Transferrin Saturation Panel",vitamins-iron,CY2026 Q4V1 (26CLABQ4),6.47,22.00,Marek Diagnostics,3.40,,,yes,https://unfinity.co/cpt/83540,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+83695,Lipoprotein(a) [Lp(a)],cardiovascular,CY2026 Q4V1 (26CLABQ4),14.32,31.50,CalaDX,2.20,22.50,CalaDX,no,https://unfinity.co/cpt/83695,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+83704,NMR LipoProfile (LDL-P & Insulin Resistance Score),cardiovascular,CY2026 Q4V1 (26CLABQ4),34.19,55.00,Own Your Labs,1.61,,,yes,https://unfinity.co/cpt/83704,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+83735,Magnesium Blood Test (Serum / RBC Magnesium),vitamins-iron,CY2026 Q4V1 (26CLABQ4),6.70,19.00,Marek Diagnostics,2.84,,,no,https://unfinity.co/cpt/83735,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+84140,Pregnenolone,hormones,CY2026 Q4V1 (26CLABQ4),20.67,58.00,Marek Diagnostics,2.81,,,no,https://unfinity.co/cpt/84140,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+84144,Progesterone,hormones,CY2026 Q4V1 (26CLABQ4),20.86,30.00,Marek Diagnostics,1.44,,,no,https://unfinity.co/cpt/84144,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+84146,Prolactin,hormones,CY2026 Q4V1 (26CLABQ4),19.38,21.60,CalaDX,1.11,36.00,CalaDX,no,https://unfinity.co/cpt/84146,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+84153,Prostate-Specific Antigen (Total & Free PSA),hormones,CY2026 Q4V1 (26CLABQ4),18.39,20.70,CalaDX,1.13,39.60,CalaDX,no,https://unfinity.co/cpt/84153,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+84270,Sex Hormone-Binding Globulin (SHBG),hormones,CY2026 Q4V1 (26CLABQ4),21.73,33.30,CalaDX,1.53,45.00,CalaDX,no,https://unfinity.co/cpt/84270,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+84305,IGF-1 (Insulin-Like Growth Factor 1),hormones,CY2026 Q4V1 (26CLABQ4),21.26,37.80,CalaDX,1.78,37.80,CalaDX,no,https://unfinity.co/cpt/84305,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+84402,Free & Total Testosterone Panel,hormones,CY2026 Q4V1 (26CLABQ4),25.47,59.00,HealthLabs,2.32,,,no,https://unfinity.co/cpt/84402,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+84403,Total Testosterone Blood Test,hormones,CY2026 Q4V1 (26CLABQ4),25.81,26.10,CalaDX,1.01,49.50,CalaDX,no,https://unfinity.co/cpt/84403,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+84439,Free T4 (Thyroxine),thyroid,CY2026 Q4V1 (26CLABQ4),9.02,19.00,Own Your Labs,2.11,34.20,CalaDX,no,https://unfinity.co/cpt/84439,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+84443,Thyroid-Stimulating Hormone (TSH),thyroid,CY2026 Q4V1 (26CLABQ4),16.80,16.50,Own Your Labs,0.98,31.50,CalaDX,no,https://unfinity.co/cpt/84443,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+84481,Free T3 (Triiodothyronine),thyroid,CY2026 Q4V1 (26CLABQ4),16.94,27.00,Own Your Labs,1.59,34.20,CalaDX,no,https://unfinity.co/cpt/84481,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+84482,Reverse T3 (rT3),thyroid,CY2026 Q4V1 (26CLABQ4),15.76,55.00,Marek Diagnostics,3.49,,,no,https://unfinity.co/cpt/84482,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+84550,Uric Acid,metabolic,CY2026 Q4V1 (26CLABQ4),4.52,11.00,Own Your Labs,2.43,15.30,CalaDX,no,https://unfinity.co/cpt/84550,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+84630,Zinc (Plasma / Serum),vitamins-iron,CY2026 Q4V1 (26CLABQ4),11.39,30.00,Marek Diagnostics,2.63,,,yes,https://unfinity.co/cpt/84630,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+85025,Complete Blood Count (CBC with Differential),metabolic,CY2026 Q4V1 (26CLABQ4),7.77,10.50,Own Your Labs,1.35,13.50,CalaDX,no,https://unfinity.co/cpt/85025,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+85652,Sed Rate (ESR) Inflammation Test,thyroid,CY2026 Q4V1 (26CLABQ4),2.70,20.00,Marek Diagnostics,7.41,,,no,https://unfinity.co/cpt/85652,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+86003,Allergen-Specific IgE Blood Test (Single Allergen / Panel Component),screening,CY2026 Q4V1 (26CLABQ4),5.22,37.00,Private MD Labs,7.09,,,no,https://unfinity.co/cpt/86003,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+86038,Antinuclear Antibody (ANA) Screen,thyroid,CY2026 Q4V1 (26CLABQ4),12.09,34.00,Marek Diagnostics,2.81,,,no,https://unfinity.co/cpt/86038,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+86141,High-Sensitivity C-Reactive Protein (hs-CRP),cardiovascular,CY2026 Q4V1 (26CLABQ4),12.95,18.00,Own Your Labs,1.39,23.40,CalaDX,no,https://unfinity.co/cpt/86141,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+86376,Thyroid Peroxidase (TPO) Antibodies,thyroid,CY2026 Q4V1 (26CLABQ4),14.55,18.00,CalaDX,1.24,28.80,CalaDX,no,https://unfinity.co/cpt/86376,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+86803,Hepatitis C Antibody (HCV) Test,screening,CY2026 Q4V1 (26CLABQ4),14.27,24.00,HealthLabs,1.68,,,no,https://unfinity.co/cpt/86803,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+86900,ABO Blood Type & Rh Factor Test,screening,CY2026 Q4V1 (26CLABQ4),2.99,30.00,Private MD Labs,10.03,,,no,https://unfinity.co/cpt/86900,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+87340,Hepatitis B Surface Antigen / Immunity Test,screening,CY2026 Q4V1 (26CLABQ4),10.33,24.00,HealthLabs,2.32,,,no,https://unfinity.co/cpt/87340,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+87389,HIV 4th Generation Antigen/Antibody Test,screening,CY2026 Q4V1 (26CLABQ4),24.08,49.00,myLAB Box,2.03,,,no,https://unfinity.co/cpt/87389,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
+36415,Routine Venipuncture Blood Draw,collection,CY2026 Q4V1 (26CLABQ4),9.34,0.00,Bundled (zsh to /order),0.00,0.00,Bundled (CalaDX BioReference),no,https://unfinity.co/cpt,https://www.cms.gov/files/zip/26clabq4.zip,2026-12-30
