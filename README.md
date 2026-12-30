@@ -73,3 +73,13 @@ curl "https://unfinity.co/jan-2027-bloodwork-prices.json"
 ## License
 
 Data and OpenAPI responses are published under **CC BY 4.0** by [Unfinity](https://unfinity.co). Repository files are MIT-licensed.
+
+## Repeat Blood Work Break-Even Dataset (2x-6x/Year) & Local Draw-Site Verifier
+
+- **Open CSV (`data/us-repeat-bloodwork-breakeven-2027.csv`, CC BY 4.0):** Year-2+ steady-state repeatable pay-as-you-go totals vs Function Health ($365/yr for 2 windows + uncovered extra draws), Superpower ($179 Year-1 intro -> $199/yr + $199 per extra retest), and Mito Health ($99/yr + $197.59/draw) across 6 real monitoring schedules (`trt-quarterly`, `thyroid-titration`, `glp1-metabolic`, `apob-lipids`, `iron-vitamin-d`, `longevity-biannual`) and 1x/2x/3x/4x/6x cadences in open states (TX) and restricted states (NY).
+- **Interactive Repeat Blood Work Planner:** `https://unfinity.co/repeat-testing` (with 1-click `.ics` 12-month lab reminder export)
+- **Live ZIP Blood Draw Site Verifier:** `https://unfinity.co/draw-sites` (live Quest Diagnostics, Labcorp, and BioReference PSC availability, retail-express/IOP flags, and NY/NJ/RI cross-border & at-home fallbacks)
+- **Public Keyless CORS REST Endpoints:**
+  - `GET https://unfinity.co/api/v1/repeat-schedule?protocol=trt-quarterly&state=TX&draws=4`
+  - `GET https://unfinity.co/api/v1/collection-sites?zip=78701&tests=cbc,cmp,lipid-panel,hba1c,apob`
+- **MCP Server Tools (`https://unfinity.co/api/mcp`):** Added `compare_repeat_schedules` and `check_collection_sites`.
