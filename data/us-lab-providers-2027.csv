@@ -1,19 +1,19 @@
-provider_slug,provider_name,kind,lab_network,mandatory_order_fee_usd,order_fee_label,annual_membership_usd,hsa_fsa_eligible,unavailable_states,ny_nj_surcharge_usd,verified_on,unfinity_url
-ulta-lab-tests,Ulta Lab Tests,aggregator,Quest Diagnostics,12.95,$12.95 collection fee per order,,true,NY;NJ;RI;WY,0,2026-12-30,https://unfinity.co/providers/ulta-lab-tests
-healthlabs,HealthLabs.com,aggregator,Quest Diagnostics & Labcorp,0,$0 separate draw or physician fee (included),,true,NY;NJ;RI,0,2026-12-30,https://unfinity.co/providers/healthlabs
-walk-in-lab,Walk-In Lab,aggregator,National CLIA-certified lab networks,6,$6.00 physician order fee per order ($0 draw fee),,true,NY;NJ;RI,0,2026-12-30,https://unfinity.co/providers/walk-in-lab
-labcorp-ondemand,Labcorp OnDemand,lab-direct,Labcorp (Direct),0,$0 separate fee (physician review and draw included),,true,NY;NJ;RI,0,2026-12-30,https://unfinity.co/providers/labcorp-ondemand
-quest-health,Quest Health,lab-direct,Quest Diagnostics (Direct),6,$6.00 independent physician service fee per order,,true,NY;NJ;RI,0,2026-12-30,https://unfinity.co/providers/quest-health
-private-md-labs,Private MD Labs,aggregator,Quest Diagnostics & Labcorp,0,$0 separate draw fee (included in test price),,true,NY;NJ;RI;HI,0,2026-12-30,https://unfinity.co/providers/private-md-labs
-marek-diagnostics,Marek Diagnostics,aggregator,Labcorp,10,$10.00 venipuncture fee on custom orders under $199 ($0 on panels / $199+),,true,NY;NJ;RI,0,2026-12-30,https://unfinity.co/providers/marek-diagnostics
-own-your-labs,Own Your Labs,aggregator,Labcorp,0,$0 separate draw fee (draw included; optional 10% citizen-science discount),,true,NY;NJ;RI;MA;MD,0,2026-12-30,https://unfinity.co/providers/own-your-labs
-jason-health,Jason Health,aggregator,Quest Diagnostics,18,$18.00 lab collection & requisition fee per order,,true,NY;NJ;RI,0,2026-12-30,https://unfinity.co/providers/jason-health
-caladx,CalaDX,aggregator,"Quest, Labcorp & BioReference (NY/NJ)",0,$0 separate draw fee (included in test price),,true,HI;RI,0,2026-12-30,https://unfinity.co/providers/caladx
-function-health,Function Health,membership,Quest Diagnostics,0,$0 draw fee (2 draws/yr included in $365/yr membership),365,true,RI,250,2026-12-30,https://unfinity.co/providers/function-health
-superpower,Superpower,membership,Quest Diagnostics (BioReference in NY/NJ),0,$0 draw fee (1 annual draw included in $199/yr membership),199,true,RI,200,2026-12-30,https://unfinity.co/providers/superpower
-vitals-vault,Vitals Vault,panel-kit,Quest Diagnostics,0,$0 separate draw fee (one-time panel pricing),,true,NY;NJ;HI;RI,0,2026-12-30,https://unfinity.co/providers/vitals-vault
-mito-health,Mito Health,membership,Quest Diagnostics,0,Lab order and draw fees billed separately per panel,99,true,RI;HI,120,2026-12-30,https://unfinity.co/providers/mito-health
-everlywell,Everlywell,panel-kit,Quest Diagnostics & at-home kits,15,$15.00 clinician review fee per lab order,,true,AZ;DE;MA;NJ;NY;OK;PA;RI,0,2026-12-30,https://unfinity.co/providers/everlywell
-insidetracker,InsideTracker,membership,Quest Diagnostics & mobile phlebotomy,0,Included in Ultimate + Membership bundle ($489/yr),489,true,RI,0,2026-12-30,https://unfinity.co/providers/insidetracker
-empowerdx,empowerDX,panel-kit,At-home CLIA kit (Eurofins),0,$0 draw fee (at-home collection kit + prepaid return shipping),,true,,0,2026-12-30,https://unfinity.co/providers/empowerdx
-mylab-box,myLAB Box,panel-kit,At-home CLIA kit (49 states incl. NJ & RI),0,$0 draw fee (at-home kit + free 2-way US shipping),,true,NY,0,2026-12-30,https://unfinity.co/providers/mylab-box
+slug,name,kind,lab_network,order_fee_usd,order_fee_waived_over_usd,ny_nj_surcharge_usd,hsa_fsa_eligible,unavailable_states,turnaround,verified_on,url
+ulta-lab-tests,Ulta Lab Tests,aggregator,Quest Diagnostics,12.95,,0,true,NY|NJ|RI|WY,1 to 2 business days,2026-12-30,https://unfinity.co/providers/ulta-lab-tests
+healthlabs,HealthLabs.com,aggregator,Quest Diagnostics & Labcorp,0,,0,true,NY|NJ|RI,1 to 3 business days,2026-12-30,https://unfinity.co/providers/healthlabs
+walk-in-lab,Walk-In Lab,aggregator,National CLIA-certified lab networks,6,,0,true,NY|NJ|RI,1 to 3 business days,2026-12-30,https://unfinity.co/providers/walk-in-lab
+labcorp-ondemand,Labcorp OnDemand,lab-direct,Labcorp (Direct),0,,0,true,NY|NJ|RI,1 to 2 business days,2026-12-30,https://unfinity.co/providers/labcorp-ondemand
+quest-health,Quest Health,lab-direct,Quest Diagnostics (Direct),6,,0,true,NY|NJ|RI,1 to 3 business days,2026-12-30,https://unfinity.co/providers/quest-health
+private-md-labs,Private MD Labs,aggregator,Quest Diagnostics & Labcorp,0,,0,true,NY|NJ|RI|HI,1 to 3 business days,2026-12-30,https://unfinity.co/providers/private-md-labs
+marek-diagnostics,Marek Diagnostics,aggregator,Labcorp,10,199,0,true,NY|NJ|RI,2 to 5 business days,2026-12-30,https://unfinity.co/providers/marek-diagnostics
+own-your-labs,Own Your Labs,aggregator,Labcorp,0,,0,true,NY|NJ|RI|MA|MD,1 to 3 business days,2026-12-30,https://unfinity.co/providers/own-your-labs
+jason-health,Jason Health,aggregator,Quest Diagnostics,18,,0,true,NY|NJ|RI,1 to 3 business days,2026-12-30,https://unfinity.co/providers/jason-health
+caladx,CalaDX,aggregator,"Quest, Labcorp & BioReference (NY/NJ)",0,,0,true,HI|RI,Most results in 5 to 9 days,2026-12-30,https://unfinity.co/providers/caladx
+function-health,Function Health,membership,Quest Diagnostics,0,,250,true,RI,3 to 7 business days,2026-12-30,https://unfinity.co/providers/function-health
+superpower,Superpower,membership,Quest Diagnostics (BioReference in NY/NJ),0,,200,true,RI,3 to 7 business days,2026-12-30,https://unfinity.co/providers/superpower
+vitals-vault,Vitals Vault,panel-kit,Quest Diagnostics,0,,0,true,NY|NJ|HI|RI,2 to 5 business days,2026-12-30,https://unfinity.co/providers/vitals-vault
+mito-health,Mito Health,membership,Quest Diagnostics,0,,120,true,RI|HI,3 to 7 business days,2026-12-30,https://unfinity.co/providers/mito-health
+everlywell,Everlywell,panel-kit,Quest Diagnostics & at-home kits,15,,0,true,AZ|DE|MA|NJ|NY|OK|PA|RI,2 to 5 business days,2026-12-30,https://unfinity.co/providers/everlywell
+insidetracker,InsideTracker,membership,Quest Diagnostics & mobile phlebotomy,0,,0,true,RI,5 to 7 business days,2026-12-30,https://unfinity.co/providers/insidetracker
+empowerdx,empowerDX,panel-kit,At-home CLIA kit (Eurofins),0,,0,true,,3 to 5 business days after lab receipt,2026-12-30,https://unfinity.co/providers/empowerdx
+mylab-box,myLAB Box,panel-kit,At-home CLIA kit (49 states incl. NJ & RI),0,,0,true,NY,2 to 5 business days after lab receipt,2026-12-30,https://unfinity.co/providers/mylab-box
