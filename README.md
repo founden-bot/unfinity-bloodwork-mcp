@@ -83,3 +83,19 @@ Data and OpenAPI responses are published under **CC BY 4.0** by [Unfinity](https
   - `GET https://unfinity.co/api/v1/repeat-schedule?protocol=trt-quarterly&state=TX&draws=4`
   - `GET https://unfinity.co/api/v1/collection-sites?zip=78701&tests=cbc,cmp,lipid-panel,hba1c,apob`
 - **MCP Server Tools (`https://unfinity.co/api/mcp`):** Added `compare_repeat_schedules` and `check_collection_sites`.
+
+
+## 2027 Official CMS Medicare CLFS vs Cash-Pay CPT Dataset (54 Lab Codes)
+
+Compare official Centers for Medicare & Medicaid Services (CMS) CY2026 Q4V1 Clinical Laboratory Fee Schedule (`26CLABQ4`) national limits against verified US cash-pay blood work prices:
+
+- **CSV Dataset (CC BY 4.0):** [`data/us-cpt-medicare-vs-cash-pay-2027.csv`](data/us-cpt-medicare-vs-cash-pay-2027.csv) (54 clinical lab CPT codes + CPT `36415` venipuncture `$9.34`)
+- **Zero-Dependency CLI:** [`scripts/cpt_order_check.py`](scripts/cpt_order_check.py)
+- **Interactive CPT Order & Deductible Checker:** [https://unfinity.co/cpt](https://unfinity.co/cpt)
+- **Keyless JSON API:** `GET https://unfinity.co/api/v1/cpt-lookup?codes=80053,85025,80061,84443,83036,82306&state=TX&bill=340`
+- **MCP Tool:** `lookup_cpt_codes` at `https://unfinity.co/api/mcp`
+
+Headline verified findings (2026-12-30):
+- 5 common standalone tests are already cheaper cash-pay all-in than Medicare's official CLFS rate: Vitamin D `82306` (`$26.10` vs `$29.60`), Lipid Panel `80061` (`$12.50` vs `$13.39`), TSH `84443` (`$16.50` vs `$16.80`), FSH `83001` (`$18.00` vs `$18.58`), and LH `83002` (`$18.00` vs `$18.52`).
+- Annual physical 6-CPT order (`80053, 85025, 80061, 84443, 83036, 82306` + `36415` draw): CMS Medicare `$97.17` vs `$81.10` all-in cash in TX (`$16.07` below Medicare; saves `$258.90` vs a `$340` HDHP lab bill).
+- Men's TRT 7-CPT order (`84403, 84402, 82670, 84270, 85025, 80053, 84153` + `36415`): CMS Medicare `$147.01` vs `$99.00` all-in cash (`$48.01` below Medicare).
