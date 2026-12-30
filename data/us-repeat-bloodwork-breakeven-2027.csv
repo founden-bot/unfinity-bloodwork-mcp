@@ -1,0 +1,61 @@
+protocol_slug,state_code,draws_per_year,interval,best_payg_provider,best_payg_steady_annual_usd,best_payg_covered_markers,requested_markers,function_health_effective_annual_usd,function_health_uncovered_draws,superpower_steady_annual_usd,mito_health_steady_annual_usd,payg_beats_all_memberships,payg_savings_vs_best_membership_usd,planner_url
+trt-quarterly,TX,1,Every 12 months,Vitals Vault,99,5,5,365,0,199,296.59,True,100,https://unfinity.co/repeat-testing/trt-quarterly?state=TX&draws=1
+trt-quarterly,TX,2,Every 6 months,Vitals Vault,198,5,5,365,0,398,494.18,True,167,https://unfinity.co/repeat-testing/trt-quarterly?state=TX&draws=2
+trt-quarterly,TX,3,Every 4 months,Vitals Vault,297,5,5,464,1,597,691.77,True,167,https://unfinity.co/repeat-testing/trt-quarterly?state=TX&draws=3
+trt-quarterly,TX,4,Every 3 months,Vitals Vault,396,5,5,563,2,796,889.36,True,167,https://unfinity.co/repeat-testing/trt-quarterly?state=TX&draws=4
+trt-quarterly,TX,6,Every 8 weeks,Vitals Vault,594,5,5,761,4,1194,1284.54,True,167,https://unfinity.co/repeat-testing/trt-quarterly?state=TX&draws=6
+trt-quarterly,NY,1,Every 12 months,CalaDX,287.1,5,5,615,0,399,416.59,True,111.9,https://unfinity.co/repeat-testing/trt-quarterly?state=NY&draws=1
+trt-quarterly,NY,2,Every 6 months,CalaDX,574.2,5,5,615,0,598,614.18,True,23.8,https://unfinity.co/repeat-testing/trt-quarterly?state=NY&draws=2
+trt-quarterly,NY,3,Every 4 months,CalaDX,861.3,5,5,902.1,1,797,811.77,False,-64.3,https://unfinity.co/repeat-testing/trt-quarterly?state=NY&draws=3
+trt-quarterly,NY,4,Every 3 months,CalaDX,1148.4,5,5,1189.2,2,996,1009.36,False,-152.4,https://unfinity.co/repeat-testing/trt-quarterly?state=NY&draws=4
+trt-quarterly,NY,6,Every 8 weeks,CalaDX,1722.6,5,5,1763.4,4,1394,1404.54,False,-328.6,https://unfinity.co/repeat-testing/trt-quarterly?state=NY&draws=6
+thyroid-titration,TX,1,Every 12 months,Marek Diagnostics,59,3,3,365,0,199,296.59,True,140,https://unfinity.co/repeat-testing/thyroid-titration?state=TX&draws=1
+thyroid-titration,TX,2,Every 6 months,Marek Diagnostics,118,3,3,365,0,398,494.18,True,247,https://unfinity.co/repeat-testing/thyroid-titration?state=TX&draws=2
+thyroid-titration,TX,3,Every 4 months,Marek Diagnostics,177,3,3,424,1,597,691.77,True,247,https://unfinity.co/repeat-testing/thyroid-titration?state=TX&draws=3
+thyroid-titration,TX,4,Every 3 months,Marek Diagnostics,236,3,3,483,2,796,889.36,True,247,https://unfinity.co/repeat-testing/thyroid-titration?state=TX&draws=4
+thyroid-titration,TX,6,Every 8 weeks,Marek Diagnostics,354,3,3,601,4,1194,1284.54,True,247,https://unfinity.co/repeat-testing/thyroid-titration?state=TX&draws=6
+thyroid-titration,NY,1,Every 12 months,CalaDX,99.9,3,3,615,0,399,416.59,True,299.1,https://unfinity.co/repeat-testing/thyroid-titration?state=NY&draws=1
+thyroid-titration,NY,2,Every 6 months,CalaDX,199.8,3,3,615,0,598,614.18,True,398.2,https://unfinity.co/repeat-testing/thyroid-titration?state=NY&draws=2
+thyroid-titration,NY,3,Every 4 months,CalaDX,299.7,3,3,714.9,1,797,811.77,True,415.2,https://unfinity.co/repeat-testing/thyroid-titration?state=NY&draws=3
+thyroid-titration,NY,4,Every 3 months,CalaDX,399.6,3,3,814.8,2,996,1009.36,True,415.2,https://unfinity.co/repeat-testing/thyroid-titration?state=NY&draws=4
+thyroid-titration,NY,6,Every 8 weeks,CalaDX,599.4,3,3,1014.6,4,1394,1404.54,True,415.2,https://unfinity.co/repeat-testing/thyroid-titration?state=NY&draws=6
+glp1-metabolic,TX,1,Every 12 months,Marek Diagnostics,56,5,5,365,0,199,296.59,True,143,https://unfinity.co/repeat-testing/glp1-metabolic?state=TX&draws=1
+glp1-metabolic,TX,2,Every 6 months,Marek Diagnostics,112,5,5,365,0,398,494.18,True,253,https://unfinity.co/repeat-testing/glp1-metabolic?state=TX&draws=2
+glp1-metabolic,TX,3,Every 4 months,Marek Diagnostics,168,5,5,421,1,597,691.77,True,253,https://unfinity.co/repeat-testing/glp1-metabolic?state=TX&draws=3
+glp1-metabolic,TX,4,Every 3 months,Marek Diagnostics,224,5,5,477,2,796,889.36,True,253,https://unfinity.co/repeat-testing/glp1-metabolic?state=TX&draws=4
+glp1-metabolic,TX,6,Every 8 weeks,Marek Diagnostics,336,5,5,589,4,1194,1284.54,True,253,https://unfinity.co/repeat-testing/glp1-metabolic?state=TX&draws=6
+glp1-metabolic,NY,1,Every 12 months,CalaDX,107.1,5,5,615,0,399,416.59,True,291.9,https://unfinity.co/repeat-testing/glp1-metabolic?state=NY&draws=1
+glp1-metabolic,NY,2,Every 6 months,CalaDX,214.2,5,5,615,0,598,614.18,True,383.8,https://unfinity.co/repeat-testing/glp1-metabolic?state=NY&draws=2
+glp1-metabolic,NY,3,Every 4 months,CalaDX,321.3,5,5,722.1,1,797,811.77,True,400.8,https://unfinity.co/repeat-testing/glp1-metabolic?state=NY&draws=3
+glp1-metabolic,NY,4,Every 3 months,CalaDX,428.4,5,5,829.2,2,996,1009.36,True,400.8,https://unfinity.co/repeat-testing/glp1-metabolic?state=NY&draws=4
+glp1-metabolic,NY,6,Every 8 weeks,CalaDX,642.6,5,5,1043.4,4,1394,1404.54,True,400.8,https://unfinity.co/repeat-testing/glp1-metabolic?state=NY&draws=6
+apob-lipids,TX,1,Every 12 months,Marek Diagnostics,57,4,4,365,0,199,296.59,True,142,https://unfinity.co/repeat-testing/apob-lipids?state=TX&draws=1
+apob-lipids,TX,2,Every 6 months,Marek Diagnostics,114,4,4,365,0,398,494.18,True,251,https://unfinity.co/repeat-testing/apob-lipids?state=TX&draws=2
+apob-lipids,TX,3,Every 4 months,Marek Diagnostics,171,4,4,422,1,597,691.77,True,251,https://unfinity.co/repeat-testing/apob-lipids?state=TX&draws=3
+apob-lipids,TX,4,Every 3 months,Marek Diagnostics,228,4,4,479,2,796,889.36,True,251,https://unfinity.co/repeat-testing/apob-lipids?state=TX&draws=4
+apob-lipids,TX,6,Every 8 weeks,Marek Diagnostics,342,4,4,593,4,1194,1284.54,True,251,https://unfinity.co/repeat-testing/apob-lipids?state=TX&draws=6
+apob-lipids,NY,1,Every 12 months,CalaDX,96.3,4,4,615,0,399,416.59,True,302.7,https://unfinity.co/repeat-testing/apob-lipids?state=NY&draws=1
+apob-lipids,NY,2,Every 6 months,CalaDX,192.6,4,4,615,0,598,614.18,True,405.4,https://unfinity.co/repeat-testing/apob-lipids?state=NY&draws=2
+apob-lipids,NY,3,Every 4 months,CalaDX,288.9,4,4,711.3,1,797,811.77,True,422.4,https://unfinity.co/repeat-testing/apob-lipids?state=NY&draws=3
+apob-lipids,NY,4,Every 3 months,CalaDX,385.2,4,4,807.6,2,996,1009.36,True,422.4,https://unfinity.co/repeat-testing/apob-lipids?state=NY&draws=4
+apob-lipids,NY,6,Every 8 weeks,CalaDX,577.8,4,4,1000.2,4,1394,1404.54,True,422.4,https://unfinity.co/repeat-testing/apob-lipids?state=NY&draws=6
+iron-vitamin-d,TX,1,Every 12 months,Marek Diagnostics,88,5,5,365,0,199,296.59,True,111,https://unfinity.co/repeat-testing/iron-vitamin-d?state=TX&draws=1
+iron-vitamin-d,TX,2,Every 6 months,Marek Diagnostics,176,5,5,365,0,398,494.18,True,189,https://unfinity.co/repeat-testing/iron-vitamin-d?state=TX&draws=2
+iron-vitamin-d,TX,3,Every 4 months,Marek Diagnostics,264,5,5,453,1,597,691.77,True,189,https://unfinity.co/repeat-testing/iron-vitamin-d?state=TX&draws=3
+iron-vitamin-d,TX,4,Every 3 months,Marek Diagnostics,352,5,5,541,2,796,889.36,True,189,https://unfinity.co/repeat-testing/iron-vitamin-d?state=TX&draws=4
+iron-vitamin-d,TX,6,Every 8 weeks,Marek Diagnostics,528,5,5,717,4,1194,1284.54,True,189,https://unfinity.co/repeat-testing/iron-vitamin-d?state=TX&draws=6
+iron-vitamin-d,NY,1,Every 12 months,CalaDX,313.2,5,5,615,0,399,416.59,True,85.8,https://unfinity.co/repeat-testing/iron-vitamin-d?state=NY&draws=1
+iron-vitamin-d,NY,2,Every 6 months,CalaDX,626.4,5,5,615,0,598,614.18,False,-28.4,https://unfinity.co/repeat-testing/iron-vitamin-d?state=NY&draws=2
+iron-vitamin-d,NY,3,Every 4 months,CalaDX,939.6,5,5,928.2,1,797,811.77,False,-142.6,https://unfinity.co/repeat-testing/iron-vitamin-d?state=NY&draws=3
+iron-vitamin-d,NY,4,Every 3 months,CalaDX,1252.8,5,5,1241.4,2,996,1009.36,False,-256.8,https://unfinity.co/repeat-testing/iron-vitamin-d?state=NY&draws=4
+iron-vitamin-d,NY,6,Every 8 weeks,CalaDX,1879.2,5,5,1867.8,4,1394,1404.54,False,-485.2,https://unfinity.co/repeat-testing/iron-vitamin-d?state=NY&draws=6
+longevity-biannual,TX,1,Every 12 months,CalaDX,88.2,10,10,365,0,199,296.59,True,110.8,https://unfinity.co/repeat-testing/longevity-biannual?state=TX&draws=1
+longevity-biannual,TX,2,Every 6 months,CalaDX,176.4,10,10,365,0,398,494.18,True,188.6,https://unfinity.co/repeat-testing/longevity-biannual?state=TX&draws=2
+longevity-biannual,TX,3,Every 4 months,CalaDX,264.6,10,10,453.2,1,597,691.77,True,188.6,https://unfinity.co/repeat-testing/longevity-biannual?state=TX&draws=3
+longevity-biannual,TX,4,Every 3 months,CalaDX,352.8,10,10,541.4,2,796,889.36,True,188.6,https://unfinity.co/repeat-testing/longevity-biannual?state=TX&draws=4
+longevity-biannual,TX,6,Every 8 weeks,CalaDX,529.2,10,10,717.8,4,1194,1284.54,True,188.6,https://unfinity.co/repeat-testing/longevity-biannual?state=TX&draws=6
+longevity-biannual,NY,1,Every 12 months,CalaDX,156.6,10,10,615,0,399,416.59,True,242.4,https://unfinity.co/repeat-testing/longevity-biannual?state=NY&draws=1
+longevity-biannual,NY,2,Every 6 months,CalaDX,313.2,10,10,615,0,598,614.18,True,284.8,https://unfinity.co/repeat-testing/longevity-biannual?state=NY&draws=2
+longevity-biannual,NY,3,Every 4 months,CalaDX,469.8,10,10,771.6,1,797,811.77,True,301.8,https://unfinity.co/repeat-testing/longevity-biannual?state=NY&draws=3
+longevity-biannual,NY,4,Every 3 months,CalaDX,626.4,10,10,928.2,2,996,1009.36,True,301.8,https://unfinity.co/repeat-testing/longevity-biannual?state=NY&draws=4
+longevity-biannual,NY,6,Every 8 weeks,CalaDX,939.6,10,10,1241.4,4,1394,1404.54,True,301.8,https://unfinity.co/repeat-testing/longevity-biannual?state=NY&draws=6
