@@ -1,52 +1,52 @@
-state_code,state_name,direct_access_tier,tier_label,ny_nj_surcharge_applies,unfinity_url
-AL,Alabama,open,Open direct-access state,false,https://unfinity.co/states/alabama
-AK,Alaska,open,Open direct-access state,false,https://unfinity.co/states/alaska
-AZ,Arizona,open,Open direct-access state,false,https://unfinity.co/states/arizona
-AR,Arkansas,open,Open direct-access state,false,https://unfinity.co/states/arkansas
-CA,California,open,Open direct-access state,false,https://unfinity.co/states/california
-CO,Colorado,open,Open direct-access state,false,https://unfinity.co/states/colorado
-CT,Connecticut,open,Open direct-access state,false,https://unfinity.co/states/connecticut
-DE,Delaware,open,Open direct-access state,false,https://unfinity.co/states/delaware
-DC,District of Columbia,open,Open direct-access state,false,https://unfinity.co/states/district-of-columbia
-FL,Florida,open,Open direct-access state,false,https://unfinity.co/states/florida
-GA,Georgia,open,Open direct-access state,false,https://unfinity.co/states/georgia
-HI,Hawaii,partial-exceptions,Open with provider exclusions,false,https://unfinity.co/states/hawaii
-ID,Idaho,open,Open direct-access state,false,https://unfinity.co/states/idaho
-IL,Illinois,open,Open direct-access state,false,https://unfinity.co/states/illinois
-IN,Indiana,open,Open direct-access state,false,https://unfinity.co/states/indiana
-IA,Iowa,open,Open direct-access state,false,https://unfinity.co/states/iowa
-KS,Kansas,open,Open direct-access state,false,https://unfinity.co/states/kansas
-KY,Kentucky,open,Open direct-access state,false,https://unfinity.co/states/kentucky
-LA,Louisiana,open,Open direct-access state,false,https://unfinity.co/states/louisiana
-ME,Maine,open,Open direct-access state,false,https://unfinity.co/states/maine
-MD,Maryland,partial-exceptions,Open with minor provider exclusions,false,https://unfinity.co/states/maryland
-MA,Massachusetts,partial-exceptions,Open with minor provider exclusions,false,https://unfinity.co/states/massachusetts
-MI,Michigan,open,Open direct-access state,false,https://unfinity.co/states/michigan
-MN,Minnesota,open,Open direct-access state,false,https://unfinity.co/states/minnesota
-MS,Mississippi,open,Open direct-access state,false,https://unfinity.co/states/mississippi
-MO,Missouri,open,Open direct-access state,false,https://unfinity.co/states/missouri
-MT,Montana,open,Open direct-access state,false,https://unfinity.co/states/montana
-NE,Nebraska,open,Open direct-access state,false,https://unfinity.co/states/nebraska
-NV,Nevada,open,Open direct-access state,false,https://unfinity.co/states/nevada
-NH,New Hampshire,open,Open direct-access state,false,https://unfinity.co/states/new-hampshire
-NJ,New Jersey,restricted-surcharge,Restricted (physician proxy / surcharges),true,https://unfinity.co/states/new-jersey
-NM,New Mexico,open,Open direct-access state,false,https://unfinity.co/states/new-mexico
-NY,New York,restricted-surcharge,Restricted (physician proxy / surcharges),true,https://unfinity.co/states/new-york
-NC,North Carolina,open,Open direct-access state,false,https://unfinity.co/states/north-carolina
-ND,North Dakota,open,Open direct-access state,false,https://unfinity.co/states/north-dakota
-OH,Ohio,open,Open direct-access state,false,https://unfinity.co/states/ohio
-OK,Oklahoma,open,Open direct-access state,false,https://unfinity.co/states/oklahoma
-OR,Oregon,open,Open direct-access state,false,https://unfinity.co/states/oregon
-PA,Pennsylvania,open,Open direct-access state,false,https://unfinity.co/states/pennsylvania
-RI,Rhode Island,strict-prohibited,Direct-access prohibited,false,https://unfinity.co/states/rhode-island
-SC,South Carolina,open,Open direct-access state,false,https://unfinity.co/states/south-carolina
-SD,South Dakota,open,Open direct-access state,false,https://unfinity.co/states/south-dakota
-TN,Tennessee,open,Open direct-access state,false,https://unfinity.co/states/tennessee
-TX,Texas,open,Open direct-access state,false,https://unfinity.co/states/texas
-UT,Utah,open,Open direct-access state,false,https://unfinity.co/states/utah
-VT,Vermont,open,Open direct-access state,false,https://unfinity.co/states/vermont
-VA,Virginia,open,Open direct-access state,false,https://unfinity.co/states/virginia
-WA,Washington,open,Open direct-access state,false,https://unfinity.co/states/washington
-WV,West Virginia,open,Open direct-access state,false,https://unfinity.co/states/west-virginia
-WI,Wisconsin,open,Open direct-access state,false,https://unfinity.co/states/wisconsin
-WY,Wyoming,partial-exceptions,Open with minor provider exclusions,false,https://unfinity.co/states/wyoming
+code,name,tier,tier_label,headline,url
+AL,Alabama,open,Open direct-access state,Alabama allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/alabama
+AK,Alaska,open,Open direct-access state,Alaska allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/alaska
+AZ,Arizona,open,Open direct-access state,Arizona allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/arizona
+AR,Arkansas,open,Open direct-access state,Arkansas allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/arkansas
+CA,California,open,Open direct-access state,California allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/california
+CO,Colorado,open,Open direct-access state,Colorado allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/colorado
+CT,Connecticut,open,Open direct-access state,Connecticut allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/connecticut
+DE,Delaware,open,Open direct-access state,Delaware allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/delaware
+DC,District of Columbia,open,Open direct-access state,District of Columbia allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/district-of-columbia
+FL,Florida,open,Open direct-access state,Florida allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/florida
+GA,Georgia,open,Open direct-access state,Georgia allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/georgia
+HI,Hawaii,partial-exceptions,Open with provider exclusions,"Hawaii allows self-pay blood work, though several mainland labs exclude Hawaii",https://unfinity.co/states/hawaii
+ID,Idaho,open,Open direct-access state,Idaho allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/idaho
+IL,Illinois,open,Open direct-access state,Illinois allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/illinois
+IN,Indiana,open,Open direct-access state,Indiana allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/indiana
+IA,Iowa,open,Open direct-access state,Iowa allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/iowa
+KS,Kansas,open,Open direct-access state,Kansas allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/kansas
+KY,Kentucky,open,Open direct-access state,Kentucky allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/kentucky
+LA,Louisiana,open,Open direct-access state,Louisiana allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/louisiana
+ME,Maine,open,Open direct-access state,Maine allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/maine
+MD,Maryland,partial-exceptions,Open with minor provider exclusions,Maryland allows direct-access blood tests across most Quest and Labcorp aggregators,https://unfinity.co/states/maryland
+MA,Massachusetts,partial-exceptions,Open with minor provider exclusions,Massachusetts allows self-pay Quest and Labcorp orders through most aggregators,https://unfinity.co/states/massachusetts
+MI,Michigan,open,Open direct-access state,Michigan allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/michigan
+MN,Minnesota,open,Open direct-access state,Minnesota allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/minnesota
+MS,Mississippi,open,Open direct-access state,Mississippi allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/mississippi
+MO,Missouri,open,Open direct-access state,Missouri allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/missouri
+MT,Montana,open,Open direct-access state,Montana allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/montana
+NE,Nebraska,open,Open direct-access state,Nebraska allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/nebraska
+NV,Nevada,open,Open direct-access state,Nevada allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/nevada
+NH,New Hampshire,open,Open direct-access state,New Hampshire allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/new-hampshire
+NJ,New Jersey,restricted-surcharge,Restricted (physician proxy / surcharges),New Jersey restricts consumer-ordered blood work; surcharges or BioReference apply,https://unfinity.co/states/new-jersey
+NM,New Mexico,open,Open direct-access state,New Mexico allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/new-mexico
+NY,New York,restricted-surcharge,Restricted (physician proxy / surcharges),New York restricts direct-access labs; expect $200+ surcharges or BioReference routing,https://unfinity.co/states/new-york
+NC,North Carolina,open,Open direct-access state,North Carolina allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/north-carolina
+ND,North Dakota,open,Open direct-access state,North Dakota allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/north-dakota
+OH,Ohio,open,Open direct-access state,Ohio allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/ohio
+OK,Oklahoma,open,Open direct-access state,Oklahoma allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/oklahoma
+OR,Oregon,open,Open direct-access state,Oregon allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/oregon
+PA,Pennsylvania,open,Open direct-access state,Pennsylvania allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/pennsylvania
+RI,Rhode Island,strict-prohibited,Direct-access prohibited,Rhode Island prohibits direct-to-consumer lab testing across almost all online platforms,https://unfinity.co/states/rhode-island
+SC,South Carolina,open,Open direct-access state,South Carolina allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/south-carolina
+SD,South Dakota,open,Open direct-access state,South Dakota allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/south-dakota
+TN,Tennessee,open,Open direct-access state,Tennessee allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/tennessee
+TX,Texas,open,Open direct-access state,Texas allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/texas
+UT,Utah,open,Open direct-access state,Utah allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/utah
+VT,Vermont,open,Open direct-access state,Vermont allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/vermont
+VA,Virginia,open,Open direct-access state,Virginia allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/virginia
+WA,Washington,open,Open direct-access state,Washington allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/washington
+WV,West Virginia,open,Open direct-access state,West Virginia allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/west-virginia
+WI,Wisconsin,open,Open direct-access state,Wisconsin allows direct-access cash-pay blood work with no state lab surcharge,https://unfinity.co/states/wisconsin
+WY,Wyoming,partial-exceptions,Open with minor provider exclusions,Wyoming allows self-pay blood work across nearly all US lab networks,https://unfinity.co/states/wyoming
