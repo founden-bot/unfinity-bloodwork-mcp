@@ -6,6 +6,7 @@ Built for US buyers who already have a doctor's lab requisition, MyChart list, o
 
 - **Interactive Basket Matcher (paste a doctor's lab list or CPT codes):** https://unfinity.co/calculator
 - **Live Price Comparison Board:** https://unfinity.co
+- **Official MCP Registry (`co.unfinity/bloodwork-prices` v1.0.0):** https://registry.modelcontextprotocol.io/v0/servers?search=co.unfinity/bloodwork-prices
 - **Glama Verified MCP Connector:** https://glama.ai/mcp/connectors/co.unfinity/unfinity-us-cash-blood-work-prices-and-basket-matcher
 - **Remote MCP Endpoint (Streamable HTTP, no API key):** `https://unfinity.co/api/mcp`
 - **Public REST API (keyless, CORS `*`):** `https://unfinity.co/api/v1/prices` · `https://unfinity.co/api/v1/sellers`
