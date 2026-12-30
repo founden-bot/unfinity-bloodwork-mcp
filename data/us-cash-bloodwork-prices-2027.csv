@@ -1,404 +1,406 @@
-biomarker_slug,biomarker_name,cpt_code,category,provider_slug,provider_name,lab_network,base_price_usd,ny_nj_base_price_usd,mandatory_order_fee_usd,all_in_open_state_usd,verified_on,unfinity_url
-apob,Apolipoprotein B (ApoB),82172,cardiovascular,own-your-labs,Own Your Labs,labcorp,21.5,,0,21.5,2026-12-30,https://unfinity.co/tests/apob
-apob,Apolipoprotein B (ApoB),82172,cardiovascular,caladx,CalaDX,both,24.3,31.5,0,24.3,2026-12-30,https://unfinity.co/tests/apob
-apob,Apolipoprotein B (ApoB),82172,cardiovascular,marek-diagnostics,Marek Diagnostics,labcorp,20,,10,30,2026-12-30,https://unfinity.co/tests/apob
-apob,Apolipoprotein B (ApoB),82172,cardiovascular,jason-health,Jason Health,quest,18,,18,36,2026-12-30,https://unfinity.co/tests/apob
-apob,Apolipoprotein B (ApoB),82172,cardiovascular,walk-in-lab,Walk-In Lab,both,34,,6,40,2026-12-30,https://unfinity.co/tests/apob
-apob,Apolipoprotein B (ApoB),82172,cardiovascular,ulta-lab-tests,Ulta Lab Tests,quest,36.95,,12.95,49.9,2026-12-30,https://unfinity.co/tests/apob
-apob,Apolipoprotein B (ApoB),82172,cardiovascular,healthlabs,HealthLabs.com,both,59,,0,59,2026-12-30,https://unfinity.co/tests/apob
-apob,Apolipoprotein B (ApoB),82172,cardiovascular,private-md-labs,Private MD Labs,both,68,,0,68,2026-12-30,https://unfinity.co/tests/apob
-apob,Apolipoprotein B (ApoB),82172,cardiovascular,labcorp-ondemand,Labcorp OnDemand,labcorp,69,,0,69,2026-12-30,https://unfinity.co/tests/apob
-lpa,Lipoprotein(a) [Lp(a)],83695,cardiovascular,caladx,CalaDX,both,31.5,22.5,0,31.5,2026-12-30,https://unfinity.co/tests/lpa
-lpa,Lipoprotein(a) [Lp(a)],83695,cardiovascular,own-your-labs,Own Your Labs,labcorp,35.2,,0,35.2,2026-12-30,https://unfinity.co/tests/lpa
-lpa,Lipoprotein(a) [Lp(a)],83695,cardiovascular,marek-diagnostics,Marek Diagnostics,labcorp,32.5,,10,42.5,2026-12-30,https://unfinity.co/tests/lpa
-lpa,Lipoprotein(a) [Lp(a)],83695,cardiovascular,jason-health,Jason Health,quest,25,,18,43,2026-12-30,https://unfinity.co/tests/lpa
-lpa,Lipoprotein(a) [Lp(a)],83695,cardiovascular,healthlabs,HealthLabs.com,both,49,,0,49,2026-12-30,https://unfinity.co/tests/lpa
-lpa,Lipoprotein(a) [Lp(a)],83695,cardiovascular,labcorp-ondemand,Labcorp OnDemand,labcorp,49,,0,49,2026-12-30,https://unfinity.co/tests/lpa
-lpa,Lipoprotein(a) [Lp(a)],83695,cardiovascular,ulta-lab-tests,Ulta Lab Tests,quest,38.95,,12.95,51.9,2026-12-30,https://unfinity.co/tests/lpa
-lpa,Lipoprotein(a) [Lp(a)],83695,cardiovascular,walk-in-lab,Walk-In Lab,both,48,,6,54,2026-12-30,https://unfinity.co/tests/lpa
-lpa,Lipoprotein(a) [Lp(a)],83695,cardiovascular,private-md-labs,Private MD Labs,both,67,,0,67,2026-12-30,https://unfinity.co/tests/lpa
-lpa,Lipoprotein(a) [Lp(a)],83695,cardiovascular,empowerdx,empowerDX,at-home,99,,0,99,2026-12-30,https://unfinity.co/tests/lpa
-lipid-panel,Standard Lipid Panel (Cholesterol),80061,cardiovascular,own-your-labs,Own Your Labs,labcorp,12.5,,0,12.5,2026-12-30,https://unfinity.co/tests/lipid-panel
-lipid-panel,Standard Lipid Panel (Cholesterol),80061,cardiovascular,marek-diagnostics,Marek Diagnostics,labcorp,9,,10,19,2026-12-30,https://unfinity.co/tests/lipid-panel
-lipid-panel,Standard Lipid Panel (Cholesterol),80061,cardiovascular,caladx,CalaDX,both,20.7,18,0,20.7,2026-12-30,https://unfinity.co/tests/lipid-panel
-lipid-panel,Standard Lipid Panel (Cholesterol),80061,cardiovascular,jason-health,Jason Health,quest,10,,18,28,2026-12-30,https://unfinity.co/tests/lipid-panel
-lipid-panel,Standard Lipid Panel (Cholesterol),80061,cardiovascular,ulta-lab-tests,Ulta Lab Tests,quest,21,,12.95,33.95,2026-12-30,https://unfinity.co/tests/lipid-panel
-lipid-panel,Standard Lipid Panel (Cholesterol),80061,cardiovascular,healthlabs,HealthLabs.com,both,35,,0,35,2026-12-30,https://unfinity.co/tests/lipid-panel
-lipid-panel,Standard Lipid Panel (Cholesterol),80061,cardiovascular,walk-in-lab,Walk-In Lab,both,33,,6,39,2026-12-30,https://unfinity.co/tests/lipid-panel
-lipid-panel,Standard Lipid Panel (Cholesterol),80061,cardiovascular,private-md-labs,Private MD Labs,both,48,,0,48,2026-12-30,https://unfinity.co/tests/lipid-panel
-lipid-panel,Standard Lipid Panel (Cholesterol),80061,cardiovascular,labcorp-ondemand,Labcorp OnDemand,labcorp,59,,0,59,2026-12-30,https://unfinity.co/tests/lipid-panel
-lipid-panel,Standard Lipid Panel (Cholesterol),80061,cardiovascular,mylab-box,myLAB Box,at-home,89,,0,89,2026-12-30,https://unfinity.co/tests/lipid-panel
-lipid-panel,Standard Lipid Panel (Cholesterol),80061,cardiovascular,empowerdx,empowerDX,at-home,99,,0,99,2026-12-30,https://unfinity.co/tests/lipid-panel
-hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),86141,cardiovascular,own-your-labs,Own Your Labs,labcorp,18,,0,18,2026-12-30,https://unfinity.co/tests/hs-crp
-hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),86141,cardiovascular,marek-diagnostics,Marek Diagnostics,labcorp,9,,10,19,2026-12-30,https://unfinity.co/tests/hs-crp
-hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),86141,cardiovascular,caladx,CalaDX,both,21.6,23.4,0,21.6,2026-12-30,https://unfinity.co/tests/hs-crp
-hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),86141,cardiovascular,ulta-lab-tests,Ulta Lab Tests,quest,28.95,,12.95,41.9,2026-12-30,https://unfinity.co/tests/hs-crp
-hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),86141,cardiovascular,walk-in-lab,Walk-In Lab,both,45,,6,51,2026-12-30,https://unfinity.co/tests/hs-crp
-hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),86141,cardiovascular,private-md-labs,Private MD Labs,both,55,,0,55,2026-12-30,https://unfinity.co/tests/hs-crp
-hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),86141,cardiovascular,labcorp-ondemand,Labcorp OnDemand,labcorp,69,,0,69,2026-12-30,https://unfinity.co/tests/hs-crp
-hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),86141,cardiovascular,healthlabs,HealthLabs.com,both,79,,0,79,2026-12-30,https://unfinity.co/tests/hs-crp
-hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),86141,cardiovascular,empowerdx,empowerDX,at-home,99,,0,99,2026-12-30,https://unfinity.co/tests/hs-crp
-hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),86141,cardiovascular,mylab-box,myLAB Box,at-home,99,,0,99,2026-12-30,https://unfinity.co/tests/hs-crp
-homocysteine,Homocysteine,83090,cardiovascular,caladx,CalaDX,both,25.2,33.3,0,25.2,2026-12-30,https://unfinity.co/tests/homocysteine
-homocysteine,Homocysteine,83090,cardiovascular,marek-diagnostics,Marek Diagnostics,labcorp,16.36,,10,26.36,2026-12-30,https://unfinity.co/tests/homocysteine
-homocysteine,Homocysteine,83090,cardiovascular,own-your-labs,Own Your Labs,labcorp,28,,0,28,2026-12-30,https://unfinity.co/tests/homocysteine
-homocysteine,Homocysteine,83090,cardiovascular,ulta-lab-tests,Ulta Lab Tests,quest,39.95,,12.95,52.9,2026-12-30,https://unfinity.co/tests/homocysteine
-homocysteine,Homocysteine,83090,cardiovascular,healthlabs,HealthLabs.com,both,68,,0,68,2026-12-30,https://unfinity.co/tests/homocysteine
-homocysteine,Homocysteine,83090,cardiovascular,walk-in-lab,Walk-In Lab,both,69,,6,75,2026-12-30,https://unfinity.co/tests/homocysteine
-homocysteine,Homocysteine,83090,cardiovascular,labcorp-ondemand,Labcorp OnDemand,labcorp,79,,0,79,2026-12-30,https://unfinity.co/tests/homocysteine
-nmr-lipoprofile,NMR LipoProfile (LDL-P & Insulin Resistance Score),83704,cardiovascular,own-your-labs,Own Your Labs,labcorp,55,,0,55,2026-12-30,https://unfinity.co/tests/nmr-lipoprofile
-nmr-lipoprofile,NMR LipoProfile (LDL-P & Insulin Resistance Score),83704,cardiovascular,marek-diagnostics,Marek Diagnostics,labcorp,58,,10,68,2026-12-30,https://unfinity.co/tests/nmr-lipoprofile
-nmr-lipoprofile,NMR LipoProfile (LDL-P & Insulin Resistance Score),83704,cardiovascular,healthlabs,HealthLabs.com,labcorp,113,,0,113,2026-12-30,https://unfinity.co/tests/nmr-lipoprofile
-nmr-lipoprofile,NMR LipoProfile (LDL-P & Insulin Resistance Score),83704,cardiovascular,walk-in-lab,Walk-In Lab,both,180,,6,186,2026-12-30,https://unfinity.co/tests/nmr-lipoprofile
-apoa1,Apolipoprotein A1 (ApoA1),82172,cardiovascular,marek-diagnostics,Marek Diagnostics,labcorp,20,,10,30,2026-12-30,https://unfinity.co/tests/apoa1
-apoa1,Apolipoprotein A1 (ApoA1),82172,cardiovascular,healthlabs,HealthLabs.com,both,44,,0,44,2026-12-30,https://unfinity.co/tests/apoa1
-apoa1,Apolipoprotein A1 (ApoA1),82172,cardiovascular,ulta-lab-tests,Ulta Lab Tests,quest,36.95,,12.95,49.9,2026-12-30,https://unfinity.co/tests/apoa1
-apoa1,Apolipoprotein A1 (ApoA1),82172,cardiovascular,private-md-labs,Private MD Labs,both,85,,0,85,2026-12-30,https://unfinity.co/tests/apoa1
-omega-3-index,Omega-3 & Omega-6 Fatty Acids Index,82542,cardiovascular,marek-diagnostics,Marek Diagnostics,labcorp,55,,10,65,2026-12-30,https://unfinity.co/tests/omega-3-index
-omega-3-index,Omega-3 & Omega-6 Fatty Acids Index,82542,cardiovascular,ulta-lab-tests,Ulta Lab Tests,quest,69,,12.95,81.95,2026-12-30,https://unfinity.co/tests/omega-3-index
-omega-3-index,Omega-3 & Omega-6 Fatty Acids Index,82542,cardiovascular,empowerdx,empowerDX,at-home,99,,0,99,2026-12-30,https://unfinity.co/tests/omega-3-index
-omega-3-index,Omega-3 & Omega-6 Fatty Acids Index,82542,cardiovascular,healthlabs,HealthLabs.com,both,129,,0,129,2026-12-30,https://unfinity.co/tests/omega-3-index
-advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),,panels,own-your-labs,Own Your Labs,labcorp,87.2,,0,87.2,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
-advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),,panels,vitals-vault,Vitals Vault,quest,99,,0,99,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
-advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),,panels,mylab-box,myLAB Box,at-home,99,,0,99,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
-advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),,panels,empowerdx,empowerDX,at-home,149,,0,149,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
-advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),,panels,private-md-labs,Private MD Labs,both,152,,0,152,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
-advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),,panels,labcorp-ondemand,Labcorp OnDemand,labcorp,169,,0,169,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
-advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),,panels,quest-health,Quest Health,quest,179,,6,185,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
-advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),,panels,healthlabs,HealthLabs.com,quest,223,,0,223,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
-advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),,panels,caladx,CalaDX,both,305.1,440.1,0,305.1,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
-fasting-insulin,Fasting Insulin,83525,metabolic,caladx,CalaDX,both,17.1,25.2,0,17.1,2026-12-30,https://unfinity.co/tests/fasting-insulin
-fasting-insulin,Fasting Insulin,83525,metabolic,own-your-labs,Own Your Labs,labcorp,18,,0,18,2026-12-30,https://unfinity.co/tests/fasting-insulin
-fasting-insulin,Fasting Insulin,83525,metabolic,marek-diagnostics,Marek Diagnostics,labcorp,10,,10,20,2026-12-30,https://unfinity.co/tests/fasting-insulin
-fasting-insulin,Fasting Insulin,83525,metabolic,healthlabs,HealthLabs.com,both,29,,0,29,2026-12-30,https://unfinity.co/tests/fasting-insulin
-fasting-insulin,Fasting Insulin,83525,metabolic,jason-health,Jason Health,quest,18,,18,36,2026-12-30,https://unfinity.co/tests/fasting-insulin
-fasting-insulin,Fasting Insulin,83525,metabolic,ulta-lab-tests,Ulta Lab Tests,quest,27.95,,12.95,40.9,2026-12-30,https://unfinity.co/tests/fasting-insulin
-fasting-insulin,Fasting Insulin,83525,metabolic,walk-in-lab,Walk-In Lab,both,35,,6,41,2026-12-30,https://unfinity.co/tests/fasting-insulin
-fasting-insulin,Fasting Insulin,83525,metabolic,private-md-labs,Private MD Labs,both,44,,0,44,2026-12-30,https://unfinity.co/tests/fasting-insulin
-hba1c,Hemoglobin A1c (HbA1c),83036,metabolic,own-your-labs,Own Your Labs,labcorp,11,,0,11,2026-12-30,https://unfinity.co/tests/hba1c
-hba1c,Hemoglobin A1c (HbA1c),83036,metabolic,caladx,CalaDX,both,17.1,22.5,0,17.1,2026-12-30,https://unfinity.co/tests/hba1c
-hba1c,Hemoglobin A1c (HbA1c),83036,metabolic,marek-diagnostics,Marek Diagnostics,labcorp,9,,10,19,2026-12-30,https://unfinity.co/tests/hba1c
-hba1c,Hemoglobin A1c (HbA1c),83036,metabolic,jason-health,Jason Health,quest,10,,18,28,2026-12-30,https://unfinity.co/tests/hba1c
-hba1c,Hemoglobin A1c (HbA1c),83036,metabolic,healthlabs,HealthLabs.com,both,29,,0,29,2026-12-30,https://unfinity.co/tests/hba1c
-hba1c,Hemoglobin A1c (HbA1c),83036,metabolic,private-md-labs,Private MD Labs,both,29,,0,29,2026-12-30,https://unfinity.co/tests/hba1c
-hba1c,Hemoglobin A1c (HbA1c),83036,metabolic,ulta-lab-tests,Ulta Lab Tests,quest,22.95,,12.95,35.9,2026-12-30,https://unfinity.co/tests/hba1c
-hba1c,Hemoglobin A1c (HbA1c),83036,metabolic,labcorp-ondemand,Labcorp OnDemand,labcorp,39,,0,39,2026-12-30,https://unfinity.co/tests/hba1c
-hba1c,Hemoglobin A1c (HbA1c),83036,metabolic,walk-in-lab,Walk-In Lab,both,35,,6,41,2026-12-30,https://unfinity.co/tests/hba1c
-hba1c,Hemoglobin A1c (HbA1c),83036,metabolic,quest-health,Quest Health,quest,39,,6,45,2026-12-30,https://unfinity.co/tests/hba1c
-hba1c,Hemoglobin A1c (HbA1c),83036,metabolic,mylab-box,myLAB Box,at-home,74,,0,74,2026-12-30,https://unfinity.co/tests/hba1c
-hba1c,Hemoglobin A1c (HbA1c),83036,metabolic,empowerdx,empowerDX,at-home,79,,0,79,2026-12-30,https://unfinity.co/tests/hba1c
-cmp,Comprehensive Metabolic Panel (CMP-14),80053,metabolic,own-your-labs,Own Your Labs,labcorp,12.5,,0,12.5,2026-12-30,https://unfinity.co/tests/cmp
-cmp,Comprehensive Metabolic Panel (CMP-14),80053,metabolic,caladx,CalaDX,both,18,23.4,0,18,2026-12-30,https://unfinity.co/tests/cmp
-cmp,Comprehensive Metabolic Panel (CMP-14),80053,metabolic,marek-diagnostics,Marek Diagnostics,labcorp,9,,10,19,2026-12-30,https://unfinity.co/tests/cmp
-cmp,Comprehensive Metabolic Panel (CMP-14),80053,metabolic,jason-health,Jason Health,quest,12,,18,30,2026-12-30,https://unfinity.co/tests/cmp
-cmp,Comprehensive Metabolic Panel (CMP-14),80053,metabolic,ulta-lab-tests,Ulta Lab Tests,quest,21,,12.95,33.95,2026-12-30,https://unfinity.co/tests/cmp
-cmp,Comprehensive Metabolic Panel (CMP-14),80053,metabolic,walk-in-lab,Walk-In Lab,both,30,,6,36,2026-12-30,https://unfinity.co/tests/cmp
-cmp,Comprehensive Metabolic Panel (CMP-14),80053,metabolic,private-md-labs,Private MD Labs,both,37,,0,37,2026-12-30,https://unfinity.co/tests/cmp
-cmp,Comprehensive Metabolic Panel (CMP-14),80053,metabolic,healthlabs,HealthLabs.com,both,39,,0,39,2026-12-30,https://unfinity.co/tests/cmp
-cmp,Comprehensive Metabolic Panel (CMP-14),80053,metabolic,labcorp-ondemand,Labcorp OnDemand,labcorp,49,,0,49,2026-12-30,https://unfinity.co/tests/cmp
-cbc,Complete Blood Count (CBC with Differential),85025,metabolic,own-your-labs,Own Your Labs,labcorp,10.5,,0,10.5,2026-12-30,https://unfinity.co/tests/cbc
-cbc,Complete Blood Count (CBC with Differential),85025,metabolic,caladx,CalaDX,both,17.1,13.5,0,17.1,2026-12-30,https://unfinity.co/tests/cbc
-cbc,Complete Blood Count (CBC with Differential),85025,metabolic,marek-diagnostics,Marek Diagnostics,labcorp,9,,10,19,2026-12-30,https://unfinity.co/tests/cbc
-cbc,Complete Blood Count (CBC with Differential),85025,metabolic,jason-health,Jason Health,quest,8,,18,26,2026-12-30,https://unfinity.co/tests/cbc
-cbc,Complete Blood Count (CBC with Differential),85025,metabolic,healthlabs,HealthLabs.com,both,28,,0,28,2026-12-30,https://unfinity.co/tests/cbc
-cbc,Complete Blood Count (CBC with Differential),85025,metabolic,labcorp-ondemand,Labcorp OnDemand,labcorp,29,,0,29,2026-12-30,https://unfinity.co/tests/cbc
-cbc,Complete Blood Count (CBC with Differential),85025,metabolic,private-md-labs,Private MD Labs,both,29,,0,29,2026-12-30,https://unfinity.co/tests/cbc
-cbc,Complete Blood Count (CBC with Differential),85025,metabolic,walk-in-lab,Walk-In Lab,both,27,,6,33,2026-12-30,https://unfinity.co/tests/cbc
-cbc,Complete Blood Count (CBC with Differential),85025,metabolic,ulta-lab-tests,Ulta Lab Tests,quest,21,,12.95,33.95,2026-12-30,https://unfinity.co/tests/cbc
-bmp,Basic Metabolic Panel (BMP-8),80048,metabolic,own-your-labs,Own Your Labs,labcorp,10.5,,0,10.5,2026-12-30,https://unfinity.co/tests/bmp
-bmp,Basic Metabolic Panel (BMP-8),80048,metabolic,marek-diagnostics,Marek Diagnostics,labcorp,8,,10,18,2026-12-30,https://unfinity.co/tests/bmp
-bmp,Basic Metabolic Panel (BMP-8),80048,metabolic,healthlabs,HealthLabs.com,both,29,,0,29,2026-12-30,https://unfinity.co/tests/bmp
-bmp,Basic Metabolic Panel (BMP-8),80048,metabolic,walk-in-lab,Walk-In Lab,both,29,,6,35,2026-12-30,https://unfinity.co/tests/bmp
-fasting-glucose,Fasting Blood Glucose,82947,metabolic,own-your-labs,Own Your Labs,labcorp,9.5,,0,9.5,2026-12-30,https://unfinity.co/tests/fasting-glucose
-fasting-glucose,Fasting Blood Glucose,82947,metabolic,caladx,CalaDX,both,16.2,14.4,0,16.2,2026-12-30,https://unfinity.co/tests/fasting-glucose
-fasting-glucose,Fasting Blood Glucose,82947,metabolic,marek-diagnostics,Marek Diagnostics,labcorp,7,,10,17,2026-12-30,https://unfinity.co/tests/fasting-glucose
-fasting-glucose,Fasting Blood Glucose,82947,metabolic,healthlabs,HealthLabs.com,both,28,,0,28,2026-12-30,https://unfinity.co/tests/fasting-glucose
-fasting-glucose,Fasting Blood Glucose,82947,metabolic,private-md-labs,Private MD Labs,both,40,,0,40,2026-12-30,https://unfinity.co/tests/fasting-glucose
-uric-acid,Uric Acid,84550,metabolic,own-your-labs,Own Your Labs,labcorp,11,,0,11,2026-12-30,https://unfinity.co/tests/uric-acid
-uric-acid,Uric Acid,84550,metabolic,marek-diagnostics,Marek Diagnostics,labcorp,7,,10,17,2026-12-30,https://unfinity.co/tests/uric-acid
-uric-acid,Uric Acid,84550,metabolic,caladx,CalaDX,both,18,15.3,0,18,2026-12-30,https://unfinity.co/tests/uric-acid
-uric-acid,Uric Acid,84550,metabolic,walk-in-lab,Walk-In Lab,both,29,,6,35,2026-12-30,https://unfinity.co/tests/uric-acid
-uric-acid,Uric Acid,84550,metabolic,healthlabs,HealthLabs.com,both,39,,0,39,2026-12-30,https://unfinity.co/tests/uric-acid
-uric-acid,Uric Acid,84550,metabolic,labcorp-ondemand,Labcorp OnDemand,labcorp,49,,0,49,2026-12-30,https://unfinity.co/tests/uric-acid
-ggt,Gamma-Glutamyl Transferase (GGT),82977,metabolic,own-your-labs,Own Your Labs,labcorp,11.5,,0,11.5,2026-12-30,https://unfinity.co/tests/ggt
-ggt,Gamma-Glutamyl Transferase (GGT),82977,metabolic,marek-diagnostics,Marek Diagnostics,labcorp,7,,10,17,2026-12-30,https://unfinity.co/tests/ggt
-ggt,Gamma-Glutamyl Transferase (GGT),82977,metabolic,caladx,CalaDX,both,18,16.2,0,18,2026-12-30,https://unfinity.co/tests/ggt
-ggt,Gamma-Glutamyl Transferase (GGT),82977,metabolic,healthlabs,HealthLabs.com,both,25,,0,25,2026-12-30,https://unfinity.co/tests/ggt
-ggt,Gamma-Glutamyl Transferase (GGT),82977,metabolic,private-md-labs,Private MD Labs,both,42,,0,42,2026-12-30,https://unfinity.co/tests/ggt
-cystatin-c,Cystatin C with eGFR (Kidney Function),82610,metabolic,caladx,CalaDX,both,37.8,24.3,0,37.8,2026-12-30,https://unfinity.co/tests/cystatin-c
-cystatin-c,Cystatin C with eGFR (Kidney Function),82610,metabolic,own-your-labs,Own Your Labs,labcorp,42,,0,42,2026-12-30,https://unfinity.co/tests/cystatin-c
-cystatin-c,Cystatin C with eGFR (Kidney Function),82610,metabolic,marek-diagnostics,Marek Diagnostics,labcorp,40,,10,50,2026-12-30,https://unfinity.co/tests/cystatin-c
-cystatin-c,Cystatin C with eGFR (Kidney Function),82610,metabolic,ulta-lab-tests,Ulta Lab Tests,quest,49.95,,12.95,62.9,2026-12-30,https://unfinity.co/tests/cystatin-c
-cystatin-c,Cystatin C with eGFR (Kidney Function),82610,metabolic,private-md-labs,Private MD Labs,both,255,,0,255,2026-12-30,https://unfinity.co/tests/cystatin-c
-urinalysis,Complete Urinalysis (Routine),81001,metabolic,own-your-labs,Own Your Labs,labcorp,11.5,,0,11.5,2026-12-30,https://unfinity.co/tests/urinalysis
-urinalysis,Complete Urinalysis (Routine),81001,metabolic,marek-diagnostics,Marek Diagnostics,labcorp,9,,10,19,2026-12-30,https://unfinity.co/tests/urinalysis
-urinalysis,Complete Urinalysis (Routine),81001,metabolic,healthlabs,HealthLabs.com,both,29,,0,29,2026-12-30,https://unfinity.co/tests/urinalysis
-urinalysis,Complete Urinalysis (Routine),81001,metabolic,private-md-labs,Private MD Labs,both,29,,0,29,2026-12-30,https://unfinity.co/tests/urinalysis
-tsh,Thyroid-Stimulating Hormone (TSH),84443,thyroid,own-your-labs,Own Your Labs,labcorp,16.5,,0,16.5,2026-12-30,https://unfinity.co/tests/tsh
-tsh,Thyroid-Stimulating Hormone (TSH),84443,thyroid,marek-diagnostics,Marek Diagnostics,labcorp,9,,10,19,2026-12-30,https://unfinity.co/tests/tsh
-tsh,Thyroid-Stimulating Hormone (TSH),84443,thyroid,caladx,CalaDX,both,26.1,31.5,0,26.1,2026-12-30,https://unfinity.co/tests/tsh
-tsh,Thyroid-Stimulating Hormone (TSH),84443,thyroid,jason-health,Jason Health,quest,14,,18,32,2026-12-30,https://unfinity.co/tests/tsh
-tsh,Thyroid-Stimulating Hormone (TSH),84443,thyroid,ulta-lab-tests,Ulta Lab Tests,quest,22.95,,12.95,35.9,2026-12-30,https://unfinity.co/tests/tsh
-tsh,Thyroid-Stimulating Hormone (TSH),84443,thyroid,healthlabs,HealthLabs.com,both,39,,0,39,2026-12-30,https://unfinity.co/tests/tsh
-tsh,Thyroid-Stimulating Hormone (TSH),84443,thyroid,walk-in-lab,Walk-In Lab,both,35,,6,41,2026-12-30,https://unfinity.co/tests/tsh
-tsh,Thyroid-Stimulating Hormone (TSH),84443,thyroid,private-md-labs,Private MD Labs,both,41,,0,41,2026-12-30,https://unfinity.co/tests/tsh
-tsh,Thyroid-Stimulating Hormone (TSH),84443,thyroid,labcorp-ondemand,Labcorp OnDemand,labcorp,49,,0,49,2026-12-30,https://unfinity.co/tests/tsh
-tsh,Thyroid-Stimulating Hormone (TSH),84443,thyroid,empowerdx,empowerDX,at-home,129,,0,129,2026-12-30,https://unfinity.co/tests/tsh
-free-t3,Free T3 (Triiodothyronine),84481,thyroid,own-your-labs,Own Your Labs,labcorp,27,,0,27,2026-12-30,https://unfinity.co/tests/free-t3
-free-t3,Free T3 (Triiodothyronine),84481,thyroid,marek-diagnostics,Marek Diagnostics,labcorp,20,,10,30,2026-12-30,https://unfinity.co/tests/free-t3
-free-t3,Free T3 (Triiodothyronine),84481,thyroid,caladx,CalaDX,both,36,34.2,0,36,2026-12-30,https://unfinity.co/tests/free-t3
-free-t3,Free T3 (Triiodothyronine),84481,thyroid,ulta-lab-tests,Ulta Lab Tests,quest,32.95,,12.95,45.9,2026-12-30,https://unfinity.co/tests/free-t3
-free-t3,Free T3 (Triiodothyronine),84481,thyroid,walk-in-lab,Walk-In Lab,both,47.2,,6,53.2,2026-12-30,https://unfinity.co/tests/free-t3
-free-t3,Free T3 (Triiodothyronine),84481,thyroid,healthlabs,HealthLabs.com,both,99,,0,99,2026-12-30,https://unfinity.co/tests/free-t3
-free-t4,Free T4 (Thyroxine),84439,thyroid,own-your-labs,Own Your Labs,labcorp,19,,0,19,2026-12-30,https://unfinity.co/tests/free-t4
-free-t4,Free T4 (Thyroxine),84439,thyroid,caladx,CalaDX,both,29.7,34.2,0,29.7,2026-12-30,https://unfinity.co/tests/free-t4
-free-t4,Free T4 (Thyroxine),84439,thyroid,marek-diagnostics,Marek Diagnostics,labcorp,20,,10,30,2026-12-30,https://unfinity.co/tests/free-t4
-free-t4,Free T4 (Thyroxine),84439,thyroid,healthlabs,HealthLabs.com,both,39,,0,39,2026-12-30,https://unfinity.co/tests/free-t4
-free-t4,Free T4 (Thyroxine),84439,thyroid,ulta-lab-tests,Ulta Lab Tests,quest,29.95,,12.95,42.9,2026-12-30,https://unfinity.co/tests/free-t4
-free-t4,Free T4 (Thyroxine),84439,thyroid,private-md-labs,Private MD Labs,both,66,,0,66,2026-12-30,https://unfinity.co/tests/free-t4
-tpo-antibodies,Thyroid Peroxidase (TPO) Antibodies,86376,thyroid,caladx,CalaDX,both,18,28.8,0,18,2026-12-30,https://unfinity.co/tests/tpo-antibodies
-tpo-antibodies,Thyroid Peroxidase (TPO) Antibodies,86376,thyroid,own-your-labs,Own Your Labs,labcorp,30,,0,30,2026-12-30,https://unfinity.co/tests/tpo-antibodies
-tpo-antibodies,Thyroid Peroxidase (TPO) Antibodies,86376,thyroid,marek-diagnostics,Marek Diagnostics,labcorp,40,,10,50,2026-12-30,https://unfinity.co/tests/tpo-antibodies
-tpo-antibodies,Thyroid Peroxidase (TPO) Antibodies,86376,thyroid,ulta-lab-tests,Ulta Lab Tests,quest,44.95,,12.95,57.9,2026-12-30,https://unfinity.co/tests/tpo-antibodies
-tpo-antibodies,Thyroid Peroxidase (TPO) Antibodies,86376,thyroid,healthlabs,HealthLabs.com,both,79,,0,79,2026-12-30,https://unfinity.co/tests/tpo-antibodies
-tpo-antibodies,Thyroid Peroxidase (TPO) Antibodies,86376,thyroid,private-md-labs,Private MD Labs,both,80,,0,80,2026-12-30,https://unfinity.co/tests/tpo-antibodies
-reverse-t3,Reverse T3 (rT3),84482,thyroid,marek-diagnostics,Marek Diagnostics,labcorp,45,,10,55,2026-12-30,https://unfinity.co/tests/reverse-t3
-reverse-t3,Reverse T3 (rT3),84482,thyroid,healthlabs,HealthLabs.com,both,59,,0,59,2026-12-30,https://unfinity.co/tests/reverse-t3
-reverse-t3,Reverse T3 (rT3),84482,thyroid,private-md-labs,Private MD Labs,both,65,,0,65,2026-12-30,https://unfinity.co/tests/reverse-t3
-full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",,panels,labcorp-ondemand,Labcorp OnDemand,labcorp,69,,0,69,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
-full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",,panels,caladx,CalaDX,both,80.1,107.1,0,80.1,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
-full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",,panels,labcorp-ondemand,Labcorp OnDemand,labcorp,89,,0,89,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
-full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",,panels,vitals-vault,Vitals Vault,quest,99,,0,99,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
-full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",,panels,walk-in-lab,Walk-In Lab,both,98,,6,104,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
-full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",,panels,ulta-lab-tests,Ulta Lab Tests,quest,95,,12.95,107.95,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
-full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",,panels,mylab-box,myLAB Box,at-home,139,,0,139,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
-full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",,panels,empowerdx,empowerDX,at-home,149,,0,149,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
-full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",,panels,private-md-labs,Private MD Labs,both,203,,0,203,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
-ana-screen,Antinuclear Antibody (ANA) Screen,86038,thyroid,marek-diagnostics,Marek Diagnostics,labcorp,24,,10,34,2026-12-30,https://unfinity.co/tests/ana-screen
-ana-screen,Antinuclear Antibody (ANA) Screen,86038,thyroid,healthlabs,HealthLabs.com,both,59,,0,59,2026-12-30,https://unfinity.co/tests/ana-screen
-ana-screen,Antinuclear Antibody (ANA) Screen,86038,thyroid,private-md-labs,Private MD Labs,both,64,,0,64,2026-12-30,https://unfinity.co/tests/ana-screen
-esr-sed-rate,Sed Rate (ESR) Inflammation Test,85652,thyroid,marek-diagnostics,Marek Diagnostics,labcorp,10,,10,20,2026-12-30,https://unfinity.co/tests/esr-sed-rate
-esr-sed-rate,Sed Rate (ESR) Inflammation Test,85652,thyroid,private-md-labs,Private MD Labs,both,40,,0,40,2026-12-30,https://unfinity.co/tests/esr-sed-rate
-esr-sed-rate,Sed Rate (ESR) Inflammation Test,85652,thyroid,healthlabs,HealthLabs.com,both,49,,0,49,2026-12-30,https://unfinity.co/tests/esr-sed-rate
-total-testosterone,Total Testosterone Blood Test,84403,hormones,caladx,CalaDX,both,26.1,49.5,0,26.1,2026-12-30,https://unfinity.co/tests/total-testosterone
-total-testosterone,Total Testosterone Blood Test,84403,hormones,own-your-labs,Own Your Labs,labcorp,37.3,,0,37.3,2026-12-30,https://unfinity.co/tests/total-testosterone
-total-testosterone,Total Testosterone Blood Test,84403,hormones,marek-diagnostics,Marek Diagnostics,labcorp,30,,10,40,2026-12-30,https://unfinity.co/tests/total-testosterone
-total-testosterone,Total Testosterone Blood Test,84403,hormones,ulta-lab-tests,Ulta Lab Tests,quest,29.95,,12.95,42.9,2026-12-30,https://unfinity.co/tests/total-testosterone
-total-testosterone,Total Testosterone Blood Test,84403,hormones,healthlabs,HealthLabs.com,both,49,,0,49,2026-12-30,https://unfinity.co/tests/total-testosterone
-total-testosterone,Total Testosterone Blood Test,84403,hormones,private-md-labs,Private MD Labs,both,59,,0,59,2026-12-30,https://unfinity.co/tests/total-testosterone
-total-testosterone,Total Testosterone Blood Test,84403,hormones,walk-in-lab,Walk-In Lab,both,59,,6,65,2026-12-30,https://unfinity.co/tests/total-testosterone
-total-testosterone,Total Testosterone Blood Test,84403,hormones,labcorp-ondemand,Labcorp OnDemand,labcorp,69,,0,69,2026-12-30,https://unfinity.co/tests/total-testosterone
-total-testosterone,Total Testosterone Blood Test,84403,hormones,empowerdx,empowerDX,at-home,69,,0,69,2026-12-30,https://unfinity.co/tests/total-testosterone
-free-testosterone,Free & Total Testosterone Panel,84402,hormones,healthlabs,HealthLabs.com,both,59,,0,59,2026-12-30,https://unfinity.co/tests/free-testosterone
-free-testosterone,Free & Total Testosterone Panel,84402,hormones,ulta-lab-tests,Ulta Lab Tests,quest,57,,12.95,69.95,2026-12-30,https://unfinity.co/tests/free-testosterone
-free-testosterone,Free & Total Testosterone Panel,84402,hormones,marek-diagnostics,Marek Diagnostics,labcorp,60,,10,70,2026-12-30,https://unfinity.co/tests/free-testosterone
-free-testosterone,Free & Total Testosterone Panel,84402,hormones,private-md-labs,Private MD Labs,both,74,,0,74,2026-12-30,https://unfinity.co/tests/free-testosterone
-free-testosterone,Free & Total Testosterone Panel,84402,hormones,walk-in-lab,Walk-In Lab,both,69,,6,75,2026-12-30,https://unfinity.co/tests/free-testosterone
-free-testosterone,Free & Total Testosterone Panel,84402,hormones,labcorp-ondemand,Labcorp OnDemand,labcorp,159,,0,159,2026-12-30,https://unfinity.co/tests/free-testosterone
-estradiol,Estradiol (E2) & Sensitive LC/MS-MS,82670,hormones,marek-diagnostics,Marek Diagnostics,labcorp,20,,10,30,2026-12-30,https://unfinity.co/tests/estradiol
-estradiol,Estradiol (E2) & Sensitive LC/MS-MS,82670,hormones,caladx,CalaDX,both,32.4,75.6,0,32.4,2026-12-30,https://unfinity.co/tests/estradiol
-estradiol,Estradiol (E2) & Sensitive LC/MS-MS,82670,hormones,ulta-lab-tests,Ulta Lab Tests,quest,34.95,,12.95,47.9,2026-12-30,https://unfinity.co/tests/estradiol
-estradiol,Estradiol (E2) & Sensitive LC/MS-MS,82670,hormones,walk-in-lab,Walk-In Lab,both,49,,6,55,2026-12-30,https://unfinity.co/tests/estradiol
-estradiol,Estradiol (E2) & Sensitive LC/MS-MS,82670,hormones,private-md-labs,Private MD Labs,both,71,,0,71,2026-12-30,https://unfinity.co/tests/estradiol
-estradiol,Estradiol (E2) & Sensitive LC/MS-MS,82670,hormones,labcorp-ondemand,Labcorp OnDemand,labcorp,79,,0,79,2026-12-30,https://unfinity.co/tests/estradiol
-estradiol,Estradiol (E2) & Sensitive LC/MS-MS,82670,hormones,healthlabs,HealthLabs.com,both,99,,0,99,2026-12-30,https://unfinity.co/tests/estradiol
-shbg,Sex Hormone-Binding Globulin (SHBG),84270,hormones,caladx,CalaDX,both,33.3,45,0,33.3,2026-12-30,https://unfinity.co/tests/shbg
-shbg,Sex Hormone-Binding Globulin (SHBG),84270,hormones,marek-diagnostics,Marek Diagnostics,labcorp,25,,10,35,2026-12-30,https://unfinity.co/tests/shbg
-shbg,Sex Hormone-Binding Globulin (SHBG),84270,hormones,ulta-lab-tests,Ulta Lab Tests,quest,39.95,,12.95,52.9,2026-12-30,https://unfinity.co/tests/shbg
-shbg,Sex Hormone-Binding Globulin (SHBG),84270,hormones,private-md-labs,Private MD Labs,both,64,,0,64,2026-12-30,https://unfinity.co/tests/shbg
-shbg,Sex Hormone-Binding Globulin (SHBG),84270,hormones,healthlabs,HealthLabs.com,both,69,,0,69,2026-12-30,https://unfinity.co/tests/shbg
-shbg,Sex Hormone-Binding Globulin (SHBG),84270,hormones,walk-in-lab,Walk-In Lab,both,69,,6,75,2026-12-30,https://unfinity.co/tests/shbg
-dhea-s,DHEA-Sulfate (DHEA-S),82627,hormones,caladx,CalaDX,both,23.4,39.6,0,23.4,2026-12-30,https://unfinity.co/tests/dhea-s
-dhea-s,DHEA-Sulfate (DHEA-S),82627,hormones,marek-diagnostics,Marek Diagnostics,labcorp,19,,10,29,2026-12-30,https://unfinity.co/tests/dhea-s
-dhea-s,DHEA-Sulfate (DHEA-S),82627,hormones,ulta-lab-tests,Ulta Lab Tests,quest,36.95,,12.95,49.9,2026-12-30,https://unfinity.co/tests/dhea-s
-dhea-s,DHEA-Sulfate (DHEA-S),82627,hormones,walk-in-lab,Walk-In Lab,both,49,,6,55,2026-12-30,https://unfinity.co/tests/dhea-s
-dhea-s,DHEA-Sulfate (DHEA-S),82627,hormones,private-md-labs,Private MD Labs,both,59,,0,59,2026-12-30,https://unfinity.co/tests/dhea-s
-dhea-s,DHEA-Sulfate (DHEA-S),82627,hormones,labcorp-ondemand,Labcorp OnDemand,labcorp,69,,0,69,2026-12-30,https://unfinity.co/tests/dhea-s
-dhea-s,DHEA-Sulfate (DHEA-S),82627,hormones,healthlabs,HealthLabs.com,both,169,,0,169,2026-12-30,https://unfinity.co/tests/dhea-s
-cortisol,Cortisol (Morning Serum),82533,hormones,caladx,CalaDX,both,20.7,31.5,0,20.7,2026-12-30,https://unfinity.co/tests/cortisol
-cortisol,Cortisol (Morning Serum),82533,hormones,marek-diagnostics,Marek Diagnostics,labcorp,18,,10,28,2026-12-30,https://unfinity.co/tests/cortisol
-cortisol,Cortisol (Morning Serum),82533,hormones,private-md-labs,Private MD Labs,both,41,,0,41,2026-12-30,https://unfinity.co/tests/cortisol
-cortisol,Cortisol (Morning Serum),82533,hormones,ulta-lab-tests,Ulta Lab Tests,quest,31.95,,12.95,44.9,2026-12-30,https://unfinity.co/tests/cortisol
-cortisol,Cortisol (Morning Serum),82533,hormones,walk-in-lab,Walk-In Lab,both,59,,6,65,2026-12-30,https://unfinity.co/tests/cortisol
-cortisol,Cortisol (Morning Serum),82533,hormones,labcorp-ondemand,Labcorp OnDemand,labcorp,89,,0,89,2026-12-30,https://unfinity.co/tests/cortisol
-cortisol,Cortisol (Morning Serum),82533,hormones,healthlabs,HealthLabs.com,both,109,,0,109,2026-12-30,https://unfinity.co/tests/cortisol
-cortisol,Cortisol (Morning Serum),82533,hormones,mylab-box,myLAB Box,at-home,159,,0,159,2026-12-30,https://unfinity.co/tests/cortisol
-prolactin,Prolactin,84146,hormones,caladx,CalaDX,both,21.6,36,0,21.6,2026-12-30,https://unfinity.co/tests/prolactin
-prolactin,Prolactin,84146,hormones,marek-diagnostics,Marek Diagnostics,labcorp,18,,10,28,2026-12-30,https://unfinity.co/tests/prolactin
-prolactin,Prolactin,84146,hormones,private-md-labs,Private MD Labs,both,40,,0,40,2026-12-30,https://unfinity.co/tests/prolactin
-prolactin,Prolactin,84146,hormones,healthlabs,HealthLabs.com,both,59,,0,59,2026-12-30,https://unfinity.co/tests/prolactin
-prolactin,Prolactin,84146,hormones,labcorp-ondemand,Labcorp OnDemand,labcorp,79,,0,79,2026-12-30,https://unfinity.co/tests/prolactin
-lh,Luteinizing Hormone (LH),83002,hormones,caladx,CalaDX,both,18,34.2,0,18,2026-12-30,https://unfinity.co/tests/lh
-lh,Luteinizing Hormone (LH),83002,hormones,marek-diagnostics,Marek Diagnostics,labcorp,15,,10,25,2026-12-30,https://unfinity.co/tests/lh
-lh,Luteinizing Hormone (LH),83002,hormones,private-md-labs,Private MD Labs,both,40,,0,40,2026-12-30,https://unfinity.co/tests/lh
-lh,Luteinizing Hormone (LH),83002,hormones,healthlabs,HealthLabs.com,both,49,,0,49,2026-12-30,https://unfinity.co/tests/lh
-lh,Luteinizing Hormone (LH),83002,hormones,labcorp-ondemand,Labcorp OnDemand,labcorp,49,,0,49,2026-12-30,https://unfinity.co/tests/lh
-fsh,Follicle-Stimulating Hormone (FSH),83001,hormones,caladx,CalaDX,both,18,34.2,0,18,2026-12-30,https://unfinity.co/tests/fsh
-fsh,Follicle-Stimulating Hormone (FSH),83001,hormones,marek-diagnostics,Marek Diagnostics,labcorp,15,,10,25,2026-12-30,https://unfinity.co/tests/fsh
-fsh,Follicle-Stimulating Hormone (FSH),83001,hormones,healthlabs,HealthLabs.com,both,49,,0,49,2026-12-30,https://unfinity.co/tests/fsh
-fsh,Follicle-Stimulating Hormone (FSH),83001,hormones,labcorp-ondemand,Labcorp OnDemand,labcorp,59,,0,59,2026-12-30,https://unfinity.co/tests/fsh
-fsh,Follicle-Stimulating Hormone (FSH),83001,hormones,private-md-labs,Private MD Labs,both,63,,0,63,2026-12-30,https://unfinity.co/tests/fsh
-progesterone,Progesterone,84144,hormones,marek-diagnostics,Marek Diagnostics,labcorp,20,,10,30,2026-12-30,https://unfinity.co/tests/progesterone
-progesterone,Progesterone,84144,hormones,ulta-lab-tests,Ulta Lab Tests,quest,31.95,,12.95,44.9,2026-12-30,https://unfinity.co/tests/progesterone
-progesterone,Progesterone,84144,hormones,healthlabs,HealthLabs.com,both,45,,0,45,2026-12-30,https://unfinity.co/tests/progesterone
-progesterone,Progesterone,84144,hormones,private-md-labs,Private MD Labs,both,56,,0,56,2026-12-30,https://unfinity.co/tests/progesterone
-progesterone,Progesterone,84144,hormones,labcorp-ondemand,Labcorp OnDemand,labcorp,89,,0,89,2026-12-30,https://unfinity.co/tests/progesterone
-igf-1,IGF-1 (Insulin-Like Growth Factor 1),84305,hormones,caladx,CalaDX,both,37.8,37.8,0,37.8,2026-12-30,https://unfinity.co/tests/igf-1
-igf-1,IGF-1 (Insulin-Like Growth Factor 1),84305,hormones,marek-diagnostics,Marek Diagnostics,labcorp,30,,10,40,2026-12-30,https://unfinity.co/tests/igf-1
-igf-1,IGF-1 (Insulin-Like Growth Factor 1),84305,hormones,private-md-labs,Private MD Labs,both,71,,0,71,2026-12-30,https://unfinity.co/tests/igf-1
-igf-1,IGF-1 (Insulin-Like Growth Factor 1),84305,hormones,ulta-lab-tests,Ulta Lab Tests,quest,74,,12.95,86.95,2026-12-30,https://unfinity.co/tests/igf-1
-igf-1,IGF-1 (Insulin-Like Growth Factor 1),84305,hormones,healthlabs,HealthLabs.com,both,129,,0,129,2026-12-30,https://unfinity.co/tests/igf-1
-dht,Dihydrotestosterone (DHT),80327,hormones,caladx,CalaDX,both,45,70.2,0,45,2026-12-30,https://unfinity.co/tests/dht
-dht,Dihydrotestosterone (DHT),80327,hormones,marek-diagnostics,Marek Diagnostics,labcorp,55,,10,65,2026-12-30,https://unfinity.co/tests/dht
-dht,Dihydrotestosterone (DHT),80327,hormones,private-md-labs,Private MD Labs,both,130,,0,130,2026-12-30,https://unfinity.co/tests/dht
-dht,Dihydrotestosterone (DHT),80327,hormones,healthlabs,HealthLabs.com,both,189,,0,189,2026-12-30,https://unfinity.co/tests/dht
-pregnenolone,Pregnenolone,84140,hormones,marek-diagnostics,Marek Diagnostics,labcorp,48,,10,58,2026-12-30,https://unfinity.co/tests/pregnenolone
-pregnenolone,Pregnenolone,84140,hormones,private-md-labs,Private MD Labs,both,171,,0,171,2026-12-30,https://unfinity.co/tests/pregnenolone
-pregnenolone,Pregnenolone,84140,hormones,healthlabs,HealthLabs.com,both,175,,0,175,2026-12-30,https://unfinity.co/tests/pregnenolone
-amh,Anti-Mullerian Hormone (AMH),83520,hormones,caladx,CalaDX,both,38.7,38.7,0,38.7,2026-12-30,https://unfinity.co/tests/amh
-amh,Anti-Mullerian Hormone (AMH),83520,hormones,marek-diagnostics,Marek Diagnostics,labcorp,52,,10,62,2026-12-30,https://unfinity.co/tests/amh
-amh,Anti-Mullerian Hormone (AMH),83520,hormones,healthlabs,HealthLabs.com,both,89,,0,89,2026-12-30,https://unfinity.co/tests/amh
-amh,Anti-Mullerian Hormone (AMH),83520,hormones,mylab-box,myLAB Box,at-home,99,,0,99,2026-12-30,https://unfinity.co/tests/amh
-amh,Anti-Mullerian Hormone (AMH),83520,hormones,labcorp-ondemand,Labcorp OnDemand,labcorp,139,,0,139,2026-12-30,https://unfinity.co/tests/amh
-amh,Anti-Mullerian Hormone (AMH),83520,hormones,private-md-labs,Private MD Labs,both,176,,0,176,2026-12-30,https://unfinity.co/tests/amh
-psa,Prostate-Specific Antigen (Total & Free PSA),84153,hormones,caladx,CalaDX,both,20.7,39.6,0,20.7,2026-12-30,https://unfinity.co/tests/psa
-psa,Prostate-Specific Antigen (Total & Free PSA),84153,hormones,marek-diagnostics,Marek Diagnostics,labcorp,18,,10,28,2026-12-30,https://unfinity.co/tests/psa
-psa,Prostate-Specific Antigen (Total & Free PSA),84153,hormones,ulta-lab-tests,Ulta Lab Tests,quest,39.95,,12.95,52.9,2026-12-30,https://unfinity.co/tests/psa
-psa,Prostate-Specific Antigen (Total & Free PSA),84153,hormones,walk-in-lab,Walk-In Lab,both,49,,6,55,2026-12-30,https://unfinity.co/tests/psa
-psa,Prostate-Specific Antigen (Total & Free PSA),84153,hormones,labcorp-ondemand,Labcorp OnDemand,labcorp,69,,0,69,2026-12-30,https://unfinity.co/tests/psa
-psa,Prostate-Specific Antigen (Total & Free PSA),84153,hormones,private-md-labs,Private MD Labs,both,70,,0,70,2026-12-30,https://unfinity.co/tests/psa
-psa,Prostate-Specific Antigen (Total & Free PSA),84153,hormones,healthlabs,HealthLabs.com,both,89,,0,89,2026-12-30,https://unfinity.co/tests/psa
-vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",82306,vitamins-iron,caladx,CalaDX,both,26.1,49.5,0,26.1,2026-12-30,https://unfinity.co/tests/vitamin-d
-vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",82306,vitamins-iron,marek-diagnostics,Marek Diagnostics,labcorp,32,,10,42,2026-12-30,https://unfinity.co/tests/vitamin-d
-vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",82306,vitamins-iron,jason-health,Jason Health,quest,30,,18,48,2026-12-30,https://unfinity.co/tests/vitamin-d
-vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",82306,vitamins-iron,ulta-lab-tests,Ulta Lab Tests,quest,39,,12.95,51.95,2026-12-30,https://unfinity.co/tests/vitamin-d
-vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",82306,vitamins-iron,own-your-labs,Own Your Labs,labcorp,55.8,,0,55.8,2026-12-30,https://unfinity.co/tests/vitamin-d
-vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",82306,vitamins-iron,healthlabs,HealthLabs.com,both,59,,0,59,2026-12-30,https://unfinity.co/tests/vitamin-d
-vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",82306,vitamins-iron,walk-in-lab,Walk-In Lab,both,59,,6,65,2026-12-30,https://unfinity.co/tests/vitamin-d
-vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",82306,vitamins-iron,empowerdx,empowerDX,at-home,69,,0,69,2026-12-30,https://unfinity.co/tests/vitamin-d
-vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",82306,vitamins-iron,private-md-labs,Private MD Labs,both,86,,0,86,2026-12-30,https://unfinity.co/tests/vitamin-d
-vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",82306,vitamins-iron,labcorp-ondemand,Labcorp OnDemand,labcorp,99,,0,99,2026-12-30,https://unfinity.co/tests/vitamin-d
-vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",82306,vitamins-iron,mylab-box,myLAB Box,at-home,99,,0,99,2026-12-30,https://unfinity.co/tests/vitamin-d
-ferritin,Ferritin (Iron Storage),82728,vitamins-iron,own-your-labs,Own Your Labs,labcorp,18.8,,0,18.8,2026-12-30,https://unfinity.co/tests/ferritin
-ferritin,Ferritin (Iron Storage),82728,vitamins-iron,marek-diagnostics,Marek Diagnostics,labcorp,9,,10,19,2026-12-30,https://unfinity.co/tests/ferritin
-ferritin,Ferritin (Iron Storage),82728,vitamins-iron,caladx,CalaDX,both,21.6,27.9,0,21.6,2026-12-30,https://unfinity.co/tests/ferritin
-ferritin,Ferritin (Iron Storage),82728,vitamins-iron,healthlabs,HealthLabs.com,both,29,,0,29,2026-12-30,https://unfinity.co/tests/ferritin
-ferritin,Ferritin (Iron Storage),82728,vitamins-iron,walk-in-lab,Walk-In Lab,both,29,,6,35,2026-12-30,https://unfinity.co/tests/ferritin
-ferritin,Ferritin (Iron Storage),82728,vitamins-iron,ulta-lab-tests,Ulta Lab Tests,quest,22.95,,12.95,35.9,2026-12-30,https://unfinity.co/tests/ferritin
-ferritin,Ferritin (Iron Storage),82728,vitamins-iron,private-md-labs,Private MD Labs,both,40,,0,40,2026-12-30,https://unfinity.co/tests/ferritin
-ferritin,Ferritin (Iron Storage),82728,vitamins-iron,labcorp-ondemand,Labcorp OnDemand,labcorp,59,,0,59,2026-12-30,https://unfinity.co/tests/ferritin
-ferritin,Ferritin (Iron Storage),82728,vitamins-iron,everlywell,Everlywell,quest,50,,15,65,2026-12-30,https://unfinity.co/tests/ferritin
-iron-tibc,"Iron, TIBC & Transferrin Saturation Panel",83540,vitamins-iron,marek-diagnostics,Marek Diagnostics,labcorp,12,,10,22,2026-12-30,https://unfinity.co/tests/iron-tibc
-iron-tibc,"Iron, TIBC & Transferrin Saturation Panel",83540,vitamins-iron,healthlabs,HealthLabs.com,both,25,,0,25,2026-12-30,https://unfinity.co/tests/iron-tibc
-iron-tibc,"Iron, TIBC & Transferrin Saturation Panel",83540,vitamins-iron,walk-in-lab,Walk-In Lab,both,32,,6,38,2026-12-30,https://unfinity.co/tests/iron-tibc
-vitamin-b12,Vitamin B12 (Cobalamin),82607,vitamins-iron,own-your-labs,Own Your Labs,labcorp,21,,0,21,2026-12-30,https://unfinity.co/tests/vitamin-b12
-vitamin-b12,Vitamin B12 (Cobalamin),82607,vitamins-iron,caladx,CalaDX,both,22.5,26.1,0,22.5,2026-12-30,https://unfinity.co/tests/vitamin-b12
-vitamin-b12,Vitamin B12 (Cobalamin),82607,vitamins-iron,marek-diagnostics,Marek Diagnostics,labcorp,16,,10,26,2026-12-30,https://unfinity.co/tests/vitamin-b12
-vitamin-b12,Vitamin B12 (Cobalamin),82607,vitamins-iron,healthlabs,HealthLabs.com,both,35,,0,35,2026-12-30,https://unfinity.co/tests/vitamin-b12
-vitamin-b12,Vitamin B12 (Cobalamin),82607,vitamins-iron,private-md-labs,Private MD Labs,both,37,,0,37,2026-12-30,https://unfinity.co/tests/vitamin-b12
-vitamin-b12,Vitamin B12 (Cobalamin),82607,vitamins-iron,walk-in-lab,Walk-In Lab,both,39,,6,45,2026-12-30,https://unfinity.co/tests/vitamin-b12
-vitamin-b12,Vitamin B12 (Cobalamin),82607,vitamins-iron,labcorp-ondemand,Labcorp OnDemand,labcorp,49,,0,49,2026-12-30,https://unfinity.co/tests/vitamin-b12
-vitamin-b12,Vitamin B12 (Cobalamin),82607,vitamins-iron,empowerdx,empowerDX,at-home,89,,0,89,2026-12-30,https://unfinity.co/tests/vitamin-b12
-folate,Folate (Vitamin B9),82746,vitamins-iron,caladx,CalaDX,both,18.9,26.1,0,18.9,2026-12-30,https://unfinity.co/tests/folate
-folate,Folate (Vitamin B9),82746,vitamins-iron,marek-diagnostics,Marek Diagnostics,labcorp,16,,10,26,2026-12-30,https://unfinity.co/tests/folate
-folate,Folate (Vitamin B9),82746,vitamins-iron,healthlabs,HealthLabs.com,both,29,,0,29,2026-12-30,https://unfinity.co/tests/folate
-folate,Folate (Vitamin B9),82746,vitamins-iron,ulta-lab-tests,Ulta Lab Tests,quest,27.95,,12.95,40.9,2026-12-30,https://unfinity.co/tests/folate
-folate,Folate (Vitamin B9),82746,vitamins-iron,private-md-labs,Private MD Labs,both,41,,0,41,2026-12-30,https://unfinity.co/tests/folate
-b12-folate-panel,Vitamin B12 & Folate Panel,,panels,healthlabs,HealthLabs.com,both,59,,0,59,2026-12-30,https://unfinity.co/tests/b12-folate-panel
-b12-folate-panel,Vitamin B12 & Folate Panel,,panels,private-md-labs,Private MD Labs,both,79,,0,79,2026-12-30,https://unfinity.co/tests/b12-folate-panel
-b12-folate-panel,Vitamin B12 & Folate Panel,,panels,labcorp-ondemand,Labcorp OnDemand,labcorp,89,,0,89,2026-12-30,https://unfinity.co/tests/b12-folate-panel
-b12-folate-panel,Vitamin B12 & Folate Panel,,panels,empowerdx,empowerDX,at-home,89,,0,89,2026-12-30,https://unfinity.co/tests/b12-folate-panel
-magnesium-rbc,"Magnesium, RBC (Red Blood Cell)",83735,vitamins-iron,marek-diagnostics,Marek Diagnostics,labcorp,20,,10,30,2026-12-30,https://unfinity.co/tests/magnesium-rbc
-magnesium-rbc,"Magnesium, RBC (Red Blood Cell)",83735,vitamins-iron,ulta-lab-tests,Ulta Lab Tests,quest,39.95,,12.95,52.9,2026-12-30,https://unfinity.co/tests/magnesium-rbc
-magnesium-rbc,"Magnesium, RBC (Red Blood Cell)",83735,vitamins-iron,private-md-labs,Private MD Labs,both,72,,0,72,2026-12-30,https://unfinity.co/tests/magnesium-rbc
-magnesium-rbc,"Magnesium, RBC (Red Blood Cell)",83735,vitamins-iron,healthlabs,HealthLabs.com,both,79,,0,79,2026-12-30,https://unfinity.co/tests/magnesium-rbc
-magnesium-serum,"Magnesium, Serum",83735,vitamins-iron,marek-diagnostics,Marek Diagnostics,labcorp,9,,10,19,2026-12-30,https://unfinity.co/tests/magnesium-serum
-magnesium-serum,"Magnesium, Serum",83735,vitamins-iron,private-md-labs,Private MD Labs,both,29,,0,29,2026-12-30,https://unfinity.co/tests/magnesium-serum
-magnesium-serum,"Magnesium, Serum",83735,vitamins-iron,labcorp-ondemand,Labcorp OnDemand,labcorp,39,,0,39,2026-12-30,https://unfinity.co/tests/magnesium-serum
-zinc,Zinc (Plasma / Serum),84630,vitamins-iron,marek-diagnostics,Marek Diagnostics,labcorp,20,,10,30,2026-12-30,https://unfinity.co/tests/zinc
-zinc,Zinc (Plasma / Serum),84630,vitamins-iron,ulta-lab-tests,Ulta Lab Tests,quest,36.95,,12.95,49.9,2026-12-30,https://unfinity.co/tests/zinc
-zinc,Zinc (Plasma / Serum),84630,vitamins-iron,private-md-labs,Private MD Labs,both,58,,0,58,2026-12-30,https://unfinity.co/tests/zinc
-zinc,Zinc (Plasma / Serum),84630,vitamins-iron,labcorp-ondemand,Labcorp OnDemand,labcorp,69,,0,69,2026-12-30,https://unfinity.co/tests/zinc
-celiac-panel,Celiac Disease Antibody Panel (tTG-IgA),83516,screening,labcorp-ondemand,Labcorp OnDemand,labcorp,119,,0,119,2026-12-30,https://unfinity.co/tests/celiac-panel
-celiac-panel,Celiac Disease Antibody Panel (tTG-IgA),83516,screening,healthlabs,HealthLabs.com,both,249,,0,249,2026-12-30,https://unfinity.co/tests/celiac-panel
-celiac-panel,Celiac Disease Antibody Panel (tTG-IgA),83516,screening,empowerdx,empowerDX,at-home,279,,0,279,2026-12-30,https://unfinity.co/tests/celiac-panel
-celiac-panel,Celiac Disease Antibody Panel (tTG-IgA),83516,screening,private-md-labs,Private MD Labs,both,294,,0,294,2026-12-30,https://unfinity.co/tests/celiac-panel
-hiv-test,HIV 4th Generation Antigen/Antibody Test,87389,screening,mylab-box,myLAB Box,at-home,49,,0,49,2026-12-30,https://unfinity.co/tests/hiv-test
-hiv-test,HIV 4th Generation Antigen/Antibody Test,87389,screening,private-md-labs,Private MD Labs,both,60,,0,60,2026-12-30,https://unfinity.co/tests/hiv-test
-hiv-test,HIV 4th Generation Antigen/Antibody Test,87389,screening,labcorp-ondemand,Labcorp OnDemand,labcorp,99,,0,99,2026-12-30,https://unfinity.co/tests/hiv-test
-hiv-test,HIV 4th Generation Antigen/Antibody Test,87389,screening,healthlabs,HealthLabs.com,both,129,,0,129,2026-12-30,https://unfinity.co/tests/hiv-test
-hepatitis-c,Hepatitis C Antibody (HCV) Test,86803,screening,healthlabs,HealthLabs.com,both,24,,0,24,2026-12-30,https://unfinity.co/tests/hepatitis-c
-hepatitis-c,Hepatitis C Antibody (HCV) Test,86803,screening,private-md-labs,Private MD Labs,both,60,,0,60,2026-12-30,https://unfinity.co/tests/hepatitis-c
-hepatitis-c,Hepatitis C Antibody (HCV) Test,86803,screening,labcorp-ondemand,Labcorp OnDemand,labcorp,69,,0,69,2026-12-30,https://unfinity.co/tests/hepatitis-c
-hepatitis-c,Hepatitis C Antibody (HCV) Test,86803,screening,mylab-box,myLAB Box,at-home,79,,0,79,2026-12-30,https://unfinity.co/tests/hepatitis-c
-hepatitis-b,Hepatitis B Surface Antigen / Immunity Test,87340,screening,healthlabs,HealthLabs.com,both,24,,0,24,2026-12-30,https://unfinity.co/tests/hepatitis-b
-hepatitis-b,Hepatitis B Surface Antigen / Immunity Test,87340,screening,private-md-labs,Private MD Labs,both,44,,0,44,2026-12-30,https://unfinity.co/tests/hepatitis-b
-hepatitis-b,Hepatitis B Surface Antigen / Immunity Test,87340,screening,healthlabs,HealthLabs.com,both,48,,0,48,2026-12-30,https://unfinity.co/tests/hepatitis-b
-hepatitis-b,Hepatitis B Surface Antigen / Immunity Test,87340,screening,mylab-box,myLAB Box,at-home,99,,0,99,2026-12-30,https://unfinity.co/tests/hepatitis-b
-blood-type,ABO Blood Type & Rh Factor Test,86900,screening,private-md-labs,Private MD Labs,both,30,,0,30,2026-12-30,https://unfinity.co/tests/blood-type
-blood-type,ABO Blood Type & Rh Factor Test,86900,screening,labcorp-ondemand,Labcorp OnDemand,labcorp,39,,0,39,2026-12-30,https://unfinity.co/tests/blood-type
-blood-type,ABO Blood Type & Rh Factor Test,86900,screening,ulta-lab-tests,Ulta Lab Tests,quest,28,,12.95,40.95,2026-12-30,https://unfinity.co/tests/blood-type
-basic-wellness-panel,Annual Baseline Blood Panel (CBC + CMP + Lipids + TSH + HbA1c),,panels,walk-in-lab,Walk-In Lab,both,49,,6,55,2026-12-30,https://unfinity.co/tests/basic-wellness-panel
-basic-wellness-panel,Annual Baseline Blood Panel (CBC + CMP + Lipids + TSH + HbA1c),,panels,caladx,CalaDX,both,62.1,107.1,0,62.1,2026-12-30,https://unfinity.co/tests/basic-wellness-panel
-basic-wellness-panel,Annual Baseline Blood Panel (CBC + CMP + Lipids + TSH + HbA1c),,panels,own-your-labs,Own Your Labs,labcorp,97.5,,0,97.5,2026-12-30,https://unfinity.co/tests/basic-wellness-panel
-basic-wellness-panel,Annual Baseline Blood Panel (CBC + CMP + Lipids + TSH + HbA1c),,panels,healthlabs,HealthLabs.com,both,99,,0,99,2026-12-30,https://unfinity.co/tests/basic-wellness-panel
-basic-wellness-panel,Annual Baseline Blood Panel (CBC + CMP + Lipids + TSH + HbA1c),,panels,labcorp-ondemand,Labcorp OnDemand,labcorp,99,,0,99,2026-12-30,https://unfinity.co/tests/basic-wellness-panel
-basic-wellness-panel,Annual Baseline Blood Panel (CBC + CMP + Lipids + TSH + HbA1c),,panels,vitals-vault,Vitals Vault,quest,99,,0,99,2026-12-30,https://unfinity.co/tests/basic-wellness-panel
-basic-wellness-panel,Annual Baseline Blood Panel (CBC + CMP + Lipids + TSH + HbA1c),,panels,labcorp-ondemand,Labcorp OnDemand,labcorp,189,,0,189,2026-12-30,https://unfinity.co/tests/basic-wellness-panel
-basic-wellness-panel,Annual Baseline Blood Panel (CBC + CMP + Lipids + TSH + HbA1c),,panels,private-md-labs,Private MD Labs,both,231,,0,231,2026-12-30,https://unfinity.co/tests/basic-wellness-panel
-mens-hormone-panel,Men's Hormone & TRT Baseline Panel,,panels,vitals-vault,Vitals Vault,quest,99,,0,99,2026-12-30,https://unfinity.co/tests/mens-hormone-panel
-mens-hormone-panel,Men's Hormone & TRT Baseline Panel,,panels,empowerdx,empowerDX,at-home,99,,0,99,2026-12-30,https://unfinity.co/tests/mens-hormone-panel
-mens-hormone-panel,Men's Hormone & TRT Baseline Panel,,panels,labcorp-ondemand,Labcorp OnDemand,labcorp,159,,0,159,2026-12-30,https://unfinity.co/tests/mens-hormone-panel
-mens-hormone-panel,Men's Hormone & TRT Baseline Panel,,panels,caladx,CalaDX,both,197.1,350.1,0,197.1,2026-12-30,https://unfinity.co/tests/mens-hormone-panel
-mens-hormone-panel,Men's Hormone & TRT Baseline Panel,,panels,healthlabs,HealthLabs.com,both,199,,0,199,2026-12-30,https://unfinity.co/tests/mens-hormone-panel
-mens-hormone-panel,Men's Hormone & TRT Baseline Panel,,panels,private-md-labs,Private MD Labs,both,215,,0,215,2026-12-30,https://unfinity.co/tests/mens-hormone-panel
-mens-hormone-panel,Men's Hormone & TRT Baseline Panel,,panels,healthlabs,HealthLabs.com,both,299,,0,299,2026-12-30,https://unfinity.co/tests/mens-hormone-panel
-mens-hormone-panel,Men's Hormone & TRT Baseline Panel,,panels,marek-diagnostics,Marek Diagnostics,labcorp,495,,0,495,2026-12-30,https://unfinity.co/tests/mens-hormone-panel
-womens-hormone-panel,Women's Comprehensive Hormone Panel,,panels,vitals-vault,Vitals Vault,quest,99,,0,99,2026-12-30,https://unfinity.co/tests/womens-hormone-panel
-womens-hormone-panel,Women's Comprehensive Hormone Panel,,panels,empowerdx,empowerDX,at-home,149,,0,149,2026-12-30,https://unfinity.co/tests/womens-hormone-panel
-womens-hormone-panel,Women's Comprehensive Hormone Panel,,panels,caladx,CalaDX,both,156.6,287.1,0,156.6,2026-12-30,https://unfinity.co/tests/womens-hormone-panel
-womens-hormone-panel,Women's Comprehensive Hormone Panel,,panels,healthlabs,HealthLabs.com,both,199,,0,199,2026-12-30,https://unfinity.co/tests/womens-hormone-panel
-womens-hormone-panel,Women's Comprehensive Hormone Panel,,panels,private-md-labs,Private MD Labs,both,242,,0,242,2026-12-30,https://unfinity.co/tests/womens-hormone-panel
-womens-hormone-panel,Women's Comprehensive Hormone Panel,,panels,mylab-box,myLAB Box,at-home,259,,0,259,2026-12-30,https://unfinity.co/tests/womens-hormone-panel
-womens-hormone-panel,Women's Comprehensive Hormone Panel,,panels,healthlabs,HealthLabs.com,both,299,,0,299,2026-12-30,https://unfinity.co/tests/womens-hormone-panel
-womens-hormone-panel,Women's Comprehensive Hormone Panel,,panels,marek-diagnostics,Marek Diagnostics,labcorp,495,,0,495,2026-12-30,https://unfinity.co/tests/womens-hormone-panel
-vitamin-deficiency-panel,Essential Vitamin & Nutrient Deficiency Panel,,panels,vitals-vault,Vitals Vault,quest,99,,0,99,2026-12-30,https://unfinity.co/tests/vitamin-deficiency-panel
-vitamin-deficiency-panel,Essential Vitamin & Nutrient Deficiency Panel,,panels,ulta-lab-tests,Ulta Lab Tests,quest,129,,12.95,141.95,2026-12-30,https://unfinity.co/tests/vitamin-deficiency-panel
-vitamin-deficiency-panel,Essential Vitamin & Nutrient Deficiency Panel,,panels,labcorp-ondemand,Labcorp OnDemand,labcorp,169,,0,169,2026-12-30,https://unfinity.co/tests/vitamin-deficiency-panel
-vitamin-deficiency-panel,Essential Vitamin & Nutrient Deficiency Panel,,panels,private-md-labs,Private MD Labs,both,224,,0,224,2026-12-30,https://unfinity.co/tests/vitamin-deficiency-panel
-longevity-membership-comparison,Longevity 100+ Biomarker Membership Comparison (Function vs Superpower vs Vitals Vault vs Mito),,panels,vitals-vault,Vitals Vault,quest,99,,0,99,2026-12-30,https://unfinity.co/tests/longevity-membership-comparison
-longevity-membership-comparison,Longevity 100+ Biomarker Membership Comparison (Function vs Superpower vs Vitals Vault vs Mito),,panels,superpower,Superpower,quest,199,,0,199,2026-12-30,https://unfinity.co/tests/longevity-membership-comparison
-longevity-membership-comparison,Longevity 100+ Biomarker Membership Comparison (Function vs Superpower vs Vitals Vault vs Mito),,panels,mito-health,Mito Health,quest,296.59,,0,296.59,2026-12-30,https://unfinity.co/tests/longevity-membership-comparison
-longevity-membership-comparison,Longevity 100+ Biomarker Membership Comparison (Function vs Superpower vs Vitals Vault vs Mito),,panels,function-health,Function Health,quest,365,,0,365,2026-12-30,https://unfinity.co/tests/longevity-membership-comparison
-longevity-membership-comparison,Longevity 100+ Biomarker Membership Comparison (Function vs Superpower vs Vitals Vault vs Mito),,panels,insidetracker,InsideTracker,quest,489,,0,489,2026-12-30,https://unfinity.co/tests/longevity-membership-comparison
-liver-function-panel,"Liver Function & FIB-4 Panel (ALT, AST, ALP, Bilirubin, GGT)",80076,metabolic,marek-diagnostics,Marek Diagnostics,labcorp,16,,10,26,2026-12-30,https://unfinity.co/tests/liver-function-panel
-liver-function-panel,"Liver Function & FIB-4 Panel (ALT, AST, ALP, Bilirubin, GGT)",80076,metabolic,private-md-labs,Private MD Labs,both,37,,0,37,2026-12-30,https://unfinity.co/tests/liver-function-panel
-liver-function-panel,"Liver Function & FIB-4 Panel (ALT, AST, ALP, Bilirubin, GGT)",80076,metabolic,labcorp-ondemand,Labcorp OnDemand,labcorp,79,,0,79,2026-12-30,https://unfinity.co/tests/liver-function-panel
-kidney-function-panel,"Kidney Function Panel (eGFR, Creatinine, BUN, Microalbumin)",,metabolic,marek-diagnostics,Marek Diagnostics,labcorp,18,,10,28,2026-12-30,https://unfinity.co/tests/kidney-function-panel
-kidney-function-panel,"Kidney Function Panel (eGFR, Creatinine, BUN, Microalbumin)",,metabolic,private-md-labs,Private MD Labs,both,40,,0,40,2026-12-30,https://unfinity.co/tests/kidney-function-panel
-kidney-function-panel,"Kidney Function Panel (eGFR, Creatinine, BUN, Microalbumin)",,metabolic,labcorp-ondemand,Labcorp OnDemand,labcorp,109,,0,109,2026-12-30,https://unfinity.co/tests/kidney-function-panel
-hba1c-cholesterol-panel,Diabetes & Heart Health Panel (HbA1c + Lipid Panel),,panels,own-your-labs,Own Your Labs,labcorp,23.5,,0,23.5,2026-12-30,https://unfinity.co/tests/hba1c-cholesterol-panel
-hba1c-cholesterol-panel,Diabetes & Heart Health Panel (HbA1c + Lipid Panel),,panels,private-md-labs,Private MD Labs,both,74,,0,74,2026-12-30,https://unfinity.co/tests/hba1c-cholesterol-panel
-hba1c-cholesterol-panel,Diabetes & Heart Health Panel (HbA1c + Lipid Panel),,panels,labcorp-ondemand,Labcorp OnDemand,labcorp,99,,0,99,2026-12-30,https://unfinity.co/tests/hba1c-cholesterol-panel
-std-panel,Comprehensive STD / STI 10-to-13 Test Panel,,screening,private-md-labs,Private MD Labs,both,205,,0,205,2026-12-30,https://unfinity.co/tests/std-panel
-std-panel,Comprehensive STD / STI 10-to-13 Test Panel,,screening,ulta-lab-tests,Ulta Lab Tests,quest,198,,12.95,210.95,2026-12-30,https://unfinity.co/tests/std-panel
-std-panel,Comprehensive STD / STI 10-to-13 Test Panel,,screening,healthlabs,HealthLabs.com,both,259,,0,259,2026-12-30,https://unfinity.co/tests/std-panel
-food-allergy-panel,Food Allergy IgE Blood Test Panel,,screening,labcorp-ondemand,Labcorp OnDemand,labcorp,209,,0,209,2026-12-30,https://unfinity.co/tests/food-allergy-panel
-food-allergy-panel,Food Allergy IgE Blood Test Panel,,screening,private-md-labs,Private MD Labs,both,332,,0,332,2026-12-30,https://unfinity.co/tests/food-allergy-panel
-environmental-allergy-panel,Indoor & Outdoor Environmental Allergy IgE Panel,,screening,labcorp-ondemand,Labcorp OnDemand,labcorp,199,,0,199,2026-12-30,https://unfinity.co/tests/environmental-allergy-panel
-environmental-allergy-panel,Indoor & Outdoor Environmental Allergy IgE Panel,,screening,mylab-box,myLAB Box,at-home,199,,0,199,2026-12-30,https://unfinity.co/tests/environmental-allergy-panel
-environmental-allergy-panel,Indoor & Outdoor Environmental Allergy IgE Panel,,screening,private-md-labs,Private MD Labs,both,370,,0,370,2026-12-30,https://unfinity.co/tests/environmental-allergy-panel
-alpha-gal-allergy,Alpha-Gal Red Meat Allergy Blood Test,86003,screening,labcorp-ondemand,Labcorp OnDemand,labcorp,149,,0,149,2026-12-30,https://unfinity.co/tests/alpha-gal-allergy
-alpha-gal-allergy,Alpha-Gal Red Meat Allergy Blood Test,86003,screening,private-md-labs,Private MD Labs,both,160,,0,160,2026-12-30,https://unfinity.co/tests/alpha-gal-allergy
-pre-glp1-lab-panel,Pre-GLP-1 & Weight Loss Baseline Lab Panel,,panels,marek-diagnostics,Marek Diagnostics,labcorp,55,,10,65,2026-12-30,https://unfinity.co/tests/pre-glp1-lab-panel
-pre-glp1-lab-panel,Pre-GLP-1 & Weight Loss Baseline Lab Panel,,panels,own-your-labs,Own Your Labs,labcorp,81,,0,81,2026-12-30,https://unfinity.co/tests/pre-glp1-lab-panel
-pre-glp1-lab-panel,Pre-GLP-1 & Weight Loss Baseline Lab Panel,,panels,vitals-vault,Vitals Vault,quest,99,,0,99,2026-12-30,https://unfinity.co/tests/pre-glp1-lab-panel
-pre-glp1-lab-panel,Pre-GLP-1 & Weight Loss Baseline Lab Panel,,panels,mylab-box,myLAB Box,at-home,159,,0,159,2026-12-30,https://unfinity.co/tests/pre-glp1-lab-panel
-fatigue-anemia-panel,"Fatigue, Iron & Anemia Root-Cause Panel",,panels,vitals-vault,Vitals Vault,quest,99,,0,99,2026-12-30,https://unfinity.co/tests/fatigue-anemia-panel
-fatigue-anemia-panel,"Fatigue, Iron & Anemia Root-Cause Panel",,panels,marek-diagnostics,Marek Diagnostics,labcorp,103,,10,113,2026-12-30,https://unfinity.co/tests/fatigue-anemia-panel
-fatigue-anemia-panel,"Fatigue, Iron & Anemia Root-Cause Panel",,panels,healthlabs,HealthLabs.com,both,149,,0,149,2026-12-30,https://unfinity.co/tests/fatigue-anemia-panel
-pet-allergy-panel,Dog & Cat Pet Allergy IgE Blood Test,86003,screening,private-md-labs,Private MD Labs,both,37,,0,37,2026-12-30,https://unfinity.co/tests/pet-allergy-panel
-pet-allergy-panel,Dog & Cat Pet Allergy IgE Blood Test,86003,screening,labcorp-ondemand,Labcorp OnDemand,labcorp,99,,0,99,2026-12-30,https://unfinity.co/tests/pet-allergy-panel
-calcitriol-active-vitamin-d,"Calcitriol (1,25-Dihydroxy Active Vitamin D)",82652,vitamins-iron,marek-diagnostics,Marek Diagnostics,labcorp,52,,10,62,2026-12-30,https://unfinity.co/tests/calcitriol-active-vitamin-d
-calcitriol-active-vitamin-d,"Calcitriol (1,25-Dihydroxy Active Vitamin D)",82652,vitamins-iron,private-md-labs,Private MD Labs,both,80,,0,80,2026-12-30,https://unfinity.co/tests/calcitriol-active-vitamin-d
-calcitriol-active-vitamin-d,"Calcitriol (1,25-Dihydroxy Active Vitamin D)",82652,vitamins-iron,healthlabs,HealthLabs.com,both,85,,0,85,2026-12-30,https://unfinity.co/tests/calcitriol-active-vitamin-d
+slug,name,kind,category,cpt_code,provider_slug,provider_name,network,product_name,base_price_usd,ny_nj_base_price_usd,order_fee_usd,all_in_open_state_usd,verified_included_slugs,verified_on,url
+apob,Apolipoprotein B (ApoB),biomarker,cardiovascular,82172,own-your-labs,Own Your Labs,labcorp,Apolipoprotein B (ApoB),21.5,,0,21.5,,2026-12-30,https://unfinity.co/tests/apob
+apob,Apolipoprotein B (ApoB),biomarker,cardiovascular,82172,caladx,CalaDX,both,Apolipoprotein B (ApoB),24.3,31.5,0,24.3,,2026-12-30,https://unfinity.co/tests/apob
+apob,Apolipoprotein B (ApoB),biomarker,cardiovascular,82172,marek-diagnostics,Marek Diagnostics,labcorp,Apolipoprotein B (ApoB),20,,10,30,,2026-12-30,https://unfinity.co/tests/apob
+apob,Apolipoprotein B (ApoB),biomarker,cardiovascular,82172,jason-health,Jason Health,quest,Apolipoprotein B (ApoB),18,,18,36,,2026-12-30,https://unfinity.co/tests/apob
+apob,Apolipoprotein B (ApoB),biomarker,cardiovascular,82172,walk-in-lab,Walk-In Lab,both,Apolipoprotein B Blood Test,34,,6,40,,2026-12-30,https://unfinity.co/tests/apob
+apob,Apolipoprotein B (ApoB),biomarker,cardiovascular,82172,ulta-lab-tests,Ulta Lab Tests,quest,Apolipoprotein B (ApoB),36.95,,12.95,49.9,,2026-12-30,https://unfinity.co/tests/apob
+apob,Apolipoprotein B (ApoB),biomarker,cardiovascular,82172,healthlabs,HealthLabs.com,both,Apo B Test: Apolipoprotein B Blood Test,59,,0,59,,2026-12-30,https://unfinity.co/tests/apob
+apob,Apolipoprotein B (ApoB),biomarker,cardiovascular,82172,private-md-labs,Private MD Labs,both,Heart Attack Risk Assessment (ApoA1 + ApoB),68,,0,68,,2026-12-30,https://unfinity.co/tests/apob
+apob,Apolipoprotein B (ApoB),biomarker,cardiovascular,82172,labcorp-ondemand,Labcorp OnDemand,labcorp,ApoB Blood Test for Cardiovascular Risk,69,,0,69,,2026-12-30,https://unfinity.co/tests/apob
+lpa,Lipoprotein(a) [Lp(a)],biomarker,cardiovascular,83695,caladx,CalaDX,both,Lipoprotein(a),31.5,22.5,0,31.5,,2026-12-30,https://unfinity.co/tests/lpa
+lpa,Lipoprotein(a) [Lp(a)],biomarker,cardiovascular,83695,own-your-labs,Own Your Labs,labcorp,Lipoprotein(a) [Lp(a)],35.2,,0,35.2,,2026-12-30,https://unfinity.co/tests/lpa
+lpa,Lipoprotein(a) [Lp(a)],biomarker,cardiovascular,83695,marek-diagnostics,Marek Diagnostics,labcorp,Lipoprotein(a) [Lp(a)],32.5,,10,42.5,,2026-12-30,https://unfinity.co/tests/lpa
+lpa,Lipoprotein(a) [Lp(a)],biomarker,cardiovascular,83695,jason-health,Jason Health,quest,Lipoprotein(a),25,,18,43,,2026-12-30,https://unfinity.co/tests/lpa
+lpa,Lipoprotein(a) [Lp(a)],biomarker,cardiovascular,83695,healthlabs,HealthLabs.com,both,Lipoprotein (a) Test: Lp(a) Blood Test,49,,0,49,,2026-12-30,https://unfinity.co/tests/lpa
+lpa,Lipoprotein(a) [Lp(a)],biomarker,cardiovascular,83695,labcorp-ondemand,Labcorp OnDemand,labcorp,Lp(a) Blood Test for Heart Risk Insights,49,,0,49,,2026-12-30,https://unfinity.co/tests/lpa
+lpa,Lipoprotein(a) [Lp(a)],biomarker,cardiovascular,83695,ulta-lab-tests,Ulta Lab Tests,quest,Lipoprotein(a) Blood Test,38.95,,12.95,51.9,,2026-12-30,https://unfinity.co/tests/lpa
+lpa,Lipoprotein(a) [Lp(a)],biomarker,cardiovascular,83695,walk-in-lab,Walk-In Lab,both,Lipoprotein(a) Blood Test,48,,6,54,,2026-12-30,https://unfinity.co/tests/lpa
+lpa,Lipoprotein(a) [Lp(a)],biomarker,cardiovascular,83695,private-md-labs,Private MD Labs,both,Lipoprotein(a) Blood Test,67,,0,67,,2026-12-30,https://unfinity.co/tests/lpa
+lpa,Lipoprotein(a) [Lp(a)],biomarker,cardiovascular,83695,empowerdx,empowerDX,at-home,Lp(a) - Lipoprotein(a) At-Home Kit,99,,0,99,,2026-12-30,https://unfinity.co/tests/lpa
+lipid-panel,Standard Lipid Panel (Cholesterol),biomarker,cardiovascular,80061,own-your-labs,Own Your Labs,labcorp,Lipid Panel,12.5,,0,12.5,,2026-12-30,https://unfinity.co/tests/lipid-panel
+lipid-panel,Standard Lipid Panel (Cholesterol),biomarker,cardiovascular,80061,marek-diagnostics,Marek Diagnostics,labcorp,Lipid Panel,9,,10,19,,2026-12-30,https://unfinity.co/tests/lipid-panel
+lipid-panel,Standard Lipid Panel (Cholesterol),biomarker,cardiovascular,80061,caladx,CalaDX,both,Lipid panel,20.7,18,0,20.7,,2026-12-30,https://unfinity.co/tests/lipid-panel
+lipid-panel,Standard Lipid Panel (Cholesterol),biomarker,cardiovascular,80061,jason-health,Jason Health,quest,Lipid Panel,10,,18,28,,2026-12-30,https://unfinity.co/tests/lipid-panel
+lipid-panel,Standard Lipid Panel (Cholesterol),biomarker,cardiovascular,80061,ulta-lab-tests,Ulta Lab Tests,quest,Lipid Panel,21,,12.95,33.95,,2026-12-30,https://unfinity.co/tests/lipid-panel
+lipid-panel,Standard Lipid Panel (Cholesterol),biomarker,cardiovascular,80061,healthlabs,HealthLabs.com,both,Lipid Panel Blood Test,35,,0,35,,2026-12-30,https://unfinity.co/tests/lipid-panel
+lipid-panel,Standard Lipid Panel (Cholesterol),biomarker,cardiovascular,80061,walk-in-lab,Walk-In Lab,both,Lipid Panel Blood Test,33,,6,39,,2026-12-30,https://unfinity.co/tests/lipid-panel
+lipid-panel,Standard Lipid Panel (Cholesterol),biomarker,cardiovascular,80061,private-md-labs,Private MD Labs,both,Lipid Panel Blood Test,48,,0,48,,2026-12-30,https://unfinity.co/tests/lipid-panel
+lipid-panel,Standard Lipid Panel (Cholesterol),biomarker,cardiovascular,80061,labcorp-ondemand,Labcorp OnDemand,labcorp,Cholesterol & Lipid Panel Test,59,,0,59,,2026-12-30,https://unfinity.co/tests/lipid-panel
+lipid-panel,Standard Lipid Panel (Cholesterol),biomarker,cardiovascular,80061,mylab-box,myLAB Box,at-home,At-Home Cholesterol Test Kit,89,,0,89,,2026-12-30,https://unfinity.co/tests/lipid-panel
+lipid-panel,Standard Lipid Panel (Cholesterol),biomarker,cardiovascular,80061,empowerdx,empowerDX,at-home,cholesterol DX At-Home Kit,99,,0,99,,2026-12-30,https://unfinity.co/tests/lipid-panel
+hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),biomarker,cardiovascular,86141,own-your-labs,Own Your Labs,labcorp,hs-CRP (Cardiac),18,,0,18,,2026-12-30,https://unfinity.co/tests/hs-crp
+hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),biomarker,cardiovascular,86141,marek-diagnostics,Marek Diagnostics,labcorp,"C-Reactive Protein, Cardiac (hs-CRP)",9,,10,19,,2026-12-30,https://unfinity.co/tests/hs-crp
+hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),biomarker,cardiovascular,86141,caladx,CalaDX,both,"C-reactive protein, high-sensitivity (hs-CRP)",21.6,23.4,0,21.6,,2026-12-30,https://unfinity.co/tests/hs-crp
+hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),biomarker,cardiovascular,86141,ulta-lab-tests,Ulta Lab Tests,quest,hs-CRP Blood Test,28.95,,12.95,41.9,,2026-12-30,https://unfinity.co/tests/hs-crp
+hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),biomarker,cardiovascular,86141,walk-in-lab,Walk-In Lab,both,C-Reactive Protein (hs-CRP),45,,6,51,,2026-12-30,https://unfinity.co/tests/hs-crp
+hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),biomarker,cardiovascular,86141,private-md-labs,Private MD Labs,both,hs-CRP Test (High-Sensitivity CRP),55,,0,55,,2026-12-30,https://unfinity.co/tests/hs-crp
+hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),biomarker,cardiovascular,86141,labcorp-ondemand,Labcorp OnDemand,labcorp,hs-CRP Test: Measure Inflammation,69,,0,69,,2026-12-30,https://unfinity.co/tests/hs-crp
+hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),biomarker,cardiovascular,86141,healthlabs,HealthLabs.com,both,hs-CRP Test (High-Sensitivity CRP),79,,0,79,,2026-12-30,https://unfinity.co/tests/hs-crp
+hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),biomarker,cardiovascular,86141,empowerdx,empowerDX,at-home,Inflammation (hs-CRP) At-Home Kit,99,,0,99,,2026-12-30,https://unfinity.co/tests/hs-crp
+hs-crp,High-Sensitivity C-Reactive Protein (hs-CRP),biomarker,cardiovascular,86141,mylab-box,myLAB Box,at-home,At-Home Inflammation (hs-CRP) Test,99,,0,99,,2026-12-30,https://unfinity.co/tests/hs-crp
+homocysteine,Homocysteine,biomarker,cardiovascular,83090,caladx,CalaDX,both,Homocysteine,25.2,33.3,0,25.2,,2026-12-30,https://unfinity.co/tests/homocysteine
+homocysteine,Homocysteine,biomarker,cardiovascular,83090,marek-diagnostics,Marek Diagnostics,labcorp,Homocysteine,16.36,,10,26.36,,2026-12-30,https://unfinity.co/tests/homocysteine
+homocysteine,Homocysteine,biomarker,cardiovascular,83090,own-your-labs,Own Your Labs,labcorp,Homocysteine,28,,0,28,,2026-12-30,https://unfinity.co/tests/homocysteine
+homocysteine,Homocysteine,biomarker,cardiovascular,83090,ulta-lab-tests,Ulta Lab Tests,quest,Homocysteine Blood Test,39.95,,12.95,52.9,,2026-12-30,https://unfinity.co/tests/homocysteine
+homocysteine,Homocysteine,biomarker,cardiovascular,83090,healthlabs,HealthLabs.com,both,Homocysteine Blood Test,68,,0,68,,2026-12-30,https://unfinity.co/tests/homocysteine
+homocysteine,Homocysteine,biomarker,cardiovascular,83090,walk-in-lab,Walk-In Lab,both,Homocysteine Blood Test,69,,6,75,,2026-12-30,https://unfinity.co/tests/homocysteine
+homocysteine,Homocysteine,biomarker,cardiovascular,83090,labcorp-ondemand,Labcorp OnDemand,labcorp,Homocysteine Test,79,,0,79,,2026-12-30,https://unfinity.co/tests/homocysteine
+nmr-lipoprofile,NMR LipoProfile (LDL-P & Insulin Resistance Score),biomarker,cardiovascular,83704,own-your-labs,Own Your Labs,labcorp,NMR LipoProfile with Lipids & IR Markers,55,,0,55,,2026-12-30,https://unfinity.co/tests/nmr-lipoprofile
+nmr-lipoprofile,NMR LipoProfile (LDL-P & Insulin Resistance Score),biomarker,cardiovascular,83704,marek-diagnostics,Marek Diagnostics,labcorp,NMR LipoProfile,58,,10,68,,2026-12-30,https://unfinity.co/tests/nmr-lipoprofile
+nmr-lipoprofile,NMR LipoProfile (LDL-P & Insulin Resistance Score),biomarker,cardiovascular,83704,healthlabs,HealthLabs.com,labcorp,NMR LipoProfile With Insulin Resistance Markers,113,,0,113,,2026-12-30,https://unfinity.co/tests/nmr-lipoprofile
+nmr-lipoprofile,NMR LipoProfile (LDL-P & Insulin Resistance Score),biomarker,cardiovascular,83704,walk-in-lab,Walk-In Lab,both,"Lipoprotein Fractionation, NMR with Lipid Panel",180,,6,186,,2026-12-30,https://unfinity.co/tests/nmr-lipoprofile
+apoa1,Apolipoprotein A1 (ApoA1),biomarker,cardiovascular,82172,marek-diagnostics,Marek Diagnostics,labcorp,Apolipoprotein A1,20,,10,30,,2026-12-30,https://unfinity.co/tests/apoa1
+apoa1,Apolipoprotein A1 (ApoA1),biomarker,cardiovascular,82172,healthlabs,HealthLabs.com,both,Apolipoprotein A1 Blood Test,44,,0,44,,2026-12-30,https://unfinity.co/tests/apoa1
+apoa1,Apolipoprotein A1 (ApoA1),biomarker,cardiovascular,82172,ulta-lab-tests,Ulta Lab Tests,quest,Apolipoprotein A1,36.95,,12.95,49.9,,2026-12-30,https://unfinity.co/tests/apoa1
+apoa1,Apolipoprotein A1 (ApoA1),biomarker,cardiovascular,82172,private-md-labs,Private MD Labs,both,Apolipoprotein A1 Blood Test,85,,0,85,,2026-12-30,https://unfinity.co/tests/apoa1
+omega-3-index,Omega-3 & Omega-6 Fatty Acids Index,biomarker,cardiovascular,82542,marek-diagnostics,Marek Diagnostics,labcorp,"OmegaCheck (EPA, DPA, DHA via LC/MS)",55,,10,65,,2026-12-30,https://unfinity.co/tests/omega-3-index
+omega-3-index,Omega-3 & Omega-6 Fatty Acids Index,biomarker,cardiovascular,82542,ulta-lab-tests,Ulta Lab Tests,quest,OmegaCheck Fatty Acids Panel,69,,12.95,81.95,,2026-12-30,https://unfinity.co/tests/omega-3-index
+omega-3-index,Omega-3 & Omega-6 Fatty Acids Index,biomarker,cardiovascular,82542,empowerdx,empowerDX,at-home,omega DX At-Home Kit,99,,0,99,,2026-12-30,https://unfinity.co/tests/omega-3-index
+omega-3-index,Omega-3 & Omega-6 Fatty Acids Index,biomarker,cardiovascular,82542,healthlabs,HealthLabs.com,both,Omega-3 & 6 Fatty Acids Test,129,,0,129,,2026-12-30,https://unfinity.co/tests/omega-3-index
+advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),panel,panels,,own-your-labs,Own Your Labs,labcorp,A-La-Carte Labcorp Heart Bundle (Lipids + ApoB + Lp(a) + hs-CRP),87.2,,0,87.2,lipid-panel|apob|lpa|hs-crp,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
+advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),panel,panels,,mylab-box,myLAB Box,at-home,"At-Home Heart Health Test Kit (Lipids, hs-CRP, HbA1c)",99,,0,99,lipid-panel|hs-crp|hba1c,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
+advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),panel,panels,,empowerdx,empowerDX,at-home,"Premium Heart Health At-Home Test (ApoB, Lp(a), hs-CRP)",149,,0,149,apob|lpa|hs-crp,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
+advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),panel,panels,,private-md-labs,Private MD Labs,both,Cardio IQ Advanced Lipid Panel,152,,0,152,lipid-panel|apob|lpa|hs-crp,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
+advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),panel,panels,,caladx,CalaDX,both,Cardiac Check Panel,161.1,179.1,0,161.1,apob|lpa|hs-crp|homocysteine|hba1c|cystatin-c|fasting-insulin|cbc|cmp,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
+advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),panel,panels,,labcorp-ondemand,Labcorp OnDemand,labcorp,Complete Heart Health Test with ApoB,169,,0,169,lipid-panel|apob|lpa|hs-crp,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
+advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),panel,panels,,quest-health,Quest Health,quest,"Heart Health Panel with ApoB, Lp(a) & hs-CRP",179,,6,185,lipid-panel|apob|lpa|hs-crp,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
+advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),panel,panels,,vitals-vault,Vitals Vault,quest,"Advanced Blood Panel (Includes ApoB, Lipids, hs-CRP & Core Markers)",199,,0,199,lipid-panel|apob|hs-crp|cbc|cmp|hba1c|tsh|ferritin|iron-tibc|vitamin-d|vitamin-b12|uric-acid|ggt,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
+advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),panel,panels,,healthlabs,HealthLabs.com,quest,Cardio IQ Advanced Lipid Panel with Inflammation,223,,0,223,lipid-panel|apob|lpa|hs-crp,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
+advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),panel,panels,,caladx,CalaDX,both,Total Cardiac Panel,305.1,440.1,0,305.1,lipid-panel|apob|lpa|hs-crp|homocysteine|uric-acid|hba1c|fasting-insulin|cmp|cbc|tsh|free-t3|free-t4|omega-3-index,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
+advanced-heart-panel,Advanced Heart Health Panel (Lipids + ApoB + Lp(a) + hs-CRP),panel,panels,,vitals-vault,Vitals Vault,quest,"Max Blood Panel (Includes ApoB, Lp(a), Lipids & hs-CRP)",399,,0,399,lipid-panel|apob|lpa|hs-crp|cbc|cmp|hba1c|tsh|ferritin|iron-tibc|vitamin-d|vitamin-b12|uric-acid|ggt,2026-12-30,https://unfinity.co/tests/advanced-heart-panel
+fasting-insulin,Fasting Insulin,biomarker,metabolic,83525,caladx,CalaDX,both,Insulin,17.1,25.2,0,17.1,,2026-12-30,https://unfinity.co/tests/fasting-insulin
+fasting-insulin,Fasting Insulin,biomarker,metabolic,83525,own-your-labs,Own Your Labs,labcorp,Fasting Insulin,18,,0,18,,2026-12-30,https://unfinity.co/tests/fasting-insulin
+fasting-insulin,Fasting Insulin,biomarker,metabolic,83525,marek-diagnostics,Marek Diagnostics,labcorp,"Insulin, Fasting",10,,10,20,,2026-12-30,https://unfinity.co/tests/fasting-insulin
+fasting-insulin,Fasting Insulin,biomarker,metabolic,83525,healthlabs,HealthLabs.com,both,Fasting Insulin Test,29,,0,29,,2026-12-30,https://unfinity.co/tests/fasting-insulin
+fasting-insulin,Fasting Insulin,biomarker,metabolic,83525,jason-health,Jason Health,quest,"Insulin, Fasting",18,,18,36,,2026-12-30,https://unfinity.co/tests/fasting-insulin
+fasting-insulin,Fasting Insulin,biomarker,metabolic,83525,ulta-lab-tests,Ulta Lab Tests,quest,Insulin Blood Test,27.95,,12.95,40.9,,2026-12-30,https://unfinity.co/tests/fasting-insulin
+fasting-insulin,Fasting Insulin,biomarker,metabolic,83525,walk-in-lab,Walk-In Lab,both,Insulin Fasting Blood Test,35,,6,41,,2026-12-30,https://unfinity.co/tests/fasting-insulin
+fasting-insulin,Fasting Insulin,biomarker,metabolic,83525,private-md-labs,Private MD Labs,both,Fasting Insulin Blood Test,44,,0,44,,2026-12-30,https://unfinity.co/tests/fasting-insulin
+hba1c,Hemoglobin A1c (HbA1c),biomarker,metabolic,83036,own-your-labs,Own Your Labs,labcorp,Hemoglobin A1c (HbA1c),11,,0,11,,2026-12-30,https://unfinity.co/tests/hba1c
+hba1c,Hemoglobin A1c (HbA1c),biomarker,metabolic,83036,caladx,CalaDX,both,Hemoglobin A1c,17.1,22.5,0,17.1,,2026-12-30,https://unfinity.co/tests/hba1c
+hba1c,Hemoglobin A1c (HbA1c),biomarker,metabolic,83036,marek-diagnostics,Marek Diagnostics,labcorp,Hemoglobin A1c,9,,10,19,,2026-12-30,https://unfinity.co/tests/hba1c
+hba1c,Hemoglobin A1c (HbA1c),biomarker,metabolic,83036,jason-health,Jason Health,quest,Hemoglobin A1c,10,,18,28,,2026-12-30,https://unfinity.co/tests/hba1c
+hba1c,Hemoglobin A1c (HbA1c),biomarker,metabolic,83036,healthlabs,HealthLabs.com,both,A1c Test: Hemoglobin A1c Blood Test,29,,0,29,,2026-12-30,https://unfinity.co/tests/hba1c
+hba1c,Hemoglobin A1c (HbA1c),biomarker,metabolic,83036,private-md-labs,Private MD Labs,both,Hemoglobin A1c Test (HbA1c),29,,0,29,,2026-12-30,https://unfinity.co/tests/hba1c
+hba1c,Hemoglobin A1c (HbA1c),biomarker,metabolic,83036,ulta-lab-tests,Ulta Lab Tests,quest,Hemoglobin A1c Blood Test,22.95,,12.95,35.9,,2026-12-30,https://unfinity.co/tests/hba1c
+hba1c,Hemoglobin A1c (HbA1c),biomarker,metabolic,83036,labcorp-ondemand,Labcorp OnDemand,labcorp,Diabetes Screening: HbA1c Blood Test,39,,0,39,,2026-12-30,https://unfinity.co/tests/hba1c
+hba1c,Hemoglobin A1c (HbA1c),biomarker,metabolic,83036,walk-in-lab,Walk-In Lab,both,Hemoglobin (Hb) A1c Blood Test,35,,6,41,,2026-12-30,https://unfinity.co/tests/hba1c
+hba1c,Hemoglobin A1c (HbA1c),biomarker,metabolic,83036,quest-health,Quest Health,quest,Hemoglobin A1c (HbA1c) Test,39,,6,45,,2026-12-30,https://unfinity.co/tests/hba1c
+hba1c,Hemoglobin A1c (HbA1c),biomarker,metabolic,83036,mylab-box,myLAB Box,at-home,Diabetes Hemoglobin A1c At-Home Test,74,,0,74,,2026-12-30,https://unfinity.co/tests/hba1c
+hba1c,Hemoglobin A1c (HbA1c),biomarker,metabolic,83036,empowerdx,empowerDX,at-home,Diabetes (HbA1c) At-Home Kit,79,,0,79,,2026-12-30,https://unfinity.co/tests/hba1c
+cmp,Comprehensive Metabolic Panel (CMP-14),biomarker,metabolic,80053,own-your-labs,Own Your Labs,labcorp,Comprehensive Metabolic Panel (CMP-14),12.5,,0,12.5,,2026-12-30,https://unfinity.co/tests/cmp
+cmp,Comprehensive Metabolic Panel (CMP-14),biomarker,metabolic,80053,caladx,CalaDX,both,Comprehensive metabolic panel (CMP),18,23.4,0,18,,2026-12-30,https://unfinity.co/tests/cmp
+cmp,Comprehensive Metabolic Panel (CMP-14),biomarker,metabolic,80053,marek-diagnostics,Marek Diagnostics,labcorp,Comprehensive Metabolic Panel (CMP),9,,10,19,,2026-12-30,https://unfinity.co/tests/cmp
+cmp,Comprehensive Metabolic Panel (CMP-14),biomarker,metabolic,80053,jason-health,Jason Health,quest,Comprehensive Metabolic Panel (CMP),12,,18,30,,2026-12-30,https://unfinity.co/tests/cmp
+cmp,Comprehensive Metabolic Panel (CMP-14),biomarker,metabolic,80053,ulta-lab-tests,Ulta Lab Tests,quest,Comprehensive Metabolic Panel (CMP),21,,12.95,33.95,,2026-12-30,https://unfinity.co/tests/cmp
+cmp,Comprehensive Metabolic Panel (CMP-14),biomarker,metabolic,80053,walk-in-lab,Walk-In Lab,both,Comprehensive Metabolic Panel (CMP-14) with eGFR,30,,6,36,,2026-12-30,https://unfinity.co/tests/cmp
+cmp,Comprehensive Metabolic Panel (CMP-14),biomarker,metabolic,80053,private-md-labs,Private MD Labs,both,Comprehensive Metabolic Panel with eGFR,37,,0,37,,2026-12-30,https://unfinity.co/tests/cmp
+cmp,Comprehensive Metabolic Panel (CMP-14),biomarker,metabolic,80053,healthlabs,HealthLabs.com,both,Comprehensive Metabolic Panel (CMP),39,,0,39,,2026-12-30,https://unfinity.co/tests/cmp
+cmp,Comprehensive Metabolic Panel (CMP-14),biomarker,metabolic,80053,labcorp-ondemand,Labcorp OnDemand,labcorp,Comprehensive Metabolic Panel,49,,0,49,,2026-12-30,https://unfinity.co/tests/cmp
+cbc,Complete Blood Count (CBC with Differential),biomarker,metabolic,85025,own-your-labs,Own Your Labs,labcorp,CBC with Differential/Platelet,10.5,,0,10.5,,2026-12-30,https://unfinity.co/tests/cbc
+cbc,Complete Blood Count (CBC with Differential),biomarker,metabolic,85025,caladx,CalaDX,both,Complete blood count (CBC),17.1,13.5,0,17.1,,2026-12-30,https://unfinity.co/tests/cbc
+cbc,Complete Blood Count (CBC with Differential),biomarker,metabolic,85025,marek-diagnostics,Marek Diagnostics,labcorp,CBC with Differential,9,,10,19,,2026-12-30,https://unfinity.co/tests/cbc
+cbc,Complete Blood Count (CBC with Differential),biomarker,metabolic,85025,jason-health,Jason Health,quest,CBC with Differential,8,,18,26,,2026-12-30,https://unfinity.co/tests/cbc
+cbc,Complete Blood Count (CBC with Differential),biomarker,metabolic,85025,healthlabs,HealthLabs.com,both,CBC Blood Test With Differential,28,,0,28,,2026-12-30,https://unfinity.co/tests/cbc
+cbc,Complete Blood Count (CBC with Differential),biomarker,metabolic,85025,labcorp-ondemand,Labcorp OnDemand,labcorp,Complete Blood Count (CBC) Test,29,,0,29,,2026-12-30,https://unfinity.co/tests/cbc
+cbc,Complete Blood Count (CBC with Differential),biomarker,metabolic,85025,private-md-labs,Private MD Labs,both,Complete Blood Count (CBC) with Differential,29,,0,29,,2026-12-30,https://unfinity.co/tests/cbc
+cbc,Complete Blood Count (CBC with Differential),biomarker,metabolic,85025,walk-in-lab,Walk-In Lab,both,Complete Blood Count (CBC) with Differential,27,,6,33,,2026-12-30,https://unfinity.co/tests/cbc
+cbc,Complete Blood Count (CBC with Differential),biomarker,metabolic,85025,ulta-lab-tests,Ulta Lab Tests,quest,CBC with Differential,21,,12.95,33.95,,2026-12-30,https://unfinity.co/tests/cbc
+bmp,Basic Metabolic Panel (BMP-8),biomarker,metabolic,80048,own-your-labs,Own Your Labs,labcorp,Basic Metabolic Panel,10.5,,0,10.5,,2026-12-30,https://unfinity.co/tests/bmp
+bmp,Basic Metabolic Panel (BMP-8),biomarker,metabolic,80048,marek-diagnostics,Marek Diagnostics,labcorp,Basic Metabolic Panel (BMP),8,,10,18,,2026-12-30,https://unfinity.co/tests/bmp
+bmp,Basic Metabolic Panel (BMP-8),biomarker,metabolic,80048,healthlabs,HealthLabs.com,both,Basic Metabolic Panel (BMP),29,,0,29,,2026-12-30,https://unfinity.co/tests/bmp
+bmp,Basic Metabolic Panel (BMP-8),biomarker,metabolic,80048,walk-in-lab,Walk-In Lab,both,Basic Metabolic Panel (BMP8) Blood Test,29,,6,35,,2026-12-30,https://unfinity.co/tests/bmp
+fasting-glucose,Fasting Blood Glucose,biomarker,metabolic,82947,own-your-labs,Own Your Labs,labcorp,"Glucose, Plasma",9.5,,0,9.5,,2026-12-30,https://unfinity.co/tests/fasting-glucose
+fasting-glucose,Fasting Blood Glucose,biomarker,metabolic,82947,caladx,CalaDX,both,Glucose,16.2,14.4,0,16.2,,2026-12-30,https://unfinity.co/tests/fasting-glucose
+fasting-glucose,Fasting Blood Glucose,biomarker,metabolic,82947,marek-diagnostics,Marek Diagnostics,labcorp,"Glucose, Serum",7,,10,17,,2026-12-30,https://unfinity.co/tests/fasting-glucose
+fasting-glucose,Fasting Blood Glucose,biomarker,metabolic,82947,healthlabs,HealthLabs.com,both,Glucose Blood Test (Fasting Blood Sugar),28,,0,28,,2026-12-30,https://unfinity.co/tests/fasting-glucose
+fasting-glucose,Fasting Blood Glucose,biomarker,metabolic,82947,private-md-labs,Private MD Labs,both,"Glucose, Serum Blood Test",40,,0,40,,2026-12-30,https://unfinity.co/tests/fasting-glucose
+uric-acid,Uric Acid,biomarker,metabolic,84550,own-your-labs,Own Your Labs,labcorp,Uric Acid,11,,0,11,,2026-12-30,https://unfinity.co/tests/uric-acid
+uric-acid,Uric Acid,biomarker,metabolic,84550,marek-diagnostics,Marek Diagnostics,labcorp,"Uric Acid, Serum",7,,10,17,,2026-12-30,https://unfinity.co/tests/uric-acid
+uric-acid,Uric Acid,biomarker,metabolic,84550,caladx,CalaDX,both,Uric acid,18,15.3,0,18,,2026-12-30,https://unfinity.co/tests/uric-acid
+uric-acid,Uric Acid,biomarker,metabolic,84550,walk-in-lab,Walk-In Lab,both,Uric Acid Serum Test,29,,6,35,,2026-12-30,https://unfinity.co/tests/uric-acid
+uric-acid,Uric Acid,biomarker,metabolic,84550,healthlabs,HealthLabs.com,both,Uric Acid Blood Test (Gout Test),39,,0,39,,2026-12-30,https://unfinity.co/tests/uric-acid
+uric-acid,Uric Acid,biomarker,metabolic,84550,labcorp-ondemand,Labcorp OnDemand,labcorp,Uric Acid Blood Test,49,,0,49,,2026-12-30,https://unfinity.co/tests/uric-acid
+ggt,Gamma-Glutamyl Transferase (GGT),biomarker,metabolic,82977,own-your-labs,Own Your Labs,labcorp,GGT,11.5,,0,11.5,,2026-12-30,https://unfinity.co/tests/ggt
+ggt,Gamma-Glutamyl Transferase (GGT),biomarker,metabolic,82977,marek-diagnostics,Marek Diagnostics,labcorp,GGT,7,,10,17,,2026-12-30,https://unfinity.co/tests/ggt
+ggt,Gamma-Glutamyl Transferase (GGT),biomarker,metabolic,82977,caladx,CalaDX,both,Gamma-glutamyl transferase (GGT),18,16.2,0,18,,2026-12-30,https://unfinity.co/tests/ggt
+ggt,Gamma-Glutamyl Transferase (GGT),biomarker,metabolic,82977,healthlabs,HealthLabs.com,both,GGT Blood Test (Gamma-Glutamyl Transferase),25,,0,25,,2026-12-30,https://unfinity.co/tests/ggt
+ggt,Gamma-Glutamyl Transferase (GGT),biomarker,metabolic,82977,private-md-labs,Private MD Labs,both,Gamma-Glutamyl Transpeptidase (GGT) Blood Test,42,,0,42,,2026-12-30,https://unfinity.co/tests/ggt
+cystatin-c,Cystatin C with eGFR (Kidney Function),biomarker,metabolic,82610,caladx,CalaDX,both,Cystatin C with eGFR,37.8,24.3,0,37.8,,2026-12-30,https://unfinity.co/tests/cystatin-c
+cystatin-c,Cystatin C with eGFR (Kidney Function),biomarker,metabolic,82610,own-your-labs,Own Your Labs,labcorp,Cystatin C,42,,0,42,,2026-12-30,https://unfinity.co/tests/cystatin-c
+cystatin-c,Cystatin C with eGFR (Kidney Function),biomarker,metabolic,82610,marek-diagnostics,Marek Diagnostics,labcorp,Cystatin C with eGFR,40,,10,50,,2026-12-30,https://unfinity.co/tests/cystatin-c
+cystatin-c,Cystatin C with eGFR (Kidney Function),biomarker,metabolic,82610,ulta-lab-tests,Ulta Lab Tests,quest,Cystatin C with eGFR,49.95,,12.95,62.9,,2026-12-30,https://unfinity.co/tests/cystatin-c
+cystatin-c,Cystatin C with eGFR (Kidney Function),biomarker,metabolic,82610,private-md-labs,Private MD Labs,both,Cystatin C Blood Test,255,,0,255,,2026-12-30,https://unfinity.co/tests/cystatin-c
+urinalysis,Complete Urinalysis (Routine),biomarker,metabolic,81001,own-your-labs,Own Your Labs,labcorp,"Urinalysis, Routine",11.5,,0,11.5,,2026-12-30,https://unfinity.co/tests/urinalysis
+urinalysis,Complete Urinalysis (Routine),biomarker,metabolic,81001,marek-diagnostics,Marek Diagnostics,labcorp,"Urinalysis, Complete",9,,10,19,,2026-12-30,https://unfinity.co/tests/urinalysis
+urinalysis,Complete Urinalysis (Routine),biomarker,metabolic,81001,healthlabs,HealthLabs.com,both,Urinalysis Test: Routine Urine Analysis,29,,0,29,,2026-12-30,https://unfinity.co/tests/urinalysis
+urinalysis,Complete Urinalysis (Routine),biomarker,metabolic,81001,private-md-labs,Private MD Labs,both,Urinalysis Complete Profile,29,,0,29,,2026-12-30,https://unfinity.co/tests/urinalysis
+tsh,Thyroid-Stimulating Hormone (TSH),biomarker,thyroid,84443,own-your-labs,Own Your Labs,labcorp,TSH,16.5,,0,16.5,,2026-12-30,https://unfinity.co/tests/tsh
+tsh,Thyroid-Stimulating Hormone (TSH),biomarker,thyroid,84443,marek-diagnostics,Marek Diagnostics,labcorp,TSH,9,,10,19,,2026-12-30,https://unfinity.co/tests/tsh
+tsh,Thyroid-Stimulating Hormone (TSH),biomarker,thyroid,84443,caladx,CalaDX,both,TSH,26.1,31.5,0,26.1,,2026-12-30,https://unfinity.co/tests/tsh
+tsh,Thyroid-Stimulating Hormone (TSH),biomarker,thyroid,84443,jason-health,Jason Health,quest,TSH,14,,18,32,,2026-12-30,https://unfinity.co/tests/tsh
+tsh,Thyroid-Stimulating Hormone (TSH),biomarker,thyroid,84443,ulta-lab-tests,Ulta Lab Tests,quest,TSH Blood Test,22.95,,12.95,35.9,,2026-12-30,https://unfinity.co/tests/tsh
+tsh,Thyroid-Stimulating Hormone (TSH),biomarker,thyroid,84443,healthlabs,HealthLabs.com,both,TSH Test (Thyroid-Stimulating Hormone),39,,0,39,,2026-12-30,https://unfinity.co/tests/tsh
+tsh,Thyroid-Stimulating Hormone (TSH),biomarker,thyroid,84443,walk-in-lab,Walk-In Lab,both,Thyroid-Stimulating Hormone (TSH) Blood Test,35,,6,41,,2026-12-30,https://unfinity.co/tests/tsh
+tsh,Thyroid-Stimulating Hormone (TSH),biomarker,thyroid,84443,private-md-labs,Private MD Labs,both,Thyroid Stimulating Hormone (TSH) Blood Test,41,,0,41,,2026-12-30,https://unfinity.co/tests/tsh
+tsh,Thyroid-Stimulating Hormone (TSH),biomarker,thyroid,84443,labcorp-ondemand,Labcorp OnDemand,labcorp,TSH Blood Test,49,,0,49,,2026-12-30,https://unfinity.co/tests/tsh
+tsh,Thyroid-Stimulating Hormone (TSH),biomarker,thyroid,84443,empowerdx,empowerDX,at-home,"Thyroid At-Home Test (TSH, Free T3, Free T4)",129,,0,129,,2026-12-30,https://unfinity.co/tests/tsh
+free-t3,Free T3 (Triiodothyronine),biomarker,thyroid,84481,own-your-labs,Own Your Labs,labcorp,Free T3,27,,0,27,,2026-12-30,https://unfinity.co/tests/free-t3
+free-t3,Free T3 (Triiodothyronine),biomarker,thyroid,84481,marek-diagnostics,Marek Diagnostics,labcorp,"Triiodothyronine (T3), Free",20,,10,30,,2026-12-30,https://unfinity.co/tests/free-t3
+free-t3,Free T3 (Triiodothyronine),biomarker,thyroid,84481,caladx,CalaDX,both,Free T3,36,34.2,0,36,,2026-12-30,https://unfinity.co/tests/free-t3
+free-t3,Free T3 (Triiodothyronine),biomarker,thyroid,84481,ulta-lab-tests,Ulta Lab Tests,quest,Free T3 Blood Test,32.95,,12.95,45.9,,2026-12-30,https://unfinity.co/tests/free-t3
+free-t3,Free T3 (Triiodothyronine),biomarker,thyroid,84481,walk-in-lab,Walk-In Lab,both,"Triiodothyronine (T3), Free Serum Blood Test",47.2,,6,53.2,,2026-12-30,https://unfinity.co/tests/free-t3
+free-t3,Free T3 (Triiodothyronine),biomarker,thyroid,84481,healthlabs,HealthLabs.com,both,Free T3 Test (FT3),99,,0,99,,2026-12-30,https://unfinity.co/tests/free-t3
+free-t4,Free T4 (Thyroxine),biomarker,thyroid,84439,own-your-labs,Own Your Labs,labcorp,Free T4,19,,0,19,,2026-12-30,https://unfinity.co/tests/free-t4
+free-t4,Free T4 (Thyroxine),biomarker,thyroid,84439,caladx,CalaDX,both,Free T4,29.7,34.2,0,29.7,,2026-12-30,https://unfinity.co/tests/free-t4
+free-t4,Free T4 (Thyroxine),biomarker,thyroid,84439,marek-diagnostics,Marek Diagnostics,labcorp,"Thyroxine (T4), Free",20,,10,30,,2026-12-30,https://unfinity.co/tests/free-t4
+free-t4,Free T4 (Thyroxine),biomarker,thyroid,84439,healthlabs,HealthLabs.com,both,Free T4 Blood Test (FT4),39,,0,39,,2026-12-30,https://unfinity.co/tests/free-t4
+free-t4,Free T4 (Thyroxine),biomarker,thyroid,84439,ulta-lab-tests,Ulta Lab Tests,quest,Free T4 Blood Test,29.95,,12.95,42.9,,2026-12-30,https://unfinity.co/tests/free-t4
+free-t4,Free T4 (Thyroxine),biomarker,thyroid,84439,private-md-labs,Private MD Labs,both,"Thyroxine (T4) Free, Direct Dialysis",66,,0,66,,2026-12-30,https://unfinity.co/tests/free-t4
+tpo-antibodies,Thyroid Peroxidase (TPO) Antibodies,biomarker,thyroid,86376,caladx,CalaDX,both,TPO antibodies,18,28.8,0,18,,2026-12-30,https://unfinity.co/tests/tpo-antibodies
+tpo-antibodies,Thyroid Peroxidase (TPO) Antibodies,biomarker,thyroid,86376,own-your-labs,Own Your Labs,labcorp,Thyroid Peroxidase (TPO) Ab,30,,0,30,,2026-12-30,https://unfinity.co/tests/tpo-antibodies
+tpo-antibodies,Thyroid Peroxidase (TPO) Antibodies,biomarker,thyroid,86376,marek-diagnostics,Marek Diagnostics,labcorp,TPO & Thyroglobulin Antibodies Panel,40,,10,50,,2026-12-30,https://unfinity.co/tests/tpo-antibodies
+tpo-antibodies,Thyroid Peroxidase (TPO) Antibodies,biomarker,thyroid,86376,ulta-lab-tests,Ulta Lab Tests,quest,TPO Antibodies Test,44.95,,12.95,57.9,,2026-12-30,https://unfinity.co/tests/tpo-antibodies
+tpo-antibodies,Thyroid Peroxidase (TPO) Antibodies,biomarker,thyroid,86376,healthlabs,HealthLabs.com,both,TPO Antibodies Test (Thyroid Peroxidase),79,,0,79,,2026-12-30,https://unfinity.co/tests/tpo-antibodies
+tpo-antibodies,Thyroid Peroxidase (TPO) Antibodies,biomarker,thyroid,86376,private-md-labs,Private MD Labs,both,Thyroid Peroxidase (TPO) Antibodies Blood Test,80,,0,80,,2026-12-30,https://unfinity.co/tests/tpo-antibodies
+reverse-t3,Reverse T3 (rT3),biomarker,thyroid,84482,marek-diagnostics,Marek Diagnostics,labcorp,Reverse T3 [LC/MS],45,,10,55,,2026-12-30,https://unfinity.co/tests/reverse-t3
+reverse-t3,Reverse T3 (rT3),biomarker,thyroid,84482,healthlabs,HealthLabs.com,both,Reverse T3 Test (rT3 Blood Test),59,,0,59,,2026-12-30,https://unfinity.co/tests/reverse-t3
+reverse-t3,Reverse T3 (rT3),biomarker,thyroid,84482,private-md-labs,Private MD Labs,both,Reverse T3 (rT3) LC/MS-MS Blood Test,65,,0,65,,2026-12-30,https://unfinity.co/tests/reverse-t3
+full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",panel,panels,,labcorp-ondemand,Labcorp OnDemand,labcorp,"Comprehensive Thyroid Panel (TSH, Free T4, Free T3)",69,,0,69,tsh|free-t4|free-t3,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
+full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",panel,panels,,caladx,CalaDX,both,Total Thyroid Panel,80.1,107.1,0,80.1,tsh|free-t4|free-t3|reverse-t3|tpo-antibodies,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
+full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",panel,panels,,labcorp-ondemand,Labcorp OnDemand,labcorp,"Thyroid Blood Test for Optimal Wellness (TSH, Free T4, Free T3)",89,,0,89,tsh|free-t4|free-t3,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
+full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",panel,panels,,vitals-vault,Vitals Vault,quest,"Essential Blood Panel (120+ Markers incl. TSH, Free T3/T4)",99,,0,99,tsh|free-t3|free-t4|cbc|cmp|lipid-panel|hba1c|ferritin|iron-tibc|vitamin-d|vitamin-b12|hs-crp,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
+full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",panel,panels,,walk-in-lab,Walk-In Lab,both,"Thyroid #1 Baseline Blood Test Panel (TSH, Total T4, T3 Uptake, Free T4 Index)",98,,6,104,tsh,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
+full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",panel,panels,,ulta-lab-tests,Ulta Lab Tests,quest,"Thyroid Complete Panel (TSH, FT3, FT4, TPO)",95,,12.95,107.95,tsh|free-t3|free-t4|tpo-antibodies,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
+full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",panel,panels,,mylab-box,myLAB Box,at-home,At-Home Thyroid Health Screening Test,139,,0,139,tsh|free-t3|free-t4|tpo-antibodies,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
+full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",panel,panels,,empowerdx,empowerDX,at-home,Advanced Thyroid At-Home Test,149,,0,149,tsh|free-t3|free-t4|tpo-antibodies,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
+full-thyroid-panel,"Comprehensive Thyroid Panel (TSH, Free T3, Free T4, TPO)",panel,panels,,private-md-labs,Private MD Labs,both,"Thyroid Check Deluxe (TSH, Free T3/T4, Reverse T3 & Antibodies)",203,,0,203,tsh|free-t3|free-t4|reverse-t3|tpo-antibodies,2026-12-30,https://unfinity.co/tests/full-thyroid-panel
+ana-screen,Antinuclear Antibody (ANA) Screen,biomarker,thyroid,86038,marek-diagnostics,Marek Diagnostics,labcorp,"ANA Screen, Direct",24,,10,34,,2026-12-30,https://unfinity.co/tests/ana-screen
+ana-screen,Antinuclear Antibody (ANA) Screen,biomarker,thyroid,86038,healthlabs,HealthLabs.com,both,ANA Test: Antinuclear Antibody Blood Test,59,,0,59,,2026-12-30,https://unfinity.co/tests/ana-screen
+ana-screen,Antinuclear Antibody (ANA) Screen,biomarker,thyroid,86038,private-md-labs,Private MD Labs,both,ANA Screen IFA with Reflex to Titer and Pattern,64,,0,64,,2026-12-30,https://unfinity.co/tests/ana-screen
+esr-sed-rate,Sed Rate (ESR) Inflammation Test,biomarker,thyroid,85652,marek-diagnostics,Marek Diagnostics,labcorp,Sedimentation Rate (ESR),10,,10,20,,2026-12-30,https://unfinity.co/tests/esr-sed-rate
+esr-sed-rate,Sed Rate (ESR) Inflammation Test,biomarker,thyroid,85652,private-md-labs,Private MD Labs,both,Inflammation / Sedimentation Rate (ESR) Blood Test,40,,0,40,,2026-12-30,https://unfinity.co/tests/esr-sed-rate
+esr-sed-rate,Sed Rate (ESR) Inflammation Test,biomarker,thyroid,85652,healthlabs,HealthLabs.com,both,Sed Rate Blood Test (ESR Test),49,,0,49,,2026-12-30,https://unfinity.co/tests/esr-sed-rate
+total-testosterone,Total Testosterone Blood Test,biomarker,hormones,84403,caladx,CalaDX,both,"Testosterone, total and free (LC/MS)",26.1,49.5,0,26.1,,2026-12-30,https://unfinity.co/tests/total-testosterone
+total-testosterone,Total Testosterone Blood Test,biomarker,hormones,84403,own-your-labs,Own Your Labs,labcorp,"Testosterone, Total",37.3,,0,37.3,,2026-12-30,https://unfinity.co/tests/total-testosterone
+total-testosterone,Total Testosterone Blood Test,biomarker,hormones,84403,marek-diagnostics,Marek Diagnostics,labcorp,"Testosterone, Total (LC/MS)",30,,10,40,,2026-12-30,https://unfinity.co/tests/total-testosterone
+total-testosterone,Total Testosterone Blood Test,biomarker,hormones,84403,ulta-lab-tests,Ulta Lab Tests,quest,"Testosterone, Total Blood Test",29.95,,12.95,42.9,,2026-12-30,https://unfinity.co/tests/total-testosterone
+total-testosterone,Total Testosterone Blood Test,biomarker,hormones,84403,healthlabs,HealthLabs.com,both,Testosterone Blood Test: Total Testosterone,49,,0,49,,2026-12-30,https://unfinity.co/tests/total-testosterone
+total-testosterone,Total Testosterone Blood Test,biomarker,hormones,84403,private-md-labs,Private MD Labs,both,Total Testosterone Test by LC/MS/MS,59,,0,59,,2026-12-30,https://unfinity.co/tests/total-testosterone
+total-testosterone,Total Testosterone Blood Test,biomarker,hormones,84403,walk-in-lab,Walk-In Lab,both,"Testosterone, Total Blood Test",59,,6,65,,2026-12-30,https://unfinity.co/tests/total-testosterone
+total-testosterone,Total Testosterone Blood Test,biomarker,hormones,84403,labcorp-ondemand,Labcorp OnDemand,labcorp,Total Testosterone Blood Test,69,,0,69,,2026-12-30,https://unfinity.co/tests/total-testosterone
+total-testosterone,Total Testosterone Blood Test,biomarker,hormones,84403,empowerdx,empowerDX,at-home,Testosterone At-Home Kit,69,,0,69,,2026-12-30,https://unfinity.co/tests/total-testosterone
+free-testosterone,Free & Total Testosterone Panel,biomarker,hormones,84402,healthlabs,HealthLabs.com,both,Direct Free Testosterone Test,59,,0,59,,2026-12-30,https://unfinity.co/tests/free-testosterone
+free-testosterone,Free & Total Testosterone Panel,biomarker,hormones,84402,ulta-lab-tests,Ulta Lab Tests,quest,Testosterone Free & Total Panel,57,,12.95,69.95,,2026-12-30,https://unfinity.co/tests/free-testosterone
+free-testosterone,Free & Total Testosterone Panel,biomarker,hormones,84402,marek-diagnostics,Marek Diagnostics,labcorp,"Testosterone, Total (LC/MS) & Free (Equilibrium Dialysis)",60,,10,70,,2026-12-30,https://unfinity.co/tests/free-testosterone
+free-testosterone,Free & Total Testosterone Panel,biomarker,hormones,84402,private-md-labs,Private MD Labs,both,Free and Total Testosterone Test (LC/MS/MS),74,,0,74,,2026-12-30,https://unfinity.co/tests/free-testosterone
+free-testosterone,Free & Total Testosterone Panel,biomarker,hormones,84402,walk-in-lab,Walk-In Lab,both,Testosterone Free Serum Test,69,,6,75,,2026-12-30,https://unfinity.co/tests/free-testosterone
+free-testosterone,Free & Total Testosterone Panel,biomarker,hormones,84402,labcorp-ondemand,Labcorp OnDemand,labcorp,Comprehensive Testosterone Test Panel,159,,0,159,,2026-12-30,https://unfinity.co/tests/free-testosterone
+estradiol,Estradiol (E2) & Sensitive LC/MS-MS,biomarker,hormones,82670,marek-diagnostics,Marek Diagnostics,labcorp,Estradiol (Standard ECLIA),20,,10,30,,2026-12-30,https://unfinity.co/tests/estradiol
+estradiol,Estradiol (E2) & Sensitive LC/MS-MS,biomarker,hormones,82670,caladx,CalaDX,both,Estradiol (standard),32.4,75.6,0,32.4,,2026-12-30,https://unfinity.co/tests/estradiol
+estradiol,Estradiol (E2) & Sensitive LC/MS-MS,biomarker,hormones,82670,ulta-lab-tests,Ulta Lab Tests,quest,Estradiol Blood Test,34.95,,12.95,47.9,,2026-12-30,https://unfinity.co/tests/estradiol
+estradiol,Estradiol (E2) & Sensitive LC/MS-MS,biomarker,hormones,82670,walk-in-lab,Walk-In Lab,both,Estradiol (E2) Blood Test,49,,6,55,,2026-12-30,https://unfinity.co/tests/estradiol
+estradiol,Estradiol (E2) & Sensitive LC/MS-MS,biomarker,hormones,82670,private-md-labs,Private MD Labs,both,Estradiol Ultrasensitive (LC/MS/MS),71,,0,71,,2026-12-30,https://unfinity.co/tests/estradiol
+estradiol,Estradiol (E2) & Sensitive LC/MS-MS,biomarker,hormones,82670,labcorp-ondemand,Labcorp OnDemand,labcorp,Estradiol Blood Test,79,,0,79,,2026-12-30,https://unfinity.co/tests/estradiol
+estradiol,Estradiol (E2) & Sensitive LC/MS-MS,biomarker,hormones,82670,healthlabs,HealthLabs.com,both,Estradiol Ultrasensitive Test (LC/MS-MS),99,,0,99,,2026-12-30,https://unfinity.co/tests/estradiol
+shbg,Sex Hormone-Binding Globulin (SHBG),biomarker,hormones,84270,caladx,CalaDX,both,SHBG,33.3,45,0,33.3,,2026-12-30,https://unfinity.co/tests/shbg
+shbg,Sex Hormone-Binding Globulin (SHBG),biomarker,hormones,84270,marek-diagnostics,Marek Diagnostics,labcorp,SHBG,25,,10,35,,2026-12-30,https://unfinity.co/tests/shbg
+shbg,Sex Hormone-Binding Globulin (SHBG),biomarker,hormones,84270,ulta-lab-tests,Ulta Lab Tests,quest,SHBG Blood Test,39.95,,12.95,52.9,,2026-12-30,https://unfinity.co/tests/shbg
+shbg,Sex Hormone-Binding Globulin (SHBG),biomarker,hormones,84270,private-md-labs,Private MD Labs,both,Sex Hormone Binding Globulin (SHBG),64,,0,64,,2026-12-30,https://unfinity.co/tests/shbg
+shbg,Sex Hormone-Binding Globulin (SHBG),biomarker,hormones,84270,healthlabs,HealthLabs.com,both,SHBG Blood Test,69,,0,69,,2026-12-30,https://unfinity.co/tests/shbg
+shbg,Sex Hormone-Binding Globulin (SHBG),biomarker,hormones,84270,walk-in-lab,Walk-In Lab,both,Sex Hormone Binding Globulin (SHBG) Serum Test,69,,6,75,,2026-12-30,https://unfinity.co/tests/shbg
+dhea-s,DHEA-Sulfate (DHEA-S),biomarker,hormones,82627,caladx,CalaDX,both,DHEA sulfate,23.4,39.6,0,23.4,,2026-12-30,https://unfinity.co/tests/dhea-s
+dhea-s,DHEA-Sulfate (DHEA-S),biomarker,hormones,82627,marek-diagnostics,Marek Diagnostics,labcorp,DHEA-Sulfate,19,,10,29,,2026-12-30,https://unfinity.co/tests/dhea-s
+dhea-s,DHEA-Sulfate (DHEA-S),biomarker,hormones,82627,ulta-lab-tests,Ulta Lab Tests,quest,DHEA-Sulfate Blood Test,36.95,,12.95,49.9,,2026-12-30,https://unfinity.co/tests/dhea-s
+dhea-s,DHEA-Sulfate (DHEA-S),biomarker,hormones,82627,walk-in-lab,Walk-In Lab,both,Dehydroepiandrosterone (DHEA-S) Sulfate Blood Test,49,,6,55,,2026-12-30,https://unfinity.co/tests/dhea-s
+dhea-s,DHEA-Sulfate (DHEA-S),biomarker,hormones,82627,private-md-labs,Private MD Labs,both,DHEA-Sulfate (DHEA-S) Blood Test,59,,0,59,,2026-12-30,https://unfinity.co/tests/dhea-s
+dhea-s,DHEA-Sulfate (DHEA-S),biomarker,hormones,82627,labcorp-ondemand,Labcorp OnDemand,labcorp,DHEA-S Test,69,,0,69,,2026-12-30,https://unfinity.co/tests/dhea-s
+dhea-s,DHEA-Sulfate (DHEA-S),biomarker,hormones,82627,healthlabs,HealthLabs.com,both,DHEA Sulfate Test (DHEA-S),169,,0,169,,2026-12-30,https://unfinity.co/tests/dhea-s
+cortisol,Cortisol (Morning Serum),biomarker,hormones,82533,caladx,CalaDX,both,"Cortisol, morning",20.7,31.5,0,20.7,,2026-12-30,https://unfinity.co/tests/cortisol
+cortisol,Cortisol (Morning Serum),biomarker,hormones,82533,marek-diagnostics,Marek Diagnostics,labcorp,"Cortisol, AM",18,,10,28,,2026-12-30,https://unfinity.co/tests/cortisol
+cortisol,Cortisol (Morning Serum),biomarker,hormones,82533,private-md-labs,Private MD Labs,both,Morning Cortisol (AM) Blood Test,41,,0,41,,2026-12-30,https://unfinity.co/tests/cortisol
+cortisol,Cortisol (Morning Serum),biomarker,hormones,82533,ulta-lab-tests,Ulta Lab Tests,quest,Cortisol Total Blood Test,31.95,,12.95,44.9,,2026-12-30,https://unfinity.co/tests/cortisol
+cortisol,Cortisol (Morning Serum),biomarker,hormones,82533,walk-in-lab,Walk-In Lab,both,Cortisol Blood Test,59,,6,65,,2026-12-30,https://unfinity.co/tests/cortisol
+cortisol,Cortisol (Morning Serum),biomarker,hormones,82533,labcorp-ondemand,Labcorp OnDemand,labcorp,Cortisol Test,89,,0,89,,2026-12-30,https://unfinity.co/tests/cortisol
+cortisol,Cortisol (Morning Serum),biomarker,hormones,82533,healthlabs,HealthLabs.com,both,Cortisol Blood Level Test,109,,0,109,,2026-12-30,https://unfinity.co/tests/cortisol
+cortisol,Cortisol (Morning Serum),biomarker,hormones,82533,mylab-box,myLAB Box,at-home,Adrenal Stress (Cortisol) At-Home Test,159,,0,159,,2026-12-30,https://unfinity.co/tests/cortisol
+prolactin,Prolactin,biomarker,hormones,84146,caladx,CalaDX,both,Prolactin,21.6,36,0,21.6,,2026-12-30,https://unfinity.co/tests/prolactin
+prolactin,Prolactin,biomarker,hormones,84146,marek-diagnostics,Marek Diagnostics,labcorp,Prolactin,18,,10,28,,2026-12-30,https://unfinity.co/tests/prolactin
+prolactin,Prolactin,biomarker,hormones,84146,private-md-labs,Private MD Labs,both,Prolactin Blood Test,40,,0,40,,2026-12-30,https://unfinity.co/tests/prolactin
+prolactin,Prolactin,biomarker,hormones,84146,healthlabs,HealthLabs.com,both,Prolactin Blood Test (PRL),59,,0,59,,2026-12-30,https://unfinity.co/tests/prolactin
+prolactin,Prolactin,biomarker,hormones,84146,labcorp-ondemand,Labcorp OnDemand,labcorp,Prolactin Level Blood Test,79,,0,79,,2026-12-30,https://unfinity.co/tests/prolactin
+lh,Luteinizing Hormone (LH),biomarker,hormones,83002,caladx,CalaDX,both,LH,18,34.2,0,18,,2026-12-30,https://unfinity.co/tests/lh
+lh,Luteinizing Hormone (LH),biomarker,hormones,83002,marek-diagnostics,Marek Diagnostics,labcorp,Luteinizing Hormone (LH),15,,10,25,,2026-12-30,https://unfinity.co/tests/lh
+lh,Luteinizing Hormone (LH),biomarker,hormones,83002,private-md-labs,Private MD Labs,both,Luteinizing Hormone (LH) Blood Test,40,,0,40,,2026-12-30,https://unfinity.co/tests/lh
+lh,Luteinizing Hormone (LH),biomarker,hormones,83002,healthlabs,HealthLabs.com,both,LH Blood Test,49,,0,49,,2026-12-30,https://unfinity.co/tests/lh
+lh,Luteinizing Hormone (LH),biomarker,hormones,83002,labcorp-ondemand,Labcorp OnDemand,labcorp,Luteinizing Hormone (LH) Blood Test,49,,0,49,,2026-12-30,https://unfinity.co/tests/lh
+fsh,Follicle-Stimulating Hormone (FSH),biomarker,hormones,83001,caladx,CalaDX,both,FSH,18,34.2,0,18,,2026-12-30,https://unfinity.co/tests/fsh
+fsh,Follicle-Stimulating Hormone (FSH),biomarker,hormones,83001,marek-diagnostics,Marek Diagnostics,labcorp,FSH,15,,10,25,,2026-12-30,https://unfinity.co/tests/fsh
+fsh,Follicle-Stimulating Hormone (FSH),biomarker,hormones,83001,healthlabs,HealthLabs.com,both,Follicle Stimulating Hormone (FSH) Test,49,,0,49,,2026-12-30,https://unfinity.co/tests/fsh
+fsh,Follicle-Stimulating Hormone (FSH),biomarker,hormones,83001,labcorp-ondemand,Labcorp OnDemand,labcorp,FSH Blood Test,59,,0,59,,2026-12-30,https://unfinity.co/tests/fsh
+fsh,Follicle-Stimulating Hormone (FSH),biomarker,hormones,83001,private-md-labs,Private MD Labs,both,FSH & LH Fertility Hormone Test,63,,0,63,,2026-12-30,https://unfinity.co/tests/fsh
+progesterone,Progesterone,biomarker,hormones,84144,marek-diagnostics,Marek Diagnostics,labcorp,Progesterone,20,,10,30,,2026-12-30,https://unfinity.co/tests/progesterone
+progesterone,Progesterone,biomarker,hormones,84144,ulta-lab-tests,Ulta Lab Tests,quest,Progesterone Blood Test,31.95,,12.95,44.9,,2026-12-30,https://unfinity.co/tests/progesterone
+progesterone,Progesterone,biomarker,hormones,84144,healthlabs,HealthLabs.com,both,Progesterone Blood Test,45,,0,45,,2026-12-30,https://unfinity.co/tests/progesterone
+progesterone,Progesterone,biomarker,hormones,84144,private-md-labs,Private MD Labs,both,Progesterone Blood Test,56,,0,56,,2026-12-30,https://unfinity.co/tests/progesterone
+progesterone,Progesterone,biomarker,hormones,84144,labcorp-ondemand,Labcorp OnDemand,labcorp,Progesterone Blood Test,89,,0,89,,2026-12-30,https://unfinity.co/tests/progesterone
+igf-1,IGF-1 (Insulin-Like Growth Factor 1),biomarker,hormones,84305,caladx,CalaDX,both,Insulin-like growth factor 1 (IGF-1),37.8,37.8,0,37.8,,2026-12-30,https://unfinity.co/tests/igf-1
+igf-1,IGF-1 (Insulin-Like Growth Factor 1),biomarker,hormones,84305,marek-diagnostics,Marek Diagnostics,labcorp,IGF-1,30,,10,40,,2026-12-30,https://unfinity.co/tests/igf-1
+igf-1,IGF-1 (Insulin-Like Growth Factor 1),biomarker,hormones,84305,private-md-labs,Private MD Labs,both,IGF-1 Blood Test (LC/MS) with Z-Score,71,,0,71,,2026-12-30,https://unfinity.co/tests/igf-1
+igf-1,IGF-1 (Insulin-Like Growth Factor 1),biomarker,hormones,84305,ulta-lab-tests,Ulta Lab Tests,quest,IGF-1 Blood Test,74,,12.95,86.95,,2026-12-30,https://unfinity.co/tests/igf-1
+igf-1,IGF-1 (Insulin-Like Growth Factor 1),biomarker,hormones,84305,healthlabs,HealthLabs.com,both,IGF-1 Test,129,,0,129,,2026-12-30,https://unfinity.co/tests/igf-1
+dht,Dihydrotestosterone (DHT),biomarker,hormones,80327,caladx,CalaDX,both,Dihydrotestosterone (DHT),45,70.2,0,45,,2026-12-30,https://unfinity.co/tests/dht
+dht,Dihydrotestosterone (DHT),biomarker,hormones,80327,marek-diagnostics,Marek Diagnostics,labcorp,Dihydrotestosterone (DHT),55,,10,65,,2026-12-30,https://unfinity.co/tests/dht
+dht,Dihydrotestosterone (DHT),biomarker,hormones,80327,private-md-labs,Private MD Labs,both,Dihydrotestosterone (DHT) LC/MS-MS Blood Test,130,,0,130,,2026-12-30,https://unfinity.co/tests/dht
+dht,Dihydrotestosterone (DHT),biomarker,hormones,80327,healthlabs,HealthLabs.com,both,DHT Test (Dihydrotestosterone),189,,0,189,,2026-12-30,https://unfinity.co/tests/dht
+pregnenolone,Pregnenolone,biomarker,hormones,84140,marek-diagnostics,Marek Diagnostics,labcorp,"Pregnenolone, MS",48,,10,58,,2026-12-30,https://unfinity.co/tests/pregnenolone
+pregnenolone,Pregnenolone,biomarker,hormones,84140,private-md-labs,Private MD Labs,both,Pregnenolone LC/MS Blood Test,171,,0,171,,2026-12-30,https://unfinity.co/tests/pregnenolone
+pregnenolone,Pregnenolone,biomarker,hormones,84140,healthlabs,HealthLabs.com,both,Pregnenolone Blood Test,175,,0,175,,2026-12-30,https://unfinity.co/tests/pregnenolone
+amh,Anti-Mullerian Hormone (AMH),biomarker,hormones,83520,caladx,CalaDX,both,Anti-Müllerian hormone (AMH),38.7,38.7,0,38.7,,2026-12-30,https://unfinity.co/tests/amh
+amh,Anti-Mullerian Hormone (AMH),biomarker,hormones,83520,marek-diagnostics,Marek Diagnostics,labcorp,Anti-Mullerian Hormone (AMH),52,,10,62,,2026-12-30,https://unfinity.co/tests/amh
+amh,Anti-Mullerian Hormone (AMH),biomarker,hormones,83520,healthlabs,HealthLabs.com,both,AMH Test: Anti-Mullerian Hormone,89,,0,89,,2026-12-30,https://unfinity.co/tests/amh
+amh,Anti-Mullerian Hormone (AMH),biomarker,hormones,83520,mylab-box,myLAB Box,at-home,At-Home Ovarian Reserve (AMH) Test,99,,0,99,,2026-12-30,https://unfinity.co/tests/amh
+amh,Anti-Mullerian Hormone (AMH),biomarker,hormones,83520,labcorp-ondemand,Labcorp OnDemand,labcorp,AMH Female Fertility Test,139,,0,139,,2026-12-30,https://unfinity.co/tests/amh
+amh,Anti-Mullerian Hormone (AMH),biomarker,hormones,83520,private-md-labs,Private MD Labs,both,Anti-Mullerian Hormone (AMH) Blood Test,176,,0,176,,2026-12-30,https://unfinity.co/tests/amh
+psa,Prostate-Specific Antigen (Total & Free PSA),biomarker,hormones,84153,caladx,CalaDX,both,"PSA, total",20.7,39.6,0,20.7,,2026-12-30,https://unfinity.co/tests/psa
+psa,Prostate-Specific Antigen (Total & Free PSA),biomarker,hormones,84153,marek-diagnostics,Marek Diagnostics,labcorp,"PSA, Total",18,,10,28,,2026-12-30,https://unfinity.co/tests/psa
+psa,Prostate-Specific Antigen (Total & Free PSA),biomarker,hormones,84153,ulta-lab-tests,Ulta Lab Tests,quest,PSA Total Blood Test,39.95,,12.95,52.9,,2026-12-30,https://unfinity.co/tests/psa
+psa,Prostate-Specific Antigen (Total & Free PSA),biomarker,hormones,84153,walk-in-lab,Walk-In Lab,both,Prostate-Specific Antigen (PSA) Serum Test,49,,6,55,,2026-12-30,https://unfinity.co/tests/psa
+psa,Prostate-Specific Antigen (Total & Free PSA),biomarker,hormones,84153,labcorp-ondemand,Labcorp OnDemand,labcorp,PSA Prostate Screening Test,69,,0,69,,2026-12-30,https://unfinity.co/tests/psa
+psa,Prostate-Specific Antigen (Total & Free PSA),biomarker,hormones,84153,private-md-labs,Private MD Labs,both,Free and Total PSA Test (Percent-Free PSA),70,,0,70,,2026-12-30,https://unfinity.co/tests/psa
+psa,Prostate-Specific Antigen (Total & Free PSA),biomarker,hormones,84153,healthlabs,HealthLabs.com,both,Free-to-Total PSA Ratio Test,89,,0,89,,2026-12-30,https://unfinity.co/tests/psa
+vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",biomarker,vitamins-iron,82306,caladx,CalaDX,both,Vitamin D (25-hydroxy),26.1,49.5,0,26.1,,2026-12-30,https://unfinity.co/tests/vitamin-d
+vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",biomarker,vitamins-iron,82306,marek-diagnostics,Marek Diagnostics,labcorp,"Vitamin D, 25-Hydroxy",32,,10,42,,2026-12-30,https://unfinity.co/tests/vitamin-d
+vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",biomarker,vitamins-iron,82306,jason-health,Jason Health,quest,"Vitamin D, 25-Hydroxy",30,,18,48,,2026-12-30,https://unfinity.co/tests/vitamin-d
+vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",biomarker,vitamins-iron,82306,ulta-lab-tests,Ulta Lab Tests,quest,Vitamin D 25-Hydroxy Blood Test,39,,12.95,51.95,,2026-12-30,https://unfinity.co/tests/vitamin-d
+vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",biomarker,vitamins-iron,82306,own-your-labs,Own Your Labs,labcorp,"Vitamin D, 25-Hydroxy",55.8,,0,55.8,,2026-12-30,https://unfinity.co/tests/vitamin-d
+vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",biomarker,vitamins-iron,82306,healthlabs,HealthLabs.com,both,Vitamin D Blood Test (25-Hydroxy),59,,0,59,,2026-12-30,https://unfinity.co/tests/vitamin-d
+vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",biomarker,vitamins-iron,82306,walk-in-lab,Walk-In Lab,both,Vitamin D 25-Hydroxy Blood Test,59,,6,65,,2026-12-30,https://unfinity.co/tests/vitamin-d
+vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",biomarker,vitamins-iron,82306,empowerdx,empowerDX,at-home,Vitamin D At-Home Kit,69,,0,69,,2026-12-30,https://unfinity.co/tests/vitamin-d
+vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",biomarker,vitamins-iron,82306,private-md-labs,Private MD Labs,both,"25-Hydroxy Vitamin D, Total",86,,0,86,,2026-12-30,https://unfinity.co/tests/vitamin-d
+vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",biomarker,vitamins-iron,82306,labcorp-ondemand,Labcorp OnDemand,labcorp,Essential Vitamin D Test,99,,0,99,,2026-12-30,https://unfinity.co/tests/vitamin-d
+vitamin-d,"Vitamin D, 25-Hydroxy (Total D2 & D3)",biomarker,vitamins-iron,82306,mylab-box,myLAB Box,at-home,At-Home Vitamin D Test Kit,99,,0,99,,2026-12-30,https://unfinity.co/tests/vitamin-d
+ferritin,Ferritin (Iron Storage),biomarker,vitamins-iron,82728,own-your-labs,Own Your Labs,labcorp,"Ferritin, Serum",18.8,,0,18.8,,2026-12-30,https://unfinity.co/tests/ferritin
+ferritin,Ferritin (Iron Storage),biomarker,vitamins-iron,82728,marek-diagnostics,Marek Diagnostics,labcorp,"Ferritin, Serum",9,,10,19,,2026-12-30,https://unfinity.co/tests/ferritin
+ferritin,Ferritin (Iron Storage),biomarker,vitamins-iron,82728,caladx,CalaDX,both,Ferritin,21.6,27.9,0,21.6,,2026-12-30,https://unfinity.co/tests/ferritin
+ferritin,Ferritin (Iron Storage),biomarker,vitamins-iron,82728,healthlabs,HealthLabs.com,both,Ferritin Blood Test,29,,0,29,,2026-12-30,https://unfinity.co/tests/ferritin
+ferritin,Ferritin (Iron Storage),biomarker,vitamins-iron,82728,walk-in-lab,Walk-In Lab,both,Ferritin Serum Iron Stores Blood Test,29,,6,35,,2026-12-30,https://unfinity.co/tests/ferritin
+ferritin,Ferritin (Iron Storage),biomarker,vitamins-iron,82728,ulta-lab-tests,Ulta Lab Tests,quest,Ferritin Blood Test,22.95,,12.95,35.9,,2026-12-30,https://unfinity.co/tests/ferritin
+ferritin,Ferritin (Iron Storage),biomarker,vitamins-iron,82728,private-md-labs,Private MD Labs,both,Ferritin (Iron Storage) Blood Test,40,,0,40,,2026-12-30,https://unfinity.co/tests/ferritin
+ferritin,Ferritin (Iron Storage),biomarker,vitamins-iron,82728,labcorp-ondemand,Labcorp OnDemand,labcorp,Ferritin Blood Test,59,,0,59,,2026-12-30,https://unfinity.co/tests/ferritin
+ferritin,Ferritin (Iron Storage),biomarker,vitamins-iron,82728,everlywell,Everlywell,quest,Ferritin Blood Test,50,,15,65,,2026-12-30,https://unfinity.co/tests/ferritin
+iron-tibc,"Iron, TIBC & Transferrin Saturation Panel",biomarker,vitamins-iron,83540,marek-diagnostics,Marek Diagnostics,labcorp,Iron & TIBC,12,,10,22,,2026-12-30,https://unfinity.co/tests/iron-tibc
+iron-tibc,"Iron, TIBC & Transferrin Saturation Panel",biomarker,vitamins-iron,83540,healthlabs,HealthLabs.com,both,Serum Iron Blood Test,25,,0,25,,2026-12-30,https://unfinity.co/tests/iron-tibc
+iron-tibc,"Iron, TIBC & Transferrin Saturation Panel",biomarker,vitamins-iron,83540,walk-in-lab,Walk-In Lab,both,Iron with Total Iron Binding Capacity (TIBC) Blood Test,32,,6,38,,2026-12-30,https://unfinity.co/tests/iron-tibc
+vitamin-b12,Vitamin B12 (Cobalamin),biomarker,vitamins-iron,82607,own-your-labs,Own Your Labs,labcorp,Vitamin B12,21,,0,21,,2026-12-30,https://unfinity.co/tests/vitamin-b12
+vitamin-b12,Vitamin B12 (Cobalamin),biomarker,vitamins-iron,82607,caladx,CalaDX,both,Vitamin B12,22.5,26.1,0,22.5,,2026-12-30,https://unfinity.co/tests/vitamin-b12
+vitamin-b12,Vitamin B12 (Cobalamin),biomarker,vitamins-iron,82607,marek-diagnostics,Marek Diagnostics,labcorp,Vitamin B12,16,,10,26,,2026-12-30,https://unfinity.co/tests/vitamin-b12
+vitamin-b12,Vitamin B12 (Cobalamin),biomarker,vitamins-iron,82607,healthlabs,HealthLabs.com,both,Vitamin B12 Blood Test,35,,0,35,,2026-12-30,https://unfinity.co/tests/vitamin-b12
+vitamin-b12,Vitamin B12 (Cobalamin),biomarker,vitamins-iron,82607,private-md-labs,Private MD Labs,both,Vitamin B12 Blood Test,37,,0,37,,2026-12-30,https://unfinity.co/tests/vitamin-b12
+vitamin-b12,Vitamin B12 (Cobalamin),biomarker,vitamins-iron,82607,walk-in-lab,Walk-In Lab,both,Vitamin B12 Blood Test,39,,6,45,,2026-12-30,https://unfinity.co/tests/vitamin-b12
+vitamin-b12,Vitamin B12 (Cobalamin),biomarker,vitamins-iron,82607,labcorp-ondemand,Labcorp OnDemand,labcorp,Vitamin B12 Test,49,,0,49,,2026-12-30,https://unfinity.co/tests/vitamin-b12
+vitamin-b12,Vitamin B12 (Cobalamin),biomarker,vitamins-iron,82607,empowerdx,empowerDX,at-home,Vitamin B12 + Folate At-Home Kit,89,,0,89,,2026-12-30,https://unfinity.co/tests/vitamin-b12
+folate,Folate (Vitamin B9),biomarker,vitamins-iron,82746,caladx,CalaDX,both,Folate,18.9,26.1,0,18.9,,2026-12-30,https://unfinity.co/tests/folate
+folate,Folate (Vitamin B9),biomarker,vitamins-iron,82746,marek-diagnostics,Marek Diagnostics,labcorp,"Folate, Serum",16,,10,26,,2026-12-30,https://unfinity.co/tests/folate
+folate,Folate (Vitamin B9),biomarker,vitamins-iron,82746,healthlabs,HealthLabs.com,both,Folic Acid Test (Folate Blood Test),29,,0,29,,2026-12-30,https://unfinity.co/tests/folate
+folate,Folate (Vitamin B9),biomarker,vitamins-iron,82746,ulta-lab-tests,Ulta Lab Tests,quest,Folate Serum Test,27.95,,12.95,40.9,,2026-12-30,https://unfinity.co/tests/folate
+folate,Folate (Vitamin B9),biomarker,vitamins-iron,82746,private-md-labs,Private MD Labs,both,Folate (Folic Acid) Blood Test,41,,0,41,,2026-12-30,https://unfinity.co/tests/folate
+b12-folate-panel,Vitamin B12 & Folate Panel,panel,panels,,healthlabs,HealthLabs.com,both,Vitamin B12 and Folate Test,59,,0,59,vitamin-b12|folate,2026-12-30,https://unfinity.co/tests/b12-folate-panel
+b12-folate-panel,Vitamin B12 & Folate Panel,panel,panels,,private-md-labs,Private MD Labs,both,Vitamin B12 and Folates Blood Test Panel,79,,0,79,vitamin-b12|folate,2026-12-30,https://unfinity.co/tests/b12-folate-panel
+b12-folate-panel,Vitamin B12 & Folate Panel,panel,panels,,labcorp-ondemand,Labcorp OnDemand,labcorp,Vitamin B12 and Folate Test,89,,0,89,vitamin-b12|folate,2026-12-30,https://unfinity.co/tests/b12-folate-panel
+b12-folate-panel,Vitamin B12 & Folate Panel,panel,panels,,empowerdx,empowerDX,at-home,Vitamin B12 + Folate At-Home Kit,89,,0,89,vitamin-b12|folate,2026-12-30,https://unfinity.co/tests/b12-folate-panel
+magnesium-rbc,"Magnesium, RBC (Red Blood Cell)",biomarker,vitamins-iron,83735,marek-diagnostics,Marek Diagnostics,labcorp,"Magnesium, RBC [ICP/MS]",20,,10,30,,2026-12-30,https://unfinity.co/tests/magnesium-rbc
+magnesium-rbc,"Magnesium, RBC (Red Blood Cell)",biomarker,vitamins-iron,83735,ulta-lab-tests,Ulta Lab Tests,quest,Magnesium RBC Blood Test,39.95,,12.95,52.9,,2026-12-30,https://unfinity.co/tests/magnesium-rbc
+magnesium-rbc,"Magnesium, RBC (Red Blood Cell)",biomarker,vitamins-iron,83735,private-md-labs,Private MD Labs,both,"Magnesium, RBC Blood Test",72,,0,72,,2026-12-30,https://unfinity.co/tests/magnesium-rbc
+magnesium-rbc,"Magnesium, RBC (Red Blood Cell)",biomarker,vitamins-iron,83735,healthlabs,HealthLabs.com,both,RBC Magnesium Test,79,,0,79,,2026-12-30,https://unfinity.co/tests/magnesium-rbc
+magnesium-serum,"Magnesium, Serum",biomarker,vitamins-iron,83735,marek-diagnostics,Marek Diagnostics,labcorp,"Magnesium, Serum",9,,10,19,,2026-12-30,https://unfinity.co/tests/magnesium-serum
+magnesium-serum,"Magnesium, Serum",biomarker,vitamins-iron,83735,private-md-labs,Private MD Labs,both,"Magnesium, Serum Blood Test",29,,0,29,,2026-12-30,https://unfinity.co/tests/magnesium-serum
+magnesium-serum,"Magnesium, Serum",biomarker,vitamins-iron,83735,labcorp-ondemand,Labcorp OnDemand,labcorp,Magnesium Blood Test,39,,0,39,,2026-12-30,https://unfinity.co/tests/magnesium-serum
+zinc,Zinc (Plasma / Serum),biomarker,vitamins-iron,84630,marek-diagnostics,Marek Diagnostics,labcorp,"Zinc, Plasma",20,,10,30,,2026-12-30,https://unfinity.co/tests/zinc
+zinc,Zinc (Plasma / Serum),biomarker,vitamins-iron,84630,ulta-lab-tests,Ulta Lab Tests,quest,Zinc Blood Test,36.95,,12.95,49.9,,2026-12-30,https://unfinity.co/tests/zinc
+zinc,Zinc (Plasma / Serum),biomarker,vitamins-iron,84630,private-md-labs,Private MD Labs,both,Zinc Blood Test,58,,0,58,,2026-12-30,https://unfinity.co/tests/zinc
+zinc,Zinc (Plasma / Serum),biomarker,vitamins-iron,84630,labcorp-ondemand,Labcorp OnDemand,labcorp,Zinc Serum or Plasma Level Test,69,,0,69,,2026-12-30,https://unfinity.co/tests/zinc
+celiac-panel,Celiac Disease Antibody Panel (tTG-IgA),biomarker,screening,83516,labcorp-ondemand,Labcorp OnDemand,labcorp,Celiac Blood Test,119,,0,119,,2026-12-30,https://unfinity.co/tests/celiac-panel
+celiac-panel,Celiac Disease Antibody Panel (tTG-IgA),biomarker,screening,83516,healthlabs,HealthLabs.com,both,Celiac Blood Test: tTG & Gliadin Antibodies,249,,0,249,,2026-12-30,https://unfinity.co/tests/celiac-panel
+celiac-panel,Celiac Disease Antibody Panel (tTG-IgA),biomarker,screening,83516,empowerdx,empowerDX,at-home,Celiac Risk Gene At-Home Test,279,,0,279,,2026-12-30,https://unfinity.co/tests/celiac-panel
+celiac-panel,Celiac Disease Antibody Panel (tTG-IgA),biomarker,screening,83516,private-md-labs,Private MD Labs,both,Celiac Disease Comprehensive Blood Panel,294,,0,294,,2026-12-30,https://unfinity.co/tests/celiac-panel
+hiv-test,HIV 4th Generation Antigen/Antibody Test,biomarker,screening,87389,mylab-box,myLAB Box,at-home,HIV At-Home Test Kit,49,,0,49,,2026-12-30,https://unfinity.co/tests/hiv-test
+hiv-test,HIV 4th Generation Antigen/Antibody Test,biomarker,screening,87389,private-md-labs,Private MD Labs,both,"HIV 1/2 Antigen and Antibodies, 4th Generation",60,,0,60,,2026-12-30,https://unfinity.co/tests/hiv-test
+hiv-test,HIV 4th Generation Antigen/Antibody Test,biomarker,screening,87389,labcorp-ondemand,Labcorp OnDemand,labcorp,HIV Blood Test,99,,0,99,,2026-12-30,https://unfinity.co/tests/hiv-test
+hiv-test,HIV 4th Generation Antigen/Antibody Test,biomarker,screening,87389,healthlabs,HealthLabs.com,both,HIV 4th Generation Test,129,,0,129,,2026-12-30,https://unfinity.co/tests/hiv-test
+hepatitis-c,Hepatitis C Antibody (HCV) Test,biomarker,screening,86803,healthlabs,HealthLabs.com,both,Hepatitis C Antibody Test (HCV),24,,0,24,,2026-12-30,https://unfinity.co/tests/hepatitis-c
+hepatitis-c,Hepatitis C Antibody (HCV) Test,biomarker,screening,86803,private-md-labs,Private MD Labs,both,Hepatitis C Antibody with Reflex,60,,0,60,,2026-12-30,https://unfinity.co/tests/hepatitis-c
+hepatitis-c,Hepatitis C Antibody (HCV) Test,biomarker,screening,86803,labcorp-ondemand,Labcorp OnDemand,labcorp,Hepatitis C Blood Test,69,,0,69,,2026-12-30,https://unfinity.co/tests/hepatitis-c
+hepatitis-c,Hepatitis C Antibody (HCV) Test,biomarker,screening,86803,mylab-box,myLAB Box,at-home,At-Home Hepatitis C Test Kit,79,,0,79,,2026-12-30,https://unfinity.co/tests/hepatitis-c
+hepatitis-b,Hepatitis B Surface Antigen / Immunity Test,biomarker,screening,87340,healthlabs,HealthLabs.com,both,Hepatitis B Surface Antigen (HBsAg),24,,0,24,,2026-12-30,https://unfinity.co/tests/hepatitis-b
+hepatitis-b,Hepatitis B Surface Antigen / Immunity Test,biomarker,screening,87340,private-md-labs,Private MD Labs,both,Hepatitis B Surface Antigen (HBsAg) with Reflex,44,,0,44,,2026-12-30,https://unfinity.co/tests/hepatitis-b
+hepatitis-b,Hepatitis B Surface Antigen / Immunity Test,biomarker,screening,87340,healthlabs,HealthLabs.com,both,Hepatitis B Immunity Status Test,48,,0,48,,2026-12-30,https://unfinity.co/tests/hepatitis-b
+hepatitis-b,Hepatitis B Surface Antigen / Immunity Test,biomarker,screening,87340,mylab-box,myLAB Box,at-home,At-Home Hepatitis B Test Kit,99,,0,99,,2026-12-30,https://unfinity.co/tests/hepatitis-b
+blood-type,ABO Blood Type & Rh Factor Test,biomarker,screening,86900,private-md-labs,Private MD Labs,both,Blood Type Test (ABO & Rh Factor),30,,0,30,,2026-12-30,https://unfinity.co/tests/blood-type
+blood-type,ABO Blood Type & Rh Factor Test,biomarker,screening,86900,labcorp-ondemand,Labcorp OnDemand,labcorp,ABO Blood Type Test,39,,0,39,,2026-12-30,https://unfinity.co/tests/blood-type
+blood-type,ABO Blood Type & Rh Factor Test,biomarker,screening,86900,ulta-lab-tests,Ulta Lab Tests,quest,ABO Grouping and Rho(D) Typing,28,,12.95,40.95,,2026-12-30,https://unfinity.co/tests/blood-type
+basic-wellness-panel,Annual Baseline Blood Panel (CBC + CMP + Lipids + TSH + HbA1c),panel,panels,,walk-in-lab,Walk-In Lab,both,Wellness #1 Baseline Blood Test Panel (CMP-14 & Lipid Panel),49,,6,55,cmp|lipid-panel,2026-12-30,https://unfinity.co/tests/basic-wellness-panel
+basic-wellness-panel,Annual Baseline Blood Panel (CBC + CMP + Lipids + TSH + HbA1c),panel,panels,,caladx,CalaDX,both,Annual Baseline Panel,62.1,107.1,0,62.1,cbc|cmp|lipid-panel|hba1c|fasting-insulin|tsh|ferritin|apob|hs-crp,2026-12-30,https://unfinity.co/tests/basic-wellness-panel
+basic-wellness-panel,Annual Baseline Blood Panel (CBC + CMP + Lipids + TSH + HbA1c),panel,panels,,own-your-labs,Own Your Labs,labcorp,"Basics Bundle (CBC, CMP, Lipids, HbA1c, Fasting Insulin, hs-CRP)",97.5,,0,97.5,cbc|cmp|lipid-panel|hba1c|fasting-insulin|hs-crp,2026-12-30,https://unfinity.co/tests/basic-wellness-panel
+basic-wellness-panel,Annual Baseline Blood Panel (CBC + CMP + Lipids + TSH + HbA1c),panel,panels,,healthlabs,HealthLabs.com,both,"Full Blood Panel: CBC, CMP, Lipids, Iron & TSH",99,,0,99,cbc|cmp|lipid-panel|iron-tibc|tsh,2026-12-30,https://unfinity.co/tests/basic-wellness-panel
+basic-wellness-panel,Annual Baseline Blood Panel (CBC + CMP + Lipids + TSH + HbA1c),panel,panels,,labcorp-ondemand,Labcorp OnDemand,labcorp,"Basic Wellness Blood Test Panel (CBC, CMP, Lipids)",99,,0,99,cbc|cmp|lipid-panel,2026-12-30,https://unfinity.co/tests/basic-wellness-panel
+basic-wellness-panel,Annual Baseline Blood Panel (CBC + CMP + Lipids + TSH + HbA1c),panel,panels,,vitals-vault,Vitals Vault,quest,"Essential Blood Panel (120+ Biomarkers, One-Time)",99,,0,99,cbc|cmp|lipid-panel|hba1c|tsh|ferritin|iron-tibc|vitamin-d|vitamin-b12|hs-crp|uric-acid|ggt,2026-12-30,https://unfinity.co/tests/basic-wellness-panel
+basic-wellness-panel,Annual Baseline Blood Panel (CBC + CMP + Lipids + TSH + HbA1c),panel,panels,,labcorp-ondemand,Labcorp OnDemand,labcorp,Comprehensive Health Screening Panel,189,,0,189,cbc|cmp|lipid-panel|hba1c|tsh,2026-12-30,https://unfinity.co/tests/basic-wellness-panel
+basic-wellness-panel,Annual Baseline Blood Panel (CBC + CMP + Lipids + TSH + HbA1c),panel,panels,,private-md-labs,Private MD Labs,both,Complete Wellness Blood Test (In-Depth),231,,0,231,cbc|cmp|lipid-panel|tsh|iron-tibc|ferritin|vitamin-d|vitamin-b12|hba1c|magnesium-serum,2026-12-30,https://unfinity.co/tests/basic-wellness-panel
+mens-hormone-panel,Men's Hormone & TRT Baseline Panel,panel,panels,,vitals-vault,Vitals Vault,quest,"Essential Blood Panel (120+ Markers incl. Total/Free T, E2, SHBG, LH, FSH, PSA)",99,,0,99,total-testosterone|free-testosterone|estradiol|shbg|lh|fsh|cbc|cmp|psa,2026-12-30,https://unfinity.co/tests/mens-hormone-panel
+mens-hormone-panel,Men's Hormone & TRT Baseline Panel,panel,panels,,empowerdx,empowerDX,at-home,Men's Hormones At-Home Test (3 Markers),99,,0,99,total-testosterone,2026-12-30,https://unfinity.co/tests/mens-hormone-panel
+mens-hormone-panel,Men's Hormone & TRT Baseline Panel,panel,panels,,labcorp-ondemand,Labcorp OnDemand,labcorp,"Comprehensive Testosterone Panel (Total/Free T, SHBG, Albumin)",159,,0,159,total-testosterone|free-testosterone|shbg,2026-12-30,https://unfinity.co/tests/mens-hormone-panel
+mens-hormone-panel,Men's Hormone & TRT Baseline Panel,panel,panels,,caladx,CalaDX,both,Men's Comprehensive Hormone Panel,197.1,350.1,0,197.1,total-testosterone|free-testosterone|estradiol|shbg|lh|fsh|cbc|cmp|lipid-panel|hba1c|tsh|free-t3|free-t4|dhea-s|prolactin|cortisol|psa|igf-1,2026-12-30,https://unfinity.co/tests/mens-hormone-panel
+mens-hormone-panel,Men's Hormone & TRT Baseline Panel,panel,panels,,healthlabs,HealthLabs.com,both,Basic Male Hormone Panel,199,,0,199,total-testosterone|free-testosterone|estradiol|lh|fsh,2026-12-30,https://unfinity.co/tests/mens-hormone-panel
+mens-hormone-panel,Men's Hormone & TRT Baseline Panel,panel,panels,,private-md-labs,Private MD Labs,both,Men's Hormone Health Checkup,215,,0,215,total-testosterone|free-testosterone|estradiol|lh|fsh|igf-1|tsh|psa|cbc|cmp|lipid-panel,2026-12-30,https://unfinity.co/tests/mens-hormone-panel
+mens-hormone-panel,Men's Hormone & TRT Baseline Panel,panel,panels,,healthlabs,HealthLabs.com,both,Standard Male Hormone Panel,299,,0,299,total-testosterone|free-testosterone|estradiol|shbg|lh|fsh|cbc|cmp|psa,2026-12-30,https://unfinity.co/tests/mens-hormone-panel
+mens-hormone-panel,Men's Hormone & TRT Baseline Panel,panel,panels,,marek-diagnostics,Marek Diagnostics,labcorp,Total Health Panel - Comprehensive (80+ Markers + LC/MS Hormones),495,,0,495,total-testosterone|free-testosterone|estradiol|shbg|lh|fsh|cbc|cmp|lipid-panel|hba1c|tsh|free-t3|free-t4|ferritin|vitamin-d|psa|dhea-s|igf-1,2026-12-30,https://unfinity.co/tests/mens-hormone-panel
+womens-hormone-panel,Women's Comprehensive Hormone Panel,panel,panels,,vitals-vault,Vitals Vault,quest,"Essential Blood Panel (120+ Markers incl. E2, FSH, LH, Thyroid, Ferritin)",99,,0,99,estradiol|fsh|lh|dhea-s|tsh|ferritin|cbc|cmp|vitamin-d,2026-12-30,https://unfinity.co/tests/womens-hormone-panel
+womens-hormone-panel,Women's Comprehensive Hormone Panel,panel,panels,,empowerdx,empowerDX,at-home,Women's Hormones At-Home Test (6 Markers),149,,0,149,estradiol|progesterone|fsh|lh|dhea-s|tsh,2026-12-30,https://unfinity.co/tests/womens-hormone-panel
+womens-hormone-panel,Women's Comprehensive Hormone Panel,panel,panels,,caladx,CalaDX,both,Women's Hormones Panel,156.6,287.1,0,156.6,estradiol|progesterone|fsh|lh|dhea-s|tsh|free-t3|free-t4|cbc|cmp|iron-tibc|ferritin|fasting-insulin|hba1c|folate|total-testosterone|free-testosterone|amh|prolactin|vitamin-d,2026-12-30,https://unfinity.co/tests/womens-hormone-panel
+womens-hormone-panel,Women's Comprehensive Hormone Panel,panel,panels,,healthlabs,HealthLabs.com,both,Basic Female Hormone Panel,199,,0,199,estradiol|progesterone|fsh|lh|tsh,2026-12-30,https://unfinity.co/tests/womens-hormone-panel
+womens-hormone-panel,Women's Comprehensive Hormone Panel,panel,panels,,private-md-labs,Private MD Labs,both,Women's Hormone Medium Test,242,,0,242,cbc|cmp|lipid-panel|tsh|total-testosterone|free-testosterone|fsh|lh|vitamin-d,2026-12-30,https://unfinity.co/tests/womens-hormone-panel
+womens-hormone-panel,Women's Comprehensive Hormone Panel,panel,panels,,mylab-box,myLAB Box,at-home,At-Home Women's Health & Fertility Test (10 Hormones),259,,0,259,estradiol|progesterone|fsh|lh|dhea-s|tsh|total-testosterone,2026-12-30,https://unfinity.co/tests/womens-hormone-panel
+womens-hormone-panel,Women's Comprehensive Hormone Panel,panel,panels,,healthlabs,HealthLabs.com,both,Standard Female Hormone Panel (10 Tests),299,,0,299,estradiol|progesterone|fsh|lh|dhea-s|tsh|total-testosterone,2026-12-30,https://unfinity.co/tests/womens-hormone-panel
+womens-hormone-panel,Women's Comprehensive Hormone Panel,panel,panels,,marek-diagnostics,Marek Diagnostics,labcorp,Total Health Panel - Comprehensive (80+ Markers),495,,0,495,estradiol|progesterone|fsh|lh|dhea-s|tsh|free-t3|free-t4|cbc|cmp|lipid-panel|hba1c|ferritin|vitamin-d,2026-12-30,https://unfinity.co/tests/womens-hormone-panel
+vitamin-deficiency-panel,Essential Vitamin & Nutrient Deficiency Panel,panel,panels,,vitals-vault,Vitals Vault,quest,"Essential Blood Panel (120+ Markers incl. Vitamin D, B12, Folate, Ferritin)",99,,0,99,vitamin-d|vitamin-b12|folate|ferritin,2026-12-30,https://unfinity.co/tests/vitamin-deficiency-panel
+vitamin-deficiency-panel,Essential Vitamin & Nutrient Deficiency Panel,panel,panels,,ulta-lab-tests,Ulta Lab Tests,quest,Micronutrient & Vitamin Baseline Panel,129,,12.95,141.95,vitamin-d|vitamin-b12|folate|ferritin,2026-12-30,https://unfinity.co/tests/vitamin-deficiency-panel
+vitamin-deficiency-panel,Essential Vitamin & Nutrient Deficiency Panel,panel,panels,,labcorp-ondemand,Labcorp OnDemand,labcorp,"Essential Vitamin Deficiency Test (Vitamin D, B12, Folate)",169,,0,169,vitamin-d|vitamin-b12|folate,2026-12-30,https://unfinity.co/tests/vitamin-deficiency-panel
+vitamin-deficiency-panel,Essential Vitamin & Nutrient Deficiency Panel,panel,panels,,private-md-labs,Private MD Labs,both,Vitamin & Nutrient Deficiency Panel,224,,0,224,vitamin-d|vitamin-b12|folate|ferritin,2026-12-30,https://unfinity.co/tests/vitamin-deficiency-panel
+longevity-membership-comparison,Longevity 100+ Biomarker Membership Comparison (Function vs Superpower vs Vitals Vault vs Mito),panel,panels,,vitals-vault,Vitals Vault,quest,"Vitals Vault Essential (120+ Biomarkers, One-Time)",99,,0,99,lipid-panel|hs-crp|hba1c|cmp|cbc|tsh|free-t3|free-t4|ferritin|vitamin-d|vitamin-b12|total-testosterone|estradiol|shbg|dhea-s|uric-acid|ggt,2026-12-30,https://unfinity.co/tests/longevity-membership-comparison
+longevity-membership-comparison,Longevity 100+ Biomarker Membership Comparison (Function vs Superpower vs Vitals Vault vs Mito),panel,panels,,superpower,Superpower,quest,"Superpower Annual Membership (100+ Biomarkers, 1 Draw/Yr)",199,,0,199,apob|lpa|lipid-panel|hs-crp|fasting-insulin|hba1c|cmp|cbc|tsh|free-t3|free-t4|ferritin|vitamin-d|vitamin-b12|total-testosterone|estradiol|shbg|dhea-s|uric-acid|ggt|homocysteine,2026-12-30,https://unfinity.co/tests/longevity-membership-comparison
+longevity-membership-comparison,Longevity 100+ Biomarker Membership Comparison (Function vs Superpower vs Vitals Vault vs Mito),panel,panels,,mito-health,Mito Health,quest,Mito Health ($99/yr Membership + $197.59 Core Panel),296.59,,0,296.59,apob|lpa|lipid-panel|hs-crp|fasting-insulin|hba1c|cmp|cbc|tsh|free-t3|free-t4|ferritin|vitamin-d|vitamin-b12|total-testosterone|estradiol|shbg|dhea-s|uric-acid|ggt|homocysteine,2026-12-30,https://unfinity.co/tests/longevity-membership-comparison
+longevity-membership-comparison,Longevity 100+ Biomarker Membership Comparison (Function vs Superpower vs Vitals Vault vs Mito),panel,panels,,function-health,Function Health,quest,"Function Health Annual Membership (160+ Tests, 2 Draws/Yr)",365,,0,365,apob|lpa|lipid-panel|hs-crp|fasting-insulin|hba1c|cmp|cbc|tsh|free-t3|free-t4|ferritin|vitamin-d|vitamin-b12|total-testosterone|estradiol|shbg|dhea-s|uric-acid|ggt|homocysteine,2026-12-30,https://unfinity.co/tests/longevity-membership-comparison
+longevity-membership-comparison,Longevity 100+ Biomarker Membership Comparison (Function vs Superpower vs Vitals Vault vs Mito),panel,panels,,insidetracker,InsideTracker,quest,InsideTracker Ultimate + Membership (48+ Biomarkers),489,,0,489,apob|lpa|lipid-panel|hs-crp|fasting-insulin|hba1c|cmp|cbc|tsh|free-t3|free-t4|ferritin|vitamin-d|vitamin-b12|total-testosterone|estradiol|shbg|dhea-s|uric-acid|ggt|homocysteine,2026-12-30,https://unfinity.co/tests/longevity-membership-comparison
+liver-function-panel,"Liver Function & FIB-4 Panel (ALT, AST, ALP, Bilirubin, GGT)",panel,metabolic,80076,marek-diagnostics,Marek Diagnostics,labcorp,CMP + GGT Liver Workup,16,,10,26,cmp|ggt,2026-12-30,https://unfinity.co/tests/liver-function-panel
+liver-function-panel,"Liver Function & FIB-4 Panel (ALT, AST, ALP, Bilirubin, GGT)",panel,metabolic,80076,private-md-labs,Private MD Labs,both,"Hepatic Function Panel (Liver Health, CPT 80076)",37,,0,37,,2026-12-30,https://unfinity.co/tests/liver-function-panel
+liver-function-panel,"Liver Function & FIB-4 Panel (ALT, AST, ALP, Bilirubin, GGT)",panel,metabolic,80076,labcorp-ondemand,Labcorp OnDemand,labcorp,Liver Blood Test with FIB-4 Score,79,,0,79,ggt,2026-12-30,https://unfinity.co/tests/liver-function-panel
+kidney-function-panel,"Kidney Function Panel (eGFR, Creatinine, BUN, Microalbumin)",panel,metabolic,,marek-diagnostics,Marek Diagnostics,labcorp,CMP + Urinalysis Renal Screen,18,,10,28,cmp|urinalysis,2026-12-30,https://unfinity.co/tests/kidney-function-panel
+kidney-function-panel,"Kidney Function Panel (eGFR, Creatinine, BUN, Microalbumin)",panel,metabolic,,private-md-labs,Private MD Labs,both,Kidney Function Profile,40,,0,40,,2026-12-30,https://unfinity.co/tests/kidney-function-panel
+kidney-function-panel,"Kidney Function Panel (eGFR, Creatinine, BUN, Microalbumin)",panel,metabolic,,labcorp-ondemand,Labcorp OnDemand,labcorp,Kidney Function Test Panel,109,,0,109,urinalysis,2026-12-30,https://unfinity.co/tests/kidney-function-panel
+hba1c-cholesterol-panel,Diabetes & Heart Health Panel (HbA1c + Lipid Panel),panel,panels,,own-your-labs,Own Your Labs,labcorp,HbA1c + Lipid Panel (A-La-Carte),23.5,,0,23.5,hba1c|lipid-panel,2026-12-30,https://unfinity.co/tests/hba1c-cholesterol-panel
+hba1c-cholesterol-panel,Diabetes & Heart Health Panel (HbA1c + Lipid Panel),panel,panels,,private-md-labs,Private MD Labs,both,"Lipid Panel with Ratios, HbA1c & Glucose",74,,0,74,hba1c|lipid-panel,2026-12-30,https://unfinity.co/tests/hba1c-cholesterol-panel
+hba1c-cholesterol-panel,Diabetes & Heart Health Panel (HbA1c + Lipid Panel),panel,panels,,labcorp-ondemand,Labcorp OnDemand,labcorp,Diabetes & Heart Health: HbA1c + Cholesterol Test,99,,0,99,hba1c|lipid-panel,2026-12-30,https://unfinity.co/tests/hba1c-cholesterol-panel
+std-panel,Comprehensive STD / STI 10-to-13 Test Panel,panel,screening,,private-md-labs,Private MD Labs,both,Essential STD Checkup Panel,205,,0,205,,2026-12-30,https://unfinity.co/tests/std-panel
+std-panel,Comprehensive STD / STI 10-to-13 Test Panel,panel,screening,,ulta-lab-tests,Ulta Lab Tests,quest,Comprehensive STD Blood & Urine Panel,198,,12.95,210.95,,2026-12-30,https://unfinity.co/tests/std-panel
+std-panel,Comprehensive STD / STI 10-to-13 Test Panel,panel,screening,,healthlabs,HealthLabs.com,both,Ultimate 13-Test STD Panel,259,,0,259,,2026-12-30,https://unfinity.co/tests/std-panel
+food-allergy-panel,Food Allergy IgE Blood Test Panel,panel,screening,,labcorp-ondemand,Labcorp OnDemand,labcorp,17 Food Allergies IgE Blood Test,209,,0,209,,2026-12-30,https://unfinity.co/tests/food-allergy-panel
+food-allergy-panel,Food Allergy IgE Blood Test Panel,panel,screening,,private-md-labs,Private MD Labs,both,Food & Tree Nut Allergy Panel,332,,0,332,,2026-12-30,https://unfinity.co/tests/food-allergy-panel
+environmental-allergy-panel,Indoor & Outdoor Environmental Allergy IgE Panel,panel,screening,,labcorp-ondemand,Labcorp OnDemand,labcorp,Indoor & Outdoor Allergy Blood Test,199,,0,199,,2026-12-30,https://unfinity.co/tests/environmental-allergy-panel
+environmental-allergy-panel,Indoor & Outdoor Environmental Allergy IgE Panel,panel,screening,,mylab-box,myLAB Box,at-home,At-Home Indoor & Outdoor Allergy Test,199,,0,199,,2026-12-30,https://unfinity.co/tests/environmental-allergy-panel
+environmental-allergy-panel,Indoor & Outdoor Environmental Allergy IgE Panel,panel,screening,,private-md-labs,Private MD Labs,both,Food & Environmental Allergy Panel with Reflexes,370,,0,370,,2026-12-30,https://unfinity.co/tests/environmental-allergy-panel
+alpha-gal-allergy,Alpha-Gal Red Meat Allergy Blood Test,biomarker,screening,86003,labcorp-ondemand,Labcorp OnDemand,labcorp,Alpha-Gal and Meat Allergy Test,149,,0,149,,2026-12-30,https://unfinity.co/tests/alpha-gal-allergy
+alpha-gal-allergy,Alpha-Gal Red Meat Allergy Blood Test,biomarker,screening,86003,private-md-labs,Private MD Labs,both,Alpha-Gal Red Meat Allergy Panel,160,,0,160,,2026-12-30,https://unfinity.co/tests/alpha-gal-allergy
+pre-glp1-lab-panel,Pre-GLP-1 & Weight Loss Baseline Lab Panel,panel,panels,,marek-diagnostics,Marek Diagnostics,labcorp,"Marek Custom Basket (CMP, CBC, Lipids, A1c, Insulin, TSH)",55,,10,65,cmp|hba1c|fasting-insulin|lipid-panel|cbc|tsh,2026-12-30,https://unfinity.co/tests/pre-glp1-lab-panel
+pre-glp1-lab-panel,Pre-GLP-1 & Weight Loss Baseline Lab Panel,panel,panels,,own-your-labs,Own Your Labs,labcorp,Own Your Labs GLP-1 Baseline Basket (6 Core Tests),81,,0,81,cmp|hba1c|fasting-insulin|lipid-panel|cbc|tsh,2026-12-30,https://unfinity.co/tests/pre-glp1-lab-panel
+pre-glp1-lab-panel,Pre-GLP-1 & Weight Loss Baseline Lab Panel,panel,panels,,vitals-vault,Vitals Vault,quest,Vitals Vault Essential (120+ Biomarkers incl. all GLP-1 baselines),99,,0,99,cmp|hba1c|lipid-panel|cbc|tsh,2026-12-30,https://unfinity.co/tests/pre-glp1-lab-panel
+pre-glp1-lab-panel,Pre-GLP-1 & Weight Loss Baseline Lab Panel,panel,panels,,mylab-box,myLAB Box,at-home,At-Home GLP-1 Wellness Test Kit,159,,0,159,hba1c|tsh,2026-12-30,https://unfinity.co/tests/pre-glp1-lab-panel
+fatigue-anemia-panel,"Fatigue, Iron & Anemia Root-Cause Panel",panel,panels,,vitals-vault,Vitals Vault,quest,"Vitals Vault Essential (120+ Biomarkers incl. Iron, Ferritin, B12, D, TSH)",99,,0,99,cbc|ferritin|iron-tibc|vitamin-b12|folate|vitamin-d|tsh,2026-12-30,https://unfinity.co/tests/fatigue-anemia-panel
+fatigue-anemia-panel,"Fatigue, Iron & Anemia Root-Cause Panel",panel,panels,,marek-diagnostics,Marek Diagnostics,labcorp,Marek Custom Fatigue & Iron Basket (7 Tests),103,,10,113,cbc|ferritin|iron-tibc|vitamin-b12|folate|vitamin-d|tsh,2026-12-30,https://unfinity.co/tests/fatigue-anemia-panel
+fatigue-anemia-panel,"Fatigue, Iron & Anemia Root-Cause Panel",panel,panels,,healthlabs,HealthLabs.com,both,Comprehensive Anemia & Fatigue Panel,149,,0,149,cbc|ferritin|iron-tibc|vitamin-b12|folate|vitamin-d|tsh,2026-12-30,https://unfinity.co/tests/fatigue-anemia-panel
+pet-allergy-panel,Dog & Cat Pet Allergy IgE Blood Test,biomarker,screening,86003,private-md-labs,Private MD Labs,both,Cat Dander (e1) IgE Allergy Test with Component Panel,37,,0,37,,2026-12-30,https://unfinity.co/tests/pet-allergy-panel
+pet-allergy-panel,Dog & Cat Pet Allergy IgE Blood Test,biomarker,screening,86003,labcorp-ondemand,Labcorp OnDemand,labcorp,Dog & Cat Allergy Blood Test,99,,0,99,,2026-12-30,https://unfinity.co/tests/pet-allergy-panel
+calcitriol-active-vitamin-d,"Calcitriol (1,25-Dihydroxy Active Vitamin D)",biomarker,vitamins-iron,82652,marek-diagnostics,Marek Diagnostics,labcorp,"Vitamin D, 1,25-Dihydroxy",52,,10,62,,2026-12-30,https://unfinity.co/tests/calcitriol-active-vitamin-d
+calcitriol-active-vitamin-d,"Calcitriol (1,25-Dihydroxy Active Vitamin D)",biomarker,vitamins-iron,82652,private-md-labs,Private MD Labs,both,"Vitamin D 1,25-Dihydroxy (Calcitriol) LC/MS-MS",80,,0,80,,2026-12-30,https://unfinity.co/tests/calcitriol-active-vitamin-d
+calcitriol-active-vitamin-d,"Calcitriol (1,25-Dihydroxy Active Vitamin D)",biomarker,vitamins-iron,82652,healthlabs,HealthLabs.com,both,Calcitriol Active Vitamin D Test,85,,0,85,,2026-12-30,https://unfinity.co/tests/calcitriol-active-vitamin-d
