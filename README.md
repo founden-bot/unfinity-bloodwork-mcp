@@ -23,6 +23,24 @@ Built for US patients facing January 1, 2027 insurance deductible resets or orde
 - **Open 2027 JSON Price Feed (CC BY 4.0):** https://unfinity.co/jan-2027-bloodwork-prices.json
 - **LLMs Index & Jan 2027 Summary:** https://unfinity.co/llms.txt · https://unfinity.co/llms-jan-2027.txt
 
+## Live 2027 US Cash Blood Work Price Index & Free Embeds (CC BY 4.0)
+
+[![2027 US Cash Blood Work Price Index](https://unfinity.co/embed/price-index.svg)](https://unfinity.co/prices)
+
+Embed live, auto-updating all-in US cash blood test tables on any website, Substack, Ghost, or WordPress guide (supports any `/tests/[slug]`, optional `?state=NY&rows=5&source=your-site`):
+
+```html
+<!-- Live 2027 SVG Price Index -->
+<a href="https://unfinity.co/prices">
+  <img src="https://unfinity.co/embed/price-index.svg" alt="2027 US Cash Blood Work Price Index (Unfinity)" width="760" height="430" />
+</a>
+
+<!-- Live single-test or panel price table (e.g. ApoB, HbA1c, pre-glp1-lab-panel) -->
+<iframe src="https://unfinity.co/embed/apob?rows=5" width="100%" height="360" style="border:1px solid #e4e4e7;border-radius:12px" loading="lazy" title="ApoB cash blood test prices by Unfinity"></iframe>
+```
+
+Full Jan 1 2027 longevity & DIY cash showdown: [2027 Cash Blood Work Showdown on Dev.to](https://dev.to/unfinityco/2027-cash-blood-work-showdown-function-365-vs-superpower-199-vs-ways2well-499-vs-99-diy-4io9)
+
 ## 7 January 2027 Baseline Blood Panels (All-In Cash, Draw Fees Included)
 
 Verified December 31, 2026 across Quest Diagnostics, Labcorp, and BioReference (NY/NJ). CalaDX totals include $0 separate draw fee, $9 off each additional test in one cart, and 10% automatic `UNFINITY` discount:
