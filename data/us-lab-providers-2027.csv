@@ -20,3 +20,5 @@ slug,name,kind,lab_network,order_fee_usd,annual_membership_usd,hsa_fsa_eligible,
 "drhouse","DrHouse","lab-direct","Labcorp (via 50-state online MD referral)","129","","true","","2026-12-31","https://unfinity.co/providers/drhouse"
 "ways2well","Ways2Well","panel-kit","Quest Diagnostics + 40-min clinician consult","0","","true","MO;ND;NJ;NY;RI;SD","2026-12-31","https://unfinity.co/providers/ways2well"
 "yorktest","YorkTest US","panel-kit","At-home CLIA kit (49 states incl. NJ & RI)","0","","true","NY","2026-12-31","https://unfinity.co/providers/yorktest"
+"arsynl-rx","Arsynl Rx","panel-kit","At-home upper-arm capillary kit","0","","true","NY;NJ;RI","2026-12-31","https://unfinity.co/providers/arsynl-rx"
+"healthymale","HealthyMale","panel-kit","At-home CLIA kit (49 states incl. NJ & RI)","0","","true","NY","2026-12-31","https://unfinity.co/providers/healthymale"
