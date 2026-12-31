@@ -1,36 +1,49 @@
-# 2027 US Cash-Pay Blood Work Price Sheet (Fee-Inclusive, Verified Dec 31, 2026)
+# January 2027 US Cash-Pay Blood Work & At-Home Kit Price Cheat Sheet
 
-When US health insurance deductibles reset on **January 1, 2027**, hospital outpatient labs frequently bill $350 to $900+ for routine baseline blood work. Direct-to-consumer cash-pay labs use the exact same Quest Diagnostics, Labcorp, and BioReference (NY/NJ) draw centers for a fraction of the price once you include each vendor's mandatory per-order draw or physician fee.
+Verified **December 31, 2026** across **82 biomarkers & panels**, **20 US cash-pay labs**, and **505 all-in quotes** (every mandatory draw, collection, and physician fee included).
 
-Live interactive multi-test basket calculator (50-state NY/NJ/RI rules + draw-fee math): **[unfinity.co/calculator](https://unfinity.co/calculator)**
+Live interactive calculator, state rules (NY, NJ, RI, WY, HI), and keyless MCP server: **[unfinity.co](https://unfinity.co)** | **[/panels](https://unfinity.co/panels)** | **[/cheapest/at-home-blood-test](https://unfinity.co/cheapest/at-home-blood-test)** | **[/calculator](https://unfinity.co/calculator)**
 
-## Lowest All-In Single-Test Cash Prices (Including Mandatory Fees)
+## 1. 2027 New Year Baseline Blood Panel (8 Markers, All-In TX / Open States)
+Markers: CBC, CMP-14, Lipid Panel, ApoB, HbA1c, Fasting Insulin, TSH, Vitamin D.
 
-| Biomarker | CPT Code | Lowest All-In Cash | Runner-Up All-In | Live Comparison |
-| :--- | :--- | :--- | :--- | :--- |
-| **CBC with Differential** | 85025 | **$16.50** (Own Your Labs: $10.50 + $6 fee) | **$17.10** (CalaDX, $0 fee) | [unfinity.co/tests/cbc](https://unfinity.co/tests/cbc) |
-| **Hemoglobin A1c (HbA1c)** | 83036 | **$17.00** (Own Your Labs) | **$17.10** (CalaDX, $0 fee) | [unfinity.co/tests/hba1c](https://unfinity.co/tests/hba1c) |
-| **Fasting Insulin** | 83525 | **$17.10** (CalaDX, $0 fee) | **$20.00** (Marek: $10 + $10 fee) | [unfinity.co/tests/fasting-insulin](https://unfinity.co/tests/fasting-insulin) |
-| **CMP-14 (Metabolic Panel)** | 80053 | **$18.00** (CalaDX, $0 fee) | **$18.50** (Own Your Labs: $12.50 + $6) | [unfinity.co/tests/cmp](https://unfinity.co/tests/cmp) |
-| **Lipid Panel** | 80061 | **$18.50** (Own Your Labs: $12.50 + $6) | **$19.00** (Marek: $9 + $10 fee) | [unfinity.co/tests/lipid-panel](https://unfinity.co/tests/lipid-panel) |
-| **hs-CRP (Inflammation)** | 86141 | **$19.00** (Marek) | **$19.80** (CalaDX, $0 fee) | [unfinity.co/tests/hs-crp](https://unfinity.co/tests/hs-crp) |
-| **Apolipoprotein B (ApoB)** | 82172 | **$24.30** (CalaDX, $0 fee) | **$27.50** (Own Your Labs: $21.50 + $6) | [unfinity.co/tests/apob](https://unfinity.co/tests/apob) |
-| **Total Testosterone** | 84403 | **$26.10** (CalaDX LC/MS, $0 fee) | **$40.00** (Marek: $30 + $10 fee) | [unfinity.co/tests/total-testosterone](https://unfinity.co/tests/total-testosterone) |
-| **Vitamin D, 25-OH** | 82306 | **$26.10** (CalaDX, $0 fee) | **$42.90** (Ulta: $29.95 + $12.95) | [unfinity.co/tests/vitamin-d](https://unfinity.co/tests/vitamin-d) |
-| **Lipoprotein(a) [Lp(a)]** | 83695 | **$31.50** (CalaDX, $0 fee) | **$35.00** (Marek: $25 + $10 fee) | [unfinity.co/tests/lpa](https://unfinity.co/tests/lpa) |
-| **Full Thyroid Panel** | Multi | **$69.00** (Labcorp OnDemand, $0 fee) | **$99.00** (Vitals Vault 120+ markers) | [unfinity.co/tests/full-thyroid-panel](https://unfinity.co/tests/full-thyroid-panel) |
+| US Lab Provider | Markers Covered | Mandatory Order Fee | All-In Total | Effective After 24% HSA | Compare |
+|---|---:|---:|---:|---:|---|
+| **CalaDX** (Quest / BioReference NY & NJ) | 8 / 8 | $0 | **$80.10** | $60.88 | [New Year Baseline](https://unfinity.co/panels/new-year-baseline) |
+| **Vitals Vault Essential** (120+ Quest panel) | 6 / 8* | $0 | **$99.00** | $75.24 | [Vitals Vault](https://unfinity.co/providers/vitals-vault) |
+| **Marek Diagnostics** (Labcorp) | 8 / 8 | $10 | **$117.00** | $88.92 | [Calculator](https://unfinity.co/calculator) |
+| **Own Your Labs** (Labcorp) | 8 / 8 | $6 | **$164.30** | $124.87 | [Calculator](https://unfinity.co/calculator) |
+| **Superpower** (annual membership) | 8 / 8 | $0 | **$199 / yr** | $151.24 | [Function vs Superpower](https://unfinity.co/compare/function-health-vs-superpower) |
+| **Ulta Lab Tests** (Quest; code ULTAHWS20 20% off) | 8 / 8 | $12.95 | **$225.75 list** | $171.57 | [Ulta Lab Tests](https://unfinity.co/providers/ulta-lab-tests) |
+| **Labcorp OnDemand** | 7 / 8 | $0 | **$355.00** | $269.80 | [Quest vs Labcorp](https://unfinity.co/compare/quest-health-vs-labcorp-ondemand) |
+| **Function Health** (annual membership, 2 draws) | 8 / 8 | $0 | **$365 / yr** | $277.40 | [Function Health](https://unfinity.co/providers/function-health) |
+| **Quest Health Direct** | 6 / 8 | $6 | **$462.00** | $351.12 | [Baseline Panels](https://unfinity.co/panels) |
 
-## Annual Longevity Memberships vs One-Time Panels (2027)
+## 2. Cheapest At-Home CLIA Blood Test Kits ($0 Draw Fee, 2027)
+Full comparison: **[unfinity.co/cheapest/at-home-blood-test](https://unfinity.co/cheapest/at-home-blood-test)** | **[myLAB Box vs Everlywell](https://unfinity.co/compare/mylab-box-vs-everlywell)** | **[empowerDX vs Everlywell](https://unfinity.co/compare/empowerdx-vs-everlywell)** | **[Everlywell vs Ulta](https://unfinity.co/compare/everlywell-vs-ulta-lab-tests)**
 
-- **Vitals Vault Essential:** **$99 one-time** (120+ Quest biomarkers, $0 draw fee, no subscription)
-- **Superpower:** **$199/yr** (100+ biomarkers, 1 draw/yr; +$200 state fee in NY/NJ)
-- **Function Health:** **$365/yr** (160+ Quest tests across 2 draws/yr; NY/NJ compliance surcharges apply)
-- **Side-by-side comparison:** [unfinity.co/compare/function-health-vs-superpower](https://unfinity.co/compare/function-health-vs-superpower)
+| At-Home Kit | Lowest Verified Kit | Other Verified Kits | NY / NJ / RI Notes |
+|---|---|---|---|
+| **HbA1c (Blood Sugar)** | **Everlywell $49** | myLAB Box $74, empowerDX $79 | Everlywell excl. NY/NJ/RI; myLAB Box ships to NJ/RI |
+| **Cholesterol & Lipids** | **Everlywell $49** | myLAB Box $89, empowerDX $99 | empowerDX ships to all 50 states incl. NY/NJ/RI |
+| **Vitamin D (25-OH)** | **empowerDX $69** | Everlywell $99 (incl. hs-CRP), myLAB Box $99 | empowerDX ships to all 50 states |
+| **Full Thyroid (4 Markers)** | **myLAB Box $139** | Everlywell $149, empowerDX $149 | empowerDX ships to all 50 states; myLAB Box excl. NY |
+| **Food & Env. Allergy (IgE)** | **YorkTest US $139** | Labcorp OnDemand $209 (in-person) | YorkTest ships to 49 states incl. NJ/RI (excl. NY) |
+| **STD Panel** | **Everlywell $169** (6 tests) | myLAB Box $209 (8 tests) | Free 2-way discreet shipping, $0 draw fee |
 
-## Live Tools & Open Data (CC BY 4.0)
+## 3. Standalone Cash Blood Tests for Jan 1 High-Deductible Resets
+Full guide: **[unfinity.co/deductible-reset](https://unfinity.co/deductible-reset)** | **[unfinity.co/without-insurance](https://unfinity.co/without-insurance)**
 
-- **Basket & Draw-Fee Calculator:** [https://unfinity.co/calculator](https://unfinity.co/calculator)
-- **54-CPT Code Checker vs 2027 CMS Medicare CLFS:** [https://unfinity.co/cpt](https://unfinity.co/cpt)
-- **Blood Work Without Insurance Guide:** [https://unfinity.co/without-insurance](https://unfinity.co/without-insurance)
-- **Full Price Index (82 Biomarkers, 19 US Labs):** [https://unfinity.co/prices](https://unfinity.co/prices)
-- **CERN Zenodo DOI:** `10.5281/zenodo.25825715`
+- **CBC (CPT 85025):** from **$16.50** (Own Your Labs) / **$17.10** (CalaDX)
+- **HbA1c (CPT 83036):** from **$17.00** (Own Your Labs) / **$17.10** (CalaDX) / **$49** at-home (Everlywell)
+- **CMP-14 (CPT 80053):** from **$18.00** (CalaDX) / **$18.50** (Own Your Labs)
+- **Lipid Panel (CPT 80061):** from **$18.50** (Own Your Labs) / **$20.70** (CalaDX) / **$49** at-home (Everlywell)
+- **ApoB (CPT 82172):** from **$24.30** (CalaDX) / **$27.50** (Own Your Labs) / **$49.90** (Ulta) / **$65** (Everlywell Quest)
+- **Vitamin D (CPT 82306):** from **$26.10** (CalaDX) / **$42.00** (Marek) / **$69** at-home (empowerDX)
+
+## 4. Machine-Readable Endpoints & Keyless MCP Server
+- MCP Server (JSON-RPC, 11 tools, zero auth): `https://unfinity.co/api/mcp`
+- MCP Manifest: `https://unfinity.co/.well-known/mcp.json`
+- January 2027 LLM Index: `https://unfinity.co/llms-jan-2027.txt`
+- JSON Feed: `https://unfinity.co/jan-2027-bloodwork-prices.json`
+- License: CC BY 4.0 (attribution to [Unfinity](https://unfinity.co))
