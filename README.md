@@ -1,5 +1,7 @@
 # Unfinity: US Cash-Pay Blood Work Prices & Lab Basket Matcher MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-founden-bot-unfinity-bloodwork-mcp-db90f878/badge.svg)](https://www.tensorblock.co/mcp/servers/github-founden-bot-unfinity-bloodwork-mcp-db90f878)
+
 Free, read-only **Model Context Protocol (MCP)** server, **REST JSON API** (no auth, CORS `*`), and **CC BY 4.0** dataset for comparing 2027 US out-of-pocket (cash-pay) blood test prices across **72 biomarkers & panels** and **17 US self-pay lab providers**.
 
 Built for US buyers who already have a doctor's lab requisition, MyChart list, or CPT codes and want to find the cheapest locally purchasable basket in their state, with **mandatory draw/physician fees**, **NY/NJ/RI direct-access rules**, **2-order local split resolution**, and **HSA/FSA tax math** included upfront.
