@@ -1,35 +1,40 @@
-# Unfinity: US Cash-Pay Blood Work Prices & Lab Basket Matcher MCP
+# Unfinity: US Cash-Pay Blood Work Prices & Lab Basket Matcher MCP (v1.1.0)
 
-Free, read-only **Model Context Protocol (MCP)** server, **REST JSON API** (no auth, CORS `*`), and **CC BY 4.0** dataset for comparing 2027 US out-of-pocket (cash-pay) blood test prices across **72 biomarkers & panels** and **17 US self-pay lab providers**.
+Free, read-only **Model Context Protocol (MCP)** server (`v1.1.0`, 11 tools, zero auth), **REST JSON API** (CORS `*`), and **CC BY 4.0** open dataset for comparing January 2027 US out-of-pocket (cash-pay) blood test prices across **82 biomarkers & panels**, **7 ready-to-order January 2027 baseline panel bundles**, and **19 US self-pay lab providers** (including 50-state online MD Labcorp referrals via DrHouse and NY/NJ BioReference ordering via CalaDX).
 
-Built for US buyers who already have a doctor's lab requisition, MyChart list, or CPT codes and want to find the cheapest locally purchasable basket in their state, with **mandatory draw/physician fees**, **NY/NJ/RI direct-access rules**, **2-order local split resolution**, and **HSA/FSA tax math** included upfront.
+Built for US patients facing January 1, 2027 insurance deductible resets or ordering blood tests without insurance, with **mandatory draw/physician fees**, **NY/NJ/RI direct-access state rules**, **2-order local split resolution**, **CMS Medicare CLFS CPT benchmarks**, and **2027 HSA/FSA pre-tax math** included upfront.
 
+- **Cash Blood Tests Without Insurance (2027 Hub):** https://unfinity.co/without-insurance
+- **January 2027 Deductible-Reset Lab Cost Hub (vs. CMS Medicare CLFS):** https://unfinity.co/deductible-reset
+- **2027 Baseline Panels (7 Ready-to-Order Bundles, 4-Lab Matrix):** https://unfinity.co/panels
+- **Cheapest Longevity & Preventive Blood Panels (ApoB, Lp(a), 100+ Markers):** https://unfinity.co/cheapest/longevity-blood-panel
 - **Interactive Basket Matcher (paste a doctor's lab list or CPT codes):** https://unfinity.co/calculator
 - **Live Price Comparison Board:** https://unfinity.co
-- **Official MCP Registry (`co.unfinity/bloodwork-prices` v1.0.0):** https://registry.modelcontextprotocol.io/v0/servers?search=co.unfinity/bloodwork-prices
+- **Official MCP Registry (`co.unfinity/bloodwork-prices`):** https://registry.modelcontextprotocol.io/v0/servers?search=co.unfinity/bloodwork-prices
 - **Glama Verified MCP Connector:** https://glama.ai/mcp/connectors/co.unfinity/unfinity-us-cash-blood-work-prices-and-basket-matcher
-- **Remote MCP Endpoint (Streamable HTTP, no API key):** `https://unfinity.co/api/mcp`
-- **Public REST API (keyless, CORS `*`):** `https://unfinity.co/api/v1/prices` · `https://unfinity.co/api/v1/sellers`
+- **Remote MCP Endpoint (Streamable HTTP v1.1.0, 11 tools, no API key):** `https://unfinity.co/api/mcp`
+- **Public REST API (keyless, CORS `*`):** `https://unfinity.co/api/v1/baseline-panels` · `https://unfinity.co/api/v1/prices` · `https://unfinity.co/api/v1/sellers`
 - **OpenAPI 3.1 Spec:** https://unfinity.co/openapi.json
 - **Open 2027 JSON Price Feed (CC BY 4.0):** https://unfinity.co/jan-2027-bloodwork-prices.json
-- **LLMs Index:** https://unfinity.co/llms.txt
+- **LLMs Index & Jan 2027 Summary:** https://unfinity.co/llms.txt · https://unfinity.co/llms-jan-2027.txt
 
+## 7 January 2027 Baseline Blood Panels (All-In Cash, Draw Fees Included)
 
-## January 2027 New Year Baseline & Deductible-Reset Cash Prices
+Verified December 31, 2026 across Quest Diagnostics, Labcorp, and BioReference (NY/NJ). CalaDX totals include $0 separate draw fee, $9 off each additional test in one cart, and 10% automatic `UNFINITY` discount:
 
-Every total below is computed directly from verified December 31, 2026 cash-pay catalogs with mandatory blood-draw and physician order fees included (CalaDX prices include the $9 multi-item cart discount plus 10% automatic `UNFINITY` discount with $0 separate draw fee):
-
-| January 2027 Baseline Basket | CalaDX (Open States) | CalaDX (NY/NJ BioReference) | Vitals Vault (120+ markers) | Ulta Lab Tests (incl. $12.95) | Live Calculator |
+| January 2027 Baseline Panel | CMS Medicare Ref. | Quest Health Direct | Lowest All-In Cash (Open States) | NY / NJ BioReference (CalaDX) | Live Panel Page |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **6-Test Annual Baseline** (CBC, CMP, Lipid, HbA1c, TSH, Vitamin D) | **$80.10** | **$117.90** | **$99.00** | **$160.85** | [Compare](https://unfinity.co/calculator?tests=cbc,cmp,lipid-panel,hba1c,tsh,vitamin-d&utm_source=github) |
-| **8-Test New Year Baseline + ApoB** (+ ApoB & Fasting Insulin) | **$80.10** | **$148.50** | N/A (ApoB $199) | **$225.75** | [Compare](https://unfinity.co/calculator?tests=cbc,cmp,lipid-panel,apob,hba1c,fasting-insulin,tsh,vitamin-d&utm_source=github) |
-| **5-Test Heart & Metabolic** (Lipid, ApoB, Lp(a), HbA1c, hs-CRP) | **$79.20** | **$85.50** | N/A (Lp(a) $399) | **$161.75** | [Compare](https://unfinity.co/calculator?tests=lipid-panel,apob,lpa,hba1c,hs-crp&utm_source=github) |
-| **7-Test Thyroid, Hormone & Vitamin D** (TSH, FT3, FT4, TPO, Total T, Vit D, Ferritin) | **$129.60** | **$207.00** | $99 (6/7) / $117 split | **$199.85** | [Compare](https://unfinity.co/calculator?tests=tsh,free-t3,free-t4,tpo-antibodies,total-testosterone,vitamin-d,ferritin&utm_source=github) |
+| **New Year Baseline + ApoB (8 markers)** | $129.69 | $462.00 | **$80.10** (CalaDX 8/8) | **$148.50** | [Compare](https://unfinity.co/panels/new-year-baseline?utm_source=github) |
+| **Longevity & Heart Core (12 markers)** | $175.11 | $504.00 | **$113.40** (CalaDX 12/12) | **$170.10** | [Compare](https://unfinity.co/panels/longevity-core?utm_source=github) |
+| **ApoB, Lp(a) & Heart Risk (5 markers)** | $89.01 | $296.00 | **$90.90** (CalaDX 5/5) | **$85.50** | [Compare](https://unfinity.co/panels/apob-heart?utm_source=github) |
+| **Metabolic, HbA1c & Insulin (7 markers)** | $91.95 | $296.00 | **$62.10** (CalaDX 7/7) | **$122.40** | [Compare](https://unfinity.co/panels/metabolic-insulin?utm_source=github) |
+| **Full Thyroid, Iron & Fatigue (10 markers)** | $153.90 | $432.00 | **$144.90** (CalaDX 10/10) | **$197.10** | [Compare](https://unfinity.co/panels/thyroid-fatigue?utm_source=github) |
+| **Men's Hormone & TRT Baseline (9 markers)** | $184.11 | $373.00 | **$279.00** (Private MD Labs 9/9) | **$243.00** | [Compare](https://unfinity.co/panels/mens-hormone-trt?utm_source=github) |
+| **Women's Hormone & Thyroid Baseline (9 markers)** | $156.92 | $378.00 | **$131.40** (CalaDX 9/9) | **$184.50** | [Compare](https://unfinity.co/panels/womens-hormone-thyroid?utm_source=github) |
 
-- Full 62-row dataset: [`data/january-2027-baseline-panels.csv`](data/january-2027-baseline-panels.csv)
-- Live interactive ranking: [January 2027 High-Deductible & New Year Baseline Blood Panels](https://unfinity.co/cheapest/high-deductible-blood-work?utm_source=github)
-- Machine-readable JSON (CC BY 4.0): [`https://unfinity.co/jan-2027-bloodwork-prices.json`](https://unfinity.co/jan-2027-bloodwork-prices.json)
-
+- Need a 50-state physician Labcorp referral (including NY, NJ, and RI) or want to bill insurance? [DrHouse online lab test referrals](https://unfinity.co/providers/drhouse?utm_source=github) ($129 cash visit or insurance copay).
+- Want 100+ comprehensive biomarkers in one draw without an annual subscription? [Vitals Vault Essential ($99 one-time, open states)](https://unfinity.co/providers/vitals-vault?utm_source=github) vs. [Superpower ($199/yr)](https://unfinity.co/providers/superpower?utm_source=github) vs. [Function Health ($365/yr)](https://unfinity.co/providers/function-health?utm_source=github).
+- Live JSON endpoint for these 7 baseline panels: `curl "https://unfinity.co/api/v1/baseline-panels?state=TX"`
 
 ## 2027 Self-Pay Reference Guides
 
@@ -42,11 +47,12 @@ Every total below is computed directly from verified December 31, 2026 cash-pay 
 
 | Tool | What It Resolves |
 | :--- | :--- |
+| `compare_baseline_panels` | Compares all 7 January 2027 baseline blood panel bundles (New Year Baseline, Longevity Core, ApoB/Lp(a), Metabolic, Thyroid/Fatigue, Men's Hormone, Women's Hormone) with 4-lab totals, NY/NJ/RI rules, and HSA savings. |
 | `find_bloodwork_prices` | Lowest verified all-in cash price (base + mandatory draw/order fee + NY/NJ surcharges) by biomarker slug, name, or 5-digit CPT code (e.g. `apob`, `82172`, `fasting-insulin`, `thyroid-complete`). |
 | `calculate_lab_basket` | Matches a pasted list of blood tests or CPT codes to locally purchasable single-order baskets and 2-order local split plans in any US state (including NY/NJ/RI), plus Function Health ($365/yr) vs. Superpower ($199/yr) break-even math and pre-tax HSA/FSA savings. |
 | `compare_longevity_memberships` | Compares Function Health, Superpower, Vitals Vault ($99 one-time), Mito Health, and InsideTracker with NY/NJ compliance surcharges. |
 | `check_state_lab_rules` | Returns direct-access blood testing laws, eligible providers, and mandatory state compliance surcharges for any US state + DC. |
-| `list_biomarkers` | Lists all 72 tracked biomarkers and panels with CPT codes and lowest verified all-in cash prices. |
+| `list_biomarkers` | Lists all 82 tracked biomarkers and panels with CPT codes and lowest verified all-in cash prices. |
 
 ## Quick Example: NY BioReference 2-Order Split vs. Membership
 
@@ -73,7 +79,7 @@ For a New York resident ordering ApoB, Lp(a), hs-CRP, HbA1c, Fasting Insulin, Li
 # Single biomarker with state filtering (Quest + BioReference + mail kits)
 curl "https://unfinity.co/api/v1/prices?test=apob&state=NY"
 
-# All 17 US self-pay lab providers and mandatory fee rules
+# All 19 US self-pay lab providers and mandatory fee rules
 curl "https://unfinity.co/api/v1/sellers?state=TX"
 
 # Complete 2027 JSON dataset (CC BY 4.0)
@@ -83,8 +89,8 @@ curl "https://unfinity.co/jan-2027-bloodwork-prices.json"
 
 ## Downloadable Open Datasets (CSV, CC BY 4.0)
 
-- [`data/us-cash-bloodwork-prices-2027.csv`](data/us-cash-bloodwork-prices-2027.csv) (403 verified biomarker x provider cash quotes with CPT codes, mandatory draw/physician fees, and NY/NJ BioReference rates)
-- [`data/us-lab-providers-2027.csv`](data/us-lab-providers-2027.csv) (18 US self-pay lab providers, networks, per-order fees, HSA/FSA status, and state exclusions)
+- [`data/us-cash-bloodwork-prices-2027.csv`](data/us-cash-bloodwork-prices-2027.csv) (493 verified biomarker x provider cash quotes with CPT codes, mandatory draw/physician fees, and NY/NJ BioReference rates)
+- [`data/us-lab-providers-2027.csv`](data/us-lab-providers-2027.csv) (19 US self-pay lab providers, networks, per-order fees, HSA/FSA status, and state exclusions)
 - [`data/us-state-lab-rules-2027.csv`](data/us-state-lab-rules-2027.csv) (51 US states + DC direct-access lab testing rules and NY/NJ compliance surcharges)
 
 ## License
