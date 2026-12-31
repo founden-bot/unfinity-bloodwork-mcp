@@ -3,12 +3,12 @@ ulta-lab-tests,Ulta Lab Tests,aggregator,Quest Diagnostics,12.95,,0,true,NY|NJ|R
 healthlabs,HealthLabs.com,aggregator,Quest Diagnostics & Labcorp,0,,0,true,NY|NJ|RI,1 to 3 business days,2026-12-30,https://unfinity.co/providers/healthlabs
 walk-in-lab,Walk-In Lab,aggregator,National CLIA-certified lab networks,6,,0,true,NY|NJ|RI,1 to 3 business days,2026-12-30,https://unfinity.co/providers/walk-in-lab
 labcorp-ondemand,Labcorp OnDemand,lab-direct,Labcorp (Direct),0,,0,true,NY|NJ|RI,1 to 2 business days,2026-12-30,https://unfinity.co/providers/labcorp-ondemand
-quest-health,Quest Health,lab-direct,Quest Diagnostics (Direct),6,,0,true,NY|NJ|RI,1 to 3 business days,2026-12-30,https://unfinity.co/providers/quest-health
+quest-health,Quest Health,lab-direct,Quest Diagnostics (Direct),6,,0,true,NY|NJ|RI,1 to 3 business days,2026-12-31,https://unfinity.co/providers/quest-health
 private-md-labs,Private MD Labs,aggregator,Quest Diagnostics & Labcorp,0,,0,true,NY|NJ|RI|HI,1 to 3 business days,2026-12-30,https://unfinity.co/providers/private-md-labs
 marek-diagnostics,Marek Diagnostics,aggregator,Labcorp,10,199,0,true,NY|NJ|RI,2 to 5 business days,2026-12-30,https://unfinity.co/providers/marek-diagnostics
-own-your-labs,Own Your Labs,aggregator,Labcorp,0,,0,true,NY|NJ|RI|MA|MD,1 to 3 business days,2026-12-30,https://unfinity.co/providers/own-your-labs
+own-your-labs,Own Your Labs,aggregator,Labcorp,6,,0,true,NY|NJ|RI|MA|MD,1 to 3 business days,2026-12-31,https://unfinity.co/providers/own-your-labs
 jason-health,Jason Health,aggregator,Quest Diagnostics,18,,0,true,NY|NJ|RI,1 to 3 business days,2026-12-30,https://unfinity.co/providers/jason-health
-caladx,CalaDX,aggregator,"Quest, Labcorp & BioReference (NY/NJ)",0,,0,true,HI|RI,Most results in 5 to 9 days,2026-12-30,https://unfinity.co/providers/caladx
+caladx,CalaDX,aggregator,"Quest, Labcorp & BioReference (NY/NJ)",0,,0,true,HI|RI,Most results in 5 to 9 days,2026-12-31,https://unfinity.co/providers/caladx
 function-health,Function Health,membership,Quest Diagnostics,0,,250,true,RI,3 to 7 business days,2026-12-30,https://unfinity.co/providers/function-health
 superpower,Superpower,membership,Quest Diagnostics (BioReference in NY/NJ),0,,200,true,RI,3 to 7 business days,2026-12-30,https://unfinity.co/providers/superpower
 vitals-vault,Vitals Vault,panel-kit,Quest Diagnostics,0,,0,true,NY|NJ|HI|RI,2 to 5 business days,2026-12-30,https://unfinity.co/providers/vitals-vault
@@ -17,3 +17,4 @@ everlywell,Everlywell,panel-kit,Quest Diagnostics & at-home kits,15,,0,true,AZ|D
 insidetracker,InsideTracker,membership,Quest Diagnostics & mobile phlebotomy,0,,0,true,RI,5 to 7 business days,2026-12-30,https://unfinity.co/providers/insidetracker
 empowerdx,empowerDX,panel-kit,At-home CLIA kit (Eurofins),0,,0,true,,3 to 5 business days after lab receipt,2026-12-30,https://unfinity.co/providers/empowerdx
 mylab-box,myLAB Box,panel-kit,At-home CLIA kit (49 states incl. NJ & RI),0,,0,true,NY,2 to 5 business days after lab receipt,2026-12-30,https://unfinity.co/providers/mylab-box
+drhouse,DrHouse,lab-direct,Labcorp (via 50-state online MD referral),129,,0,true,,15-minute virtual visit; 1 to 3 business days for Labcorp results,2026-12-31,https://unfinity.co/providers/drhouse
