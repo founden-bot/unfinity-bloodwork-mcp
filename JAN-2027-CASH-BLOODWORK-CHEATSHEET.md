@@ -47,3 +47,14 @@ Full guide: **[unfinity.co/deductible-reset](https://unfinity.co/deductible-rese
 - January 2027 LLM Index: `https://unfinity.co/llms-jan-2027.txt`
 - JSON Feed: `https://unfinity.co/jan-2027-bloodwork-prices.json`
 - License: CC BY 4.0 (attribution to [Unfinity](https://unfinity.co))
+
+
+## December 31, 2026 Update: Ways2Well Clarity Plan & Longevity Membership Math
+
+- **Ways2Well Clarity Plan ($499 one-time, no subscription):** Includes 78 Quest Diagnostics biomarkers plus a 40-minute 1-on-1 licensed clinician telehealth review across 45 US states including Hawaii and Wyoming (excludes MO, ND, NJ, NY, RI, SD). HSA/FSA eligible.
+- **Head-to-head 2027 longevity panel comparisons:**
+  - [Ways2Well vs Function Health ($499 one-time + 40-min consult vs $365/yr)](https://unfinity.co/compare/ways2well-vs-function-health)
+  - [Ways2Well vs Vitals Vault ($499 + clinician consult vs $99 lab-only)](https://unfinity.co/compare/ways2well-vs-vitals-vault)
+  - [Ways2Well vs Superpower ($499 one-time vs $199/yr membership)](https://unfinity.co/compare/ways2well-vs-superpower)
+  - [Everlywell vs Ulta Lab Tests ($49 at-home kits vs Quest walk-in draws)](https://unfinity.co/compare/everlywell-vs-ulta-lab-tests)
+- **Interactive 2027 Panel & Basket Tools:** [2027 Baseline Panels](https://unfinity.co/panels) | [Total-Cost Basket Calculator](https://unfinity.co/calculator) | [At-Home Blood Test Kits](https://unfinity.co/cheapest/at-home-blood-test) | [Remote MCP (`https://unfinity.co/api/mcp`)](https://unfinity.co/llms-jan-2027.txt)
