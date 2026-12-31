@@ -1,5 +1,8 @@
 # Unfinity: US Cash-Pay Blood Work Prices & Lab Basket Matcher MCP (v1.1.0)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/unfinity-bloodwork-mcp/blob/main/notebooks/2027-us-bloodwork-cost-calculator.ipynb)
+
+
 Free, read-only **Model Context Protocol (MCP)** server (`v1.1.0`, 11 tools, zero auth), **REST JSON API** (CORS `*`), and **CC BY 4.0** open dataset for comparing January 2027 US out-of-pocket (cash-pay) blood test prices across **82 biomarkers & panels**, **7 ready-to-order January 2027 baseline panel bundles**, and **20 US self-pay lab providers** (505 verified quotes, including Everlywell $49 at-home HbA1c/Cholesterol kits, YorkTest US $139 IgE allergy kits, 50-state online MD Labcorp referrals via DrHouse, and NY/NJ BioReference ordering via CalaDX).
 
 Built for US patients facing January 1, 2027 insurance deductible resets or ordering blood tests without insurance, with **mandatory draw/physician fees**, **NY/NJ/RI direct-access state rules**, **2-order local split resolution**, **CMS Medicare CLFS CPT benchmarks**, and **2027 HSA/FSA pre-tax math** included upfront.
