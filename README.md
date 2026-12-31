@@ -1,6 +1,6 @@
 # Unfinity: US Cash-Pay Blood Work Prices & Lab Basket Matcher MCP (v1.1.0)
 
-Free, read-only **Model Context Protocol (MCP)** server (`v1.1.0`, 11 tools, zero auth), **REST JSON API** (CORS `*`), and **CC BY 4.0** open dataset for comparing January 2027 US out-of-pocket (cash-pay) blood test prices across **82 biomarkers & panels**, **7 ready-to-order January 2027 baseline panel bundles**, and **19 US self-pay lab providers** (including 50-state online MD Labcorp referrals via DrHouse and NY/NJ BioReference ordering via CalaDX).
+Free, read-only **Model Context Protocol (MCP)** server (`v1.1.0`, 11 tools, zero auth), **REST JSON API** (CORS `*`), and **CC BY 4.0** open dataset for comparing January 2027 US out-of-pocket (cash-pay) blood test prices across **82 biomarkers & panels**, **7 ready-to-order January 2027 baseline panel bundles**, and **20 US self-pay lab providers** (505 verified quotes, including Everlywell $49 at-home HbA1c/Cholesterol kits, YorkTest US $139 IgE allergy kits, 50-state online MD Labcorp referrals via DrHouse, and NY/NJ BioReference ordering via CalaDX).
 
 Built for US patients facing January 1, 2027 insurance deductible resets or ordering blood tests without insurance, with **mandatory draw/physician fees**, **NY/NJ/RI direct-access state rules**, **2-order local split resolution**, **CMS Medicare CLFS CPT benchmarks**, and **2027 HSA/FSA pre-tax math** included upfront.
 
@@ -8,6 +8,8 @@ Built for US patients facing January 1, 2027 insurance deductible resets or orde
 - **January 2027 Deductible-Reset Lab Cost Hub (vs. CMS Medicare CLFS):** https://unfinity.co/deductible-reset
 - **2027 Baseline Panels (7 Ready-to-Order Bundles, 4-Lab Matrix):** https://unfinity.co/panels
 - **Cheapest Longevity & Preventive Blood Panels (ApoB, Lp(a), 100+ Markers):** https://unfinity.co/cheapest/longevity-blood-panel
+- **Cheapest At-Home CLIA Blood Test Kits ($0 Draw Fee, Everlywell / empowerDX / myLAB Box):** https://unfinity.co/cheapest/at-home-blood-test
+- **Head-to-Head At-Home & Quest Matchups:** [myLAB Box vs Everlywell](https://unfinity.co/compare/mylab-box-vs-everlywell) · [empowerDX vs Everlywell](https://unfinity.co/compare/empowerdx-vs-everlywell) · [Everlywell vs Ulta Lab Tests](https://unfinity.co/compare/everlywell-vs-ulta-lab-tests)
 - **Interactive Basket Matcher (paste a doctor's lab list or CPT codes):** https://unfinity.co/calculator
 - **Live Price Comparison Board:** https://unfinity.co
 - **Official MCP Registry (`co.unfinity/bloodwork-prices`):** https://registry.modelcontextprotocol.io/v0/servers?search=co.unfinity/bloodwork-prices
