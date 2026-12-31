@@ -14,6 +14,23 @@ Built for US buyers who already have a doctor's lab requisition, MyChart list, o
 - **Open 2027 JSON Price Feed (CC BY 4.0):** https://unfinity.co/jan-2027-bloodwork-prices.json
 - **LLMs Index:** https://unfinity.co/llms.txt
 
+
+## January 2027 New Year Baseline & Deductible-Reset Cash Prices
+
+Every total below is computed directly from verified December 31, 2026 cash-pay catalogs with mandatory blood-draw and physician order fees included (CalaDX prices include the $9 multi-item cart discount plus 10% automatic `UNFINITY` discount with $0 separate draw fee):
+
+| January 2027 Baseline Basket | CalaDX (Open States) | CalaDX (NY/NJ BioReference) | Vitals Vault (120+ markers) | Ulta Lab Tests (incl. $12.95) | Live Calculator |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **6-Test Annual Baseline** (CBC, CMP, Lipid, HbA1c, TSH, Vitamin D) | **$80.10** | **$117.90** | **$99.00** | **$160.85** | [Compare](https://unfinity.co/calculator?tests=cbc,cmp,lipid-panel,hba1c,tsh,vitamin-d&utm_source=github) |
+| **8-Test New Year Baseline + ApoB** (+ ApoB & Fasting Insulin) | **$80.10** | **$148.50** | N/A (ApoB $199) | **$225.75** | [Compare](https://unfinity.co/calculator?tests=cbc,cmp,lipid-panel,apob,hba1c,fasting-insulin,tsh,vitamin-d&utm_source=github) |
+| **5-Test Heart & Metabolic** (Lipid, ApoB, Lp(a), HbA1c, hs-CRP) | **$79.20** | **$85.50** | N/A (Lp(a) $399) | **$161.75** | [Compare](https://unfinity.co/calculator?tests=lipid-panel,apob,lpa,hba1c,hs-crp&utm_source=github) |
+| **7-Test Thyroid, Hormone & Vitamin D** (TSH, FT3, FT4, TPO, Total T, Vit D, Ferritin) | **$129.60** | **$207.00** | $99 (6/7) / $117 split | **$199.85** | [Compare](https://unfinity.co/calculator?tests=tsh,free-t3,free-t4,tpo-antibodies,total-testosterone,vitamin-d,ferritin&utm_source=github) |
+
+- Full 62-row dataset: [`data/january-2027-baseline-panels.csv`](data/january-2027-baseline-panels.csv)
+- Live interactive ranking: [January 2027 High-Deductible & New Year Baseline Blood Panels](https://unfinity.co/cheapest/high-deductible-blood-work?utm_source=github)
+- Machine-readable JSON (CC BY 4.0): [`https://unfinity.co/jan-2027-bloodwork-prices.json`](https://unfinity.co/jan-2027-bloodwork-prices.json)
+
+
 ## 2027 Self-Pay Reference Guides
 
 - [How to Price a Doctor's Blood Test Order Without Insurance (2027)](https://unfinity.co/blog/price-doctors-blood-test-order-without-insurance-2027)
