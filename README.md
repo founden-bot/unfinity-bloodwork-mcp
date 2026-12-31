@@ -112,3 +112,21 @@ Holding an itemized hospital Good Faith Estimate, clinic cash sheet, or Quest/La
   python3 scripts/quote_audit.py --demo --state TX
   python3 scripts/quote_audit.py --file my_quote.txt --state NY
   ```
+
+## Clinical Placement Titers & TB Paperwork Checker (v1.5.0)
+
+Compare eligible cash-pay immunity titers (MMR IgG, Varicella IgG, quantitative Hepatitis B Surface Antibody, Hepatitis A Total) and QuantiFERON-TB Gold Plus orders against real nursing and health-science school checklists, with sample-report format evidence, state restrictions, and acceptance uncertainties visible before payment:
+
+- **Interactive Clinical Placement Checker:** https://unfinity.co/titers
+- **Verified Spring 2027 School Checklist Guides (7 programs across 6 states):**
+  - [UT Arlington BSN (TX, numeric MMR + Varicella required)](https://unfinity.co/titers/ut-arlington-nursing)
+  - [Austin Community College Health Sciences (TX, 90-day TB window)](https://unfinity.co/titers/austin-community-college)
+  - [Duke Health Science (NC, quantitative anti-HBs + 6-month TB window)](https://unfinity.co/titers/duke-health-science)
+  - [UConn Undergraduate Nursing (CT, Complio vs lab deadlines)](https://unfinity.co/titers/uconn-nursing)
+  - [University of Utah Professional Education (UT, campus Student Health rates beside cash orders)](https://unfinity.co/titers/utah-professional-education)
+  - [CSULB School of Nursing (CA, $25 campus QuantiFERON + separate Hepatitis C requirement)](https://unfinity.co/titers/csulb-nursing)
+  - [ASU Edson College of Nursing (AZ, Quest Health excluded in Arizona)](https://unfinity.co/titers/asu-edson-nursing)
+- **Open CSV Datasets (CC BY 4.0, verified 2026-12-31):**
+  - [`data/us-immunity-titers-tb-cash-2027.csv`](data/us-immunity-titers-tb-cash-2027.csv) (32 verified cash-pay offers with base prices, order fees, lab networks, numeric vs words-only report evidence, and sample PDF links)
+  - [`data/us-clinical-program-checklists-2027.csv`](data/us-clinical-program-checklists-2027.csv) (7 primary-source `.edu` clinical placement checklists with numeric format requirements, deadlines, campus clinic subtotals, and official source links)
+- **Remote MCP Tool (`https://unfinity.co/api/mcp`):** `compare_placement_labs` (resolves format before price, flags Labcorp OnDemand words-only varicella mismatches, retains program numeric rules, and suppresses independent quotes when a school assigns the lab).
