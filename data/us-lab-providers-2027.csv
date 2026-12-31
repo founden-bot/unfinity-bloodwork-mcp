@@ -18,4 +18,5 @@ insidetracker,InsideTracker,membership,Quest Diagnostics & mobile phlebotomy,0,I
 empowerdx,empowerDX,panel-kit,At-home CLIA kit (Eurofins),0,$0 draw fee (at-home collection kit + prepaid return shipping),,true,2026-12-30,https://unfinity.co/providers/empowerdx
 mylab-box,myLAB Box,panel-kit,At-home CLIA kit (49 states incl. NJ & RI),0,$0 draw fee (at-home kit + free 2-way US shipping),NY,true,2026-12-30,https://unfinity.co/providers/mylab-box
 drhouse,DrHouse,lab-direct,Labcorp (via 50-state online MD referral),129,$129 online doctor visit w/o insurance (or your insurance copay),,true,2026-12-31,https://unfinity.co/providers/drhouse
+ways2well,Ways2Well,panel-kit,Quest Diagnostics + 40-min clinician consult,0,$0 separate draw fee (Clarity Plan $499 one-time incl. 78 biomarkers + 40-min consult),MO|ND|NJ|NY|RI|SD,true,2026-12-31,https://unfinity.co/providers/ways2well
 yorktest,YorkTest US,panel-kit,At-home CLIA kit (49 states incl. NJ & RI),0,$0 draw fee (at-home IgE blood kit + free 2-way US shipping),NY,true,2026-12-31,https://unfinity.co/providers/yorktest
