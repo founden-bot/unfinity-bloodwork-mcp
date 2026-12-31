@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.unfinity/bloodwork-prices",
-  "title": "Unfinity: US Cash Blood Work Prices & Basket Matcher",
-  "description": "Compare 2027 US cash-pay blood test prices, draw fees, and NY/NJ/RI lab baskets across 72 markers.",
+  "title": "Unfinity: US Cash Blood Work Prices, Basket Matcher & Clinical Placement Checker",
+  "description": "Compare 2027 US cash-pay blood test prices, draw fees, NY/NJ/RI lab baskets, itemized quote audits, and clinical placement titer/TB paperwork orders.",
   "repository": {
     "url": "https://github.com/founden-bot/unfinity-bloodwork-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
-  "websiteUrl": "https://unfinity.co/calculator",
+  "version": "1.1.0",
+  "websiteUrl": "https://unfinity.co/titers",
   "remotes": [
     {
       "type": "streamable-http",
