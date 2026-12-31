@@ -99,3 +99,16 @@ Headline verified findings (2026-12-30):
 - 5 common standalone tests are already cheaper cash-pay all-in than Medicare's official CLFS rate: Vitamin D `82306` (`$26.10` vs `$29.60`), Lipid Panel `80061` (`$12.50` vs `$13.39`), TSH `84443` (`$16.50` vs `$16.80`), FSH `83001` (`$18.00` vs `$18.58`), and LH `83002` (`$18.00` vs `$18.52`).
 - Annual physical 6-CPT order (`80053, 85025, 80061, 84443, 83036, 82306` + `36415` draw): CMS Medicare `$97.17` vs `$81.10` all-in cash in TX (`$16.07` below Medicare; saves `$258.90` vs a `$340` HDHP lab bill).
 - Men's TRT 7-CPT order (`84403, 84402, 82670, 84270, 85025, 80053, 84153` + `36415`): CMS Medicare `$147.01` vs `$99.00` all-in cash (`$48.01` below Medicare).
+## Private Itemized Self-Pay Lab Quote Auditor (v1.4.0)
+
+Holding an itemized hospital Good Faith Estimate, clinic cash sheet, or Quest/Labcorp quote? Audit whether the exact same complete order really costs less elsewhere without uploading personal medical details:
+
+- **In-Browser Private Quote Checker (0 bytes uploaded):** https://unfinity.co/quote-check
+- **2027 Quote Audit Guide:** https://unfinity.co/blog/how-to-check-an-itemized-self-pay-lab-quote-2027
+- **Ephemeral REST API (keyless, CORS `*`, no-store):** `POST https://unfinity.co/api/v1/quote-check`
+- **Remote MCP Tool (`https://unfinity.co/api/mcp`):** `audit_lab_quote`
+- **100% Offline Local CLI (Python stdlib only):**
+  ```bash
+  python3 scripts/quote_audit.py --demo --state TX
+  python3 scripts/quote_audit.py --file my_quote.txt --state NY
+  ```
