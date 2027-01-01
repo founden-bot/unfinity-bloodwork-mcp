@@ -2,6 +2,22 @@
 
 Compare the cost of a new self-pay order in your state. See the tests, lab network and listed fees for one visit. For developers, the read-only MCP server and REST API work without an API key.
 
+## January 2027 Pre-Treatment & Baseline Blood Panel Totals (All-In Cash)
+
+Download the live-verified dataset: [`data/baseline-panels-2027.csv`](./data/baseline-panels-2027.csv) (CC BY 4.0). Every total below includes mandatory per-order draw/physician fees for one complete visit:
+
+| Baseline Panel | Markers | Open US States (TX) | New York (NY) | Interactive Basket |
+| :--- | :---: | :---: | :---: | :--- |
+| New Year Baseline + ApoB | 8 | $68.00 | $148.50 | [Compare all labs](https://unfinity.co/panels/new-year-baseline?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
+| Longevity & Heart Core | 12 | $111.00 | $170.10 | [Compare all labs](https://unfinity.co/panels/longevity-core?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
+| Men's Hormone & TRT Baseline | 9 | $86.00 | $210.60 | [Compare all labs](https://unfinity.co/panels/mens-hormone-baseline?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
+| Metabolic & Pre-GLP-1 | 7 | $51.00 | $105.00 | [Compare all labs](https://unfinity.co/panels/metabolic-hba1c?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
+| Hair Loss & Shedding Baseline | 8 | $112.00 | $226.80 | [Customize basket](https://unfinity.co/calculator?preset=hair-loss-baseline) |
+| Peptide & IGF-1 Baseline | 7 | $73.00 | $115.20 | [Customize basket](https://unfinity.co/calculator?preset=peptide-baseline) |
+| Fertility & IVF Baseline | 8 | $112.00 | $239.00 | [Customize basket](https://unfinity.co/calculator?preset=ivf-fertility-baseline) |
+| Perimenopause & Menopause HRT | 9 | $98.00 | $243.00 | [Customize basket](https://unfinity.co/calculator?preset=menopause-baseline) |
+| ED, Hormone & Metabolic | 8 | $83.00 | $185.00 | [Customize basket](https://unfinity.co/calculator?preset=ed-hormone-baseline) |
+
 ## Check a lab order PDF
 
 [Compare the three example tests in Texas](https://unfinity.co/calculator?tests=cmp%2Capob%2Ccbc&state=TX&utm_source=github&utm_medium=referral&utm_campaign=lab_order_pdf) or [download the practice PDF](https://github.com/founden-bot/unfinity-bloodwork-mcp/raw/refs/heads/main/lab-order-practice.pdf) to try it without a personal document. You can change the draw state in the calculator.
