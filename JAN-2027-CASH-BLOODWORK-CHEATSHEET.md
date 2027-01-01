@@ -14,6 +14,23 @@ Full 45-row state-by-state CSV (TX, CA, NY, NJ, RI across 9 baseline panels): **
 - **12-Marker Longevity & Heart Core** (+ Lp(a), hs-CRP, Ferritin, Uric Acid): **$111** (Goodlabs) or **$113.40** (CalaDX) in open states; **$170.10** in NY/NJ.
 - **Rhode Island**: Direct-access Quest/Labcorp aggregators and annual memberships do not serve RI; use a 50-state online physician referral (Labcorp), CLIA at-home kits, or a neighboring-state draw.
 
+
+## 0.5. January 2027 State-by-State Cash Bloodwork Matrix (Draw Fees & NY/NJ/RI Rules)
+
+Full 49-row CC BY 4.0 dataset (7 core January panels x 7 states: TX, CA, NY, NJ, RI, MD, MA): **[`data/january-2027-panels-by-state.csv`](./data/january-2027-panels-by-state.csv)** | Live state-aware comparator: **[unfinity.co/panels](https://unfinity.co/panels)** | Deductible-reset checker: **[unfinity.co/deductible-reset](https://unfinity.co/deductible-reset)**
+
+Every all-in total below includes mandatory per-order blood-draw and physician fees (CalaDX $0 fee + 10% auto-discount `UNFINITY`, Private MD Labs $0 fee, Walk-In Lab $6 fee, Quest Health $6 fee, Ulta $12.95 fee, Labcorp OnDemand $0 fee):
+
+| January 2027 Panel | Markers | Open States (TX/CA/MD/MA) All-In | NY / NJ (BioReference) | RI Workaround | Live Page |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| New Year Baseline + ApoB | 8 | $68.00 (Goodlabs) / $80.10 (CalaDX) | $148.50 (CalaDX) | 50-state MD Labcorp order (DrHouse $129) or empowerDX kit | [Compare](https://unfinity.co/panels/new-year-baseline) |
+| Longevity & Heart Core | 12 | $111.00 (Goodlabs) / $113.40 (CalaDX) | $170.10 (CalaDX) | 50-state MD Labcorp order (DrHouse $129) | [Compare](https://unfinity.co/panels/longevity-core) |
+| ApoB, Lp(a) & Heart Risk | 5 | $67.00 (Goodlabs) / $90.90 (CalaDX) vs $296 Quest | $88.00 (Goodlabs) / $96.30 (CalaDX) | 50-state MD Labcorp order (DrHouse $129) | [Compare](https://unfinity.co/panels/apob-heart) |
+| Metabolic, HbA1c & Insulin | 7 | $51.00 (Goodlabs) / $62.10 (CalaDX) | $105.00 (Goodlabs) / $107.10 (CalaDX) | 50-state MD Labcorp order (DrHouse $129) or empowerDX | [Compare](https://unfinity.co/panels/metabolic-hba1c) |
+| Full Thyroid, Iron & Fatigue | 10 | $88.00 (Goodlabs) / $144.90 (CalaDX) vs $432 Quest | $204.00 (Goodlabs) / $219.60 (CalaDX) | 50-state MD Labcorp order (DrHouse $129) or empowerDX | [Compare](https://unfinity.co/panels/thyroid-fatigue) |
+| Men's Hormone & TRT Baseline | 9 | $142.00 (Goodlabs) / $371.00 (Private MD Labs) vs $493 Labcorp | $231.00 (Goodlabs) or 50-state MD referral | 50-state MD Labcorp order (DrHouse $129) | [Compare](https://unfinity.co/panels/mens-hormone-baseline) |
+| Women's Hormone & Thyroid | 9 | $88.00 (Goodlabs) / $137.70 (CalaDX) vs $621 Labcorp | $277.00 (Goodlabs) / $287.10 (CalaDX) | 50-state MD Labcorp order (DrHouse $129) or empowerDX | [Compare](https://unfinity.co/panels/womens-hormone-baseline) |
+
 ## 1. 2027 New Year Baseline Blood Panel (8 Markers, All-In TX / Open States)
 Markers: CBC, CMP-14, Lipid Panel, ApoB, HbA1c, Fasting Insulin, TSH, Vitamin D.
 
