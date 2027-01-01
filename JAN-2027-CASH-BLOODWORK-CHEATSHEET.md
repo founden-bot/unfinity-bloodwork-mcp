@@ -1,8 +1,18 @@
 # January 2027 US Cash-Pay Blood Work & At-Home Kit Price Cheat Sheet
 
-Verified **December 31, 2026** across **82 biomarkers & panels**, **20 US cash-pay labs**, and **505 all-in quotes** (every mandatory draw, collection, and physician fee included).
+Updated **January 1, 2027** (verified Dec 31, 2026 - Jan 1, 2027) across **82 biomarkers & panels**, **20 US cash-pay labs**, and **505 all-in quotes** (every mandatory draw, collection, and physician fee included).
 
 Live interactive calculator, state rules (NY, NJ, RI, WY, HI), and keyless MCP server: **[unfinity.co](https://unfinity.co)** | **[/panels](https://unfinity.co/panels)** | **[/cheapest/at-home-blood-test](https://unfinity.co/cheapest/at-home-blood-test)** | **[/calculator](https://unfinity.co/calculator)**
+
+## 0. January 1, 2027 Update: $199-$499/yr Lab Memberships vs Pay-Per-Test Break-Even
+
+Full 45-row state-by-state CSV (TX, CA, NY, NJ, RI across 9 baseline panels): **[`data/membership-vs-pay-per-test-2027.csv`](./data/membership-vs-pay-per-test-2027.csv)** | Interactive custom-panel calculator: **[unfinity.co/calculator](https://unfinity.co/calculator)**
+
+- **Function Health**: **$365/yr** in 2027 (down from its original **$499/yr** launch price) for 160+ tests across 2 draws, plus ~$250 NY/NJ compliance fees (**$615/yr** in NY/NJ; unavailable in RI).
+- **Superpower**: **$199/yr** for 100+ biomarkers (1 draw/yr), plus **$200/draw** NY/NJ fee (**$399/yr** in NY/NJ; unavailable in RI).
+- **8-Marker New Year Baseline + ApoB** (CBC, CMP, Lipid Panel, ApoB, HbA1c, Fasting Insulin, TSH, Vitamin D): **$68** (Goodlabs) or **$80.10** (CalaDX Quest, $0 draw fee) in open states; **$148.50** in NY/NJ (CalaDX BioReference). Saves **$284.90 to $297/yr** vs Function Health in open states and **$466.50/yr** in NY/NJ.
+- **12-Marker Longevity & Heart Core** (+ Lp(a), hs-CRP, Ferritin, Uric Acid): **$111** (Goodlabs) or **$113.40** (CalaDX) in open states; **$170.10** in NY/NJ.
+- **Rhode Island**: Direct-access Quest/Labcorp aggregators and annual memberships do not serve RI; use a 50-state online physician referral (Labcorp), CLIA at-home kits, or a neighboring-state draw.
 
 ## 1. 2027 New Year Baseline Blood Panel (8 Markers, All-In TX / Open States)
 Markers: CBC, CMP-14, Lipid Panel, ApoB, HbA1c, Fasting Insulin, TSH, Vitamin D.
