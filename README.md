@@ -4,7 +4,7 @@ Compare the cost of a new self-pay order in your state. See the tests, lab netwo
 
 ## January 2027 Pre-Treatment & Baseline Blood Panel Totals (All-In Cash)
 
-Download the live-verified dataset: [`data/baseline-panels-2027.csv`](./data/baseline-panels-2027.csv) (CC BY 4.0). Every total below includes mandatory per-order draw/physician fees for one complete visit:
+Download the live-verified datasets: [`data/january-2027-panels-by-state.csv`](./data/january-2027-panels-by-state.csv) (49 rows across TX, CA, NY, NJ, RI, MD, MA with draw fees and restricted-state workarounds) and [`data/baseline-panels-2027.csv`](./data/baseline-panels-2027.csv) (CC BY 4.0). Every total below includes mandatory per-order draw/physician fees for one complete visit:
 
 | Baseline Panel | Markers | Open US States (TX) | New York (NY) | Interactive Basket |
 | :--- | :---: | :---: | :---: | :--- |
@@ -12,6 +12,8 @@ Download the live-verified dataset: [`data/baseline-panels-2027.csv`](./data/bas
 | Longevity & Heart Core | 12 | $111.00 | $170.10 | [Compare all labs](https://unfinity.co/panels/longevity-core?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
 | Men's Hormone & TRT Baseline | 9 | $86.00 | $210.60 | [Compare all labs](https://unfinity.co/panels/mens-hormone-baseline?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
 | Metabolic & Pre-GLP-1 | 7 | $51.00 | $105.00 | [Compare all labs](https://unfinity.co/panels/metabolic-hba1c?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
+| Full Thyroid, Iron & Fatigue | 10 | $88.00 | $204.00 | [Compare all labs](https://unfinity.co/panels/thyroid-fatigue?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
+| ApoB, Lp(a) & Heart Risk | 5 | $67.00 | $88.00 | [Compare all labs](https://unfinity.co/panels/apob-heart?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
 | Hair Loss & Shedding Baseline | 8 | $112.00 | $226.80 | [Customize basket](https://unfinity.co/calculator?preset=hair-loss-baseline) |
 | Peptide & IGF-1 Baseline | 7 | $73.00 | $115.20 | [Customize basket](https://unfinity.co/calculator?preset=peptide-baseline) |
 | Fertility & IVF Baseline | 8 | $112.00 | $239.00 | [Customize basket](https://unfinity.co/calculator?preset=ivf-fertility-baseline) |
