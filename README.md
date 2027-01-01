@@ -1,11 +1,18 @@
-# Unfinity: US Cash-Pay Blood Work Prices & Lab Basket Matcher MCP (v1.1.0)
+# Unfinity | Compare US cash prices for blood tests
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/unfinity-bloodwork-mcp/blob/main/notebooks/2027-us-bloodwork-cost-calculator.ipynb)
+Compare the cost of a new self-pay order in your state. See the tests, lab network and listed fees for one visit. For developers, the read-only MCP server and REST API work without an API key.
 
+## Check a lab order PDF
 
-Free, read-only **Model Context Protocol (MCP)** server (`v1.1.0`, 11 tools, zero auth), **REST JSON API** (CORS `*`), and **CC BY 4.0** open dataset for comparing January 2027 US out-of-pocket (cash-pay) blood test prices across **82 biomarkers & panels**, **7 ready-to-order January 2027 baseline panel bundles**, and **20 US self-pay lab providers** (505 verified quotes, including Everlywell $49 at-home HbA1c/Cholesterol kits, YorkTest US $139 IgE allergy kits, 50-state online MD Labcorp referrals via DrHouse, and NY/NJ BioReference ordering via CalaDX).
+[Compare the three example tests in Texas](https://unfinity.co/calculator?tests=cmp%2Capob%2Ccbc&state=TX&utm_source=github&utm_medium=referral&utm_campaign=lab_order_pdf) or [download the practice PDF](https://github.com/founden-bot/unfinity-bloodwork-mcp/raw/refs/heads/main/lab-order-practice.pdf) to try it without a personal document. You can change the draw state in the calculator.
 
-Built for US patients facing January 1, 2027 insurance deductible resets or ordering blood tests without insurance, with **mandatory draw/physician fees**, **NY/NJ/RI direct-access state rules**, **2-order local split resolution**, **CMS Medicare CLFS CPT benchmarks**, and **2027 HSA/FSA pre-tax math** included upfront.
+1. In the calculator, select **Price a lab order PDF**. Choose a PDF with selectable text, up to 12 pages and 10 MB. The browser reads it locally. Keep personal documents out of chats, API requests and GitHub issues.
+2. Select the numbering system on the form. Quest and Labcorp numbers identify products at those labs. CPT billing codes can match more than one test. For the practice sheet, choose CPT, then CBC with differential, CMP and **Apolipoprotein B** for 82172.
+3. Check every page for missing tests, select the blood draw state and confirm the list. Only complete orders are priced. Opening a seller or collection site link can share your selected products.
+
+For a scan or a paper form, [enter lab numbers by hand](https://unfinity.co/lab-codes?lab=labcorp&codes=005009%2C322000&state=TX&utm_source=github&utm_medium=referral&utm_campaign=lab_order_pdf), [look up billing codes](https://unfinity.co/cpt) or [choose tests by name](https://unfinity.co/calculator). The first link opens a Texas example with Labcorp numbers `005009` and `322000`. Confirm that your clinician accepts outside results before buying.
+
+## More ways to compare
 
 - **Cash Blood Tests Without Insurance (2027 Hub):** https://unfinity.co/without-insurance
 - **January 2027 Deductible-Reset Lab Cost Hub (vs. CMS Medicare CLFS):** https://unfinity.co/deductible-reset
@@ -17,7 +24,7 @@ Built for US patients facing January 1, 2027 insurance deductible resets or orde
 - **Live Price Comparison Board:** https://unfinity.co
 - **Official MCP Registry (`co.unfinity/bloodwork-prices`):** https://registry.modelcontextprotocol.io/v0/servers?search=co.unfinity/bloodwork-prices
 - **Glama Verified MCP Connector:** https://glama.ai/mcp/connectors/co.unfinity/unfinity-us-cash-blood-work-prices-and-basket-matcher
-- **Remote MCP Endpoint (Streamable HTTP v1.1.0, 11 tools, no API key):** `https://unfinity.co/api/mcp`
+- **Remote MCP Endpoint (Streamable HTTP, no API key):** `https://unfinity.co/api/mcp`
 - **Public REST API (keyless, CORS `*`):** `https://unfinity.co/api/v1/baseline-panels` · `https://unfinity.co/api/v1/prices` · `https://unfinity.co/api/v1/sellers`
 - **OpenAPI 3.1 Spec:** https://unfinity.co/openapi.json
 - **Open 2027 JSON Price Feed (CC BY 4.0):** https://unfinity.co/jan-2027-bloodwork-prices.json
@@ -68,14 +75,18 @@ Verified December 31, 2026 across Quest Diagnostics, Labcorp, and BioReference (
 
 ## Available MCP Tools
 
+For a PDF, direct the reader to **Price a lab order PDF** in the [calculator](https://unfinity.co/calculator?utm_source=github&utm_medium=referral&utm_campaign=lab_order_pdf). Do not ask for a file or send it to a tool. For structured input, use the test numbers and state alone. Use `tools/list` for current schemas.
+
 | Tool | What It Resolves |
 | :--- | :--- |
+| `lookup_lab_numbers` | Prices a list of Quest or Labcorp test numbers at the selected lab in one state. Keep leading zeros. |
+| `lookup_cpt_codes` | Matches billing codes to tests and compares cash prices with the Medicare lab fee schedule. Confirm the test name when a code is shared. |
 | `compare_baseline_panels` | Compares all 7 January 2027 baseline blood panel bundles (New Year Baseline, Longevity Core, ApoB/Lp(a), Metabolic, Thyroid/Fatigue, Men's Hormone, Women's Hormone) with 4-lab totals, NY/NJ/RI rules, and HSA savings. |
 | `find_bloodwork_prices` | Lowest verified all-in cash price (base + mandatory draw/order fee + NY/NJ surcharges) by biomarker slug, name, or 5-digit CPT code (e.g. `apob`, `82172`, `fasting-insulin`, `thyroid-complete`). |
 | `calculate_lab_basket` | Matches a pasted list of blood tests or CPT codes to locally purchasable single-order baskets and 2-order local split plans in any US state (including NY/NJ/RI), plus Function Health ($365/yr) vs. Superpower ($199/yr) break-even math and pre-tax HSA/FSA savings. |
 | `compare_longevity_memberships` | Compares Function Health, Superpower, Vitals Vault ($99 one-time), Mito Health, and InsideTracker with NY/NJ compliance surcharges. |
 | `check_state_lab_rules` | Returns direct-access blood testing laws, eligible providers, and mandatory state compliance surcharges for any US state + DC. |
-| `list_biomarkers` | Lists all 82 tracked biomarkers and panels with CPT codes and lowest verified all-in cash prices. |
+| `list_biomarkers` | Lists tracked biomarkers and panels with CPT codes and lowest verified all-in cash prices. |
 
 ## Quick Example: NY BioReference 2-Order Split vs. Membership
 
@@ -99,10 +110,13 @@ For a New York resident ordering ApoB, Lp(a), hs-CRP, HbA1c, Fasting Insulin, Li
 ## Direct REST API Quickstart (No Auth, CORS `*`)
 
 ```bash
+# Example lab numbers only. Do not send a PDF or personal information.
+curl "https://unfinity.co/api/v1/prices?lab=labcorp&codes=005009,322000&state=TX"
+
 # Single biomarker with state filtering (Quest + BioReference + mail kits)
 curl "https://unfinity.co/api/v1/prices?test=apob&state=NY"
 
-# All 19 US self-pay lab providers and mandatory fee rules
+# US self-pay lab providers and mandatory fee rules
 curl "https://unfinity.co/api/v1/sellers?state=TX"
 
 # Complete 2027 JSON dataset (CC BY 4.0)
