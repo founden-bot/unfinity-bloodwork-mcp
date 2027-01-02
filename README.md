@@ -10,7 +10,7 @@ Download the live-verified datasets: [`data/january-2027-panels-by-state.csv`](.
 | :--- | :---: | :---: | :---: | :--- |
 | New Year Baseline + ApoB | 8 | $68.00 | $148.50 | [Compare all labs](https://unfinity.co/panels/new-year-baseline?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
 | Longevity & Heart Core | 12 | $111.00 | $170.10 | [Compare all labs](https://unfinity.co/panels/longevity-core?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
-| Men's Hormone & TRT Baseline | 9 | $86.00 | $210.60 | [Compare all labs](https://unfinity.co/panels/mens-hormone-baseline?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
+| Men's Hormone & TRT Baseline | 9 | $142.00 | $231.00 | [Compare all labs](https://unfinity.co/panels/mens-hormone-baseline?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
 | Metabolic & Pre-GLP-1 | 7 | $51.00 | $105.00 | [Compare all labs](https://unfinity.co/panels/metabolic-hba1c?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
 | Full Thyroid, Iron & Fatigue | 10 | $88.00 | $204.00 | [Compare all labs](https://unfinity.co/panels/thyroid-fatigue?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
 | ApoB, Lp(a) & Heart Risk | 5 | $67.00 | $88.00 | [Compare all labs](https://unfinity.co/panels/apob-heart?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
@@ -47,6 +47,7 @@ For a scan or a paper form, [enter lab numbers by hand](https://unfinity.co/lab-
 - **OpenAPI 3.1 Spec:** https://unfinity.co/openapi.json
 - **Open 2027 JSON Price Feed (CC BY 4.0):** https://unfinity.co/jan-2027-bloodwork-prices.json
 - **LLMs Index & Jan 2027 Summary:** https://unfinity.co/llms.txt · https://unfinity.co/llms-jan-2027.txt
+- **Open Research Archives (CC BY 4.0):** Zenodo DOI `10.5281/zenodo.25810217` (https://zenodo.org/records/25825715) · Figshare DOI `10.6084/m9.figshare.35537110` (https://figshare.com/articles/dataset/_/35537110)
 
 ## Live 2027 US Cash Blood Work Price Index & Free Embeds (CC BY 4.0)
 
@@ -74,11 +75,11 @@ Verified December 31, 2026 across Quest Diagnostics, Labcorp, and BioReference (
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **New Year Baseline + ApoB (8 markers)** | $129.69 | $462.00 | **$80.10** (CalaDX 8/8) | **$148.50** | [Compare](https://unfinity.co/panels/new-year-baseline?utm_source=github) |
 | **Longevity & Heart Core (12 markers)** | $175.11 | $504.00 | **$113.40** (CalaDX 12/12) | **$170.10** | [Compare](https://unfinity.co/panels/longevity-core?utm_source=github) |
-| **ApoB, Lp(a) & Heart Risk (5 markers)** | $89.01 | $296.00 | **$90.90** (CalaDX 5/5) | **$85.50** | [Compare](https://unfinity.co/panels/apob-heart?utm_source=github) |
-| **Metabolic, HbA1c & Insulin (7 markers)** | $91.95 | $296.00 | **$62.10** (CalaDX 7/7) | **$122.40** | [Compare](https://unfinity.co/panels/metabolic-insulin?utm_source=github) |
-| **Full Thyroid, Iron & Fatigue (10 markers)** | $153.90 | $432.00 | **$144.90** (CalaDX 10/10) | **$197.10** | [Compare](https://unfinity.co/panels/thyroid-fatigue?utm_source=github) |
-| **Men's Hormone & TRT Baseline (9 markers)** | $184.11 | $373.00 | **$279.00** (Private MD Labs 9/9) | **$243.00** | [Compare](https://unfinity.co/panels/mens-hormone-trt?utm_source=github) |
-| **Women's Hormone & Thyroid Baseline (9 markers)** | $156.92 | $378.00 | **$131.40** (CalaDX 9/9) | **$184.50** | [Compare](https://unfinity.co/panels/womens-hormone-thyroid?utm_source=github) |
+| **ApoB, Lp(a) & Heart Risk (5 markers)** | $89.01 | $296.00 | **$67.00** (Goodlabs) / **$90.90** (CalaDX) | **$88.00** (Goodlabs) / **$96.30** (CalaDX) | [Compare](https://unfinity.co/panels/apob-heart?utm_source=github) |
+| **Metabolic, HbA1c & Insulin (7 markers)** | $91.95 | $296.00 | **$51.00** (Goodlabs) / **$62.10** (CalaDX) | **$105.00** (Goodlabs) / **$107.10** (CalaDX) | [Compare](https://unfinity.co/panels/metabolic-hba1c?utm_source=github) |
+| **Full Thyroid, Iron & Fatigue (10 markers)** | $153.90 | $432.00 | **$88.00** (Goodlabs) / **$144.90** (CalaDX) | **$204.00** (Goodlabs) / **$219.60** (CalaDX) | [Compare](https://unfinity.co/panels/thyroid-fatigue?utm_source=github) |
+| **Men's Hormone & TRT Baseline (9 markers)** | $184.11 | $373.00 | **$142.00** (Goodlabs Labcorp) / **$198.00** (Marek Quest) | **$231.00** (Goodlabs) | [Compare](https://unfinity.co/panels/mens-hormone-baseline?utm_source=github) |
+| **Women's Hormone & Thyroid Baseline (9 markers)** | $156.92 | $378.00 | **$88.00** (Goodlabs) / **$137.70** (CalaDX) | **$277.00** (Goodlabs) / **$287.10** (CalaDX) | [Compare](https://unfinity.co/panels/womens-hormone-baseline?utm_source=github) |
 
 - Need a 50-state physician Labcorp referral (including NY, NJ, and RI) or want to bill insurance? [DrHouse online lab test referrals](https://unfinity.co/providers/drhouse?utm_source=github) ($129 cash visit or insurance copay).
 - Want 100+ comprehensive biomarkers in one draw without an annual subscription? [Vitals Vault Essential ($99 one-time, open states)](https://unfinity.co/providers/vitals-vault?utm_source=github) vs. [Superpower ($199/yr)](https://unfinity.co/providers/superpower?utm_source=github) vs. [Function Health ($365/yr)](https://unfinity.co/providers/function-health?utm_source=github).
@@ -110,7 +111,7 @@ For a PDF, direct the reader to **Price a lab order PDF** in the [calculator](ht
 
 For a New York resident ordering ApoB, Lp(a), hs-CRP, HbA1c, Fasting Insulin, Lipid Panel, and Omega-3 Index:
 - **Superpower NY:** $399/yr ($199 membership + $200 NY compliance surcharge)
-- **Function Health NY:** $415/yr ($365 membership + $50 NY/NJ surcharge)
+- **Function Health NY:** $615/yr ($365 membership + $250 NY/NJ state compliance surcharge)
 - **Unfinity 2-Order Local NY Split:** CalaDX BioReference draw ($153.00 for 6 tests) + empowerDX mailed Omega-3 Index kit ($99.00, NY-eligible) = **$252.00 all-in**, saving **$147/yr** vs. Superpower NY with no annual membership.
 
 ## Connect in Claude Desktop, Cursor, or Any Streamable HTTP MCP Client
