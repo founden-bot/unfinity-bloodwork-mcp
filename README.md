@@ -12,15 +12,15 @@ Download the live-verified datasets: [`data/january-2027-panels-by-state.csv`](.
 | :--- | :---: | :---: | :---: | :--- |
 | New Year Baseline + ApoB | 8 | $68.00 | $148.50 | [Compare all labs](https://unfinity.co/panels/new-year-baseline?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
 | Longevity & Heart Core | 12 | $111.00 | $170.10 | [Compare all labs](https://unfinity.co/panels/longevity-core?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
-| Men's Hormone & TRT Baseline | 9 | $142.00 | $231.00 | [Compare all labs](https://unfinity.co/panels/mens-hormone-baseline?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
+| Men's Hormone & TRT Baseline | 9 | $65.00 | $210.60 | [Compare all labs](https://unfinity.co/panels/mens-hormone-baseline?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
 | Metabolic & Pre-GLP-1 | 7 | $51.00 | $105.00 | [Compare all labs](https://unfinity.co/panels/metabolic-hba1c?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
 | Full Thyroid, Iron & Fatigue | 10 | $88.00 | $204.00 | [Compare all labs](https://unfinity.co/panels/thyroid-fatigue?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
 | ApoB, Lp(a) & Heart Risk | 5 | $67.00 | $88.00 | [Compare all labs](https://unfinity.co/panels/apob-heart?utm_source=github&utm_medium=referral&utm_campaign=baseline_panels_2027) |
 | Hair Loss & Shedding Baseline | 8 | $112.00 | $226.80 | [Customize basket](https://unfinity.co/calculator?preset=hair-loss-baseline) |
 | Peptide & IGF-1 Baseline | 7 | $73.00 | $115.20 | [Customize basket](https://unfinity.co/calculator?preset=peptide-baseline) |
-| Fertility & IVF Baseline | 8 | $112.00 | $239.00 | [Customize basket](https://unfinity.co/calculator?preset=ivf-fertility-baseline) |
-| Perimenopause & Menopause HRT | 9 | $98.00 | $243.00 | [Customize basket](https://unfinity.co/calculator?preset=menopause-baseline) |
-| ED, Hormone & Metabolic | 8 | $83.00 | $185.00 | [Customize basket](https://unfinity.co/calculator?preset=ed-hormone-baseline) |
+| Fertility & IVF Baseline | 8 | $89.00 | $239.00 | [Customize basket](https://unfinity.co/calculator?preset=ivf-fertility-baseline) |
+| Perimenopause & Menopause HRT | 9 | $75.00 | $243.00 | [Customize basket](https://unfinity.co/calculator?preset=menopause-baseline) |
+| ED, Hormone & Metabolic | 8 | $66.00 | $185.00 | [Customize basket](https://unfinity.co/calculator?preset=ed-hormone-baseline) |
 
 ## Check a lab order PDF
 
@@ -43,6 +43,9 @@ For a scan or a paper form, [enter lab numbers by hand](https://unfinity.co/lab-
 - **Interactive Basket Matcher (paste a doctor's lab list or CPT codes):** https://unfinity.co/calculator
 - **Live Price Comparison Board:** https://unfinity.co
 - **Official MCP Registry (`co.unfinity/bloodwork-prices`):** https://registry.modelcontextprotocol.io/v0/servers?search=co.unfinity/bloodwork-prices
+- **Cursor Plugin Marketplace (Live):** https://cursor.com/marketplace/cursor/unfinity
+- **January 2027 Hormone/TRT, Thyroid & HSA/FSA Open Guide:** https://founden-bot.github.io/unfinity-bloodwork-mcp/jan-2027-hormone-thyroid-hsa-bloodwork.html
+- **Curated 2027 US Cash Blood Work Index (Are.na):** https://www.are.na/unfinity-index/2027-us-cash-pay-blood-work-draw-fee-price-index-quest-labcorp-bioreference
 - **Glama Verified MCP Connector:** https://glama.ai/mcp/connectors/co.unfinity/unfinity-us-cash-blood-work-prices-and-basket-matcher
 - **Specialty Biomarker Cash Prices (Jan 2, 2027 verified):** [Lp(a) from $27](https://unfinity.co/tests/lpa) · [ApoB from $24](https://unfinity.co/tests/apob) · [hs-CRP from $21](https://unfinity.co/tests/hs-crp) · [TSH from $17](https://unfinity.co/tests/tsh) · [Free T4 from $18](https://unfinity.co/tests/free-t4) · [Free T3 from $22](https://unfinity.co/tests/free-t3) · [Total Testosterone from $23](https://unfinity.co/tests/total-testosterone)
 - **Remote MCP Endpoint (Streamable HTTP, no API key):** `https://unfinity.co/api/mcp`
