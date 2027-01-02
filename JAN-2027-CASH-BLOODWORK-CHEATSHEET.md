@@ -1,6 +1,6 @@
 # January 2027 US Cash-Pay Blood Work & At-Home Kit Price Cheat Sheet
 
-Updated **January 1, 2027** (verified Dec 31, 2026 - Jan 1, 2027) across **82 biomarkers & panels**, **20 US cash-pay labs**, and **505 all-in quotes** (every mandatory draw, collection, and physician fee included).
+Updated **January 2, 2027** (verified Dec 31, 2026 - Jan 1, 2027) across **82 biomarkers & panels**, **20 US cash-pay labs**, and **505 all-in quotes** (every mandatory draw, collection, and physician fee included).
 
 Live interactive calculator, state rules (NY, NJ, RI, WY, HI), and keyless MCP server: **[unfinity.co](https://unfinity.co)** | **[/panels](https://unfinity.co/panels)** | **[/cheapest/at-home-blood-test](https://unfinity.co/cheapest/at-home-blood-test)** | **[/calculator](https://unfinity.co/calculator)**
 
@@ -31,20 +31,42 @@ Every all-in total below includes mandatory per-order blood-draw and physician f
 | Men's Hormone & TRT Baseline | 9 | $142.00 (Goodlabs) / $371.00 (Private MD Labs) vs $493 Labcorp | $231.00 (Goodlabs) or 50-state MD referral | 50-state MD Labcorp order (DrHouse $129) | [Compare](https://unfinity.co/panels/mens-hormone-baseline) |
 | Women's Hormone & Thyroid | 9 | $88.00 (Goodlabs) / $137.70 (CalaDX) vs $621 Labcorp | $277.00 (Goodlabs) / $287.10 (CalaDX) | 50-state MD Labcorp order (DrHouse $129) or empowerDX | [Compare](https://unfinity.co/panels/womens-hormone-baseline) |
 
-## 1. 2027 New Year Baseline Blood Panel (8 Markers, All-In TX / Open States)
-Markers: CBC, CMP-14, Lipid Panel, ApoB, HbA1c, Fasting Insulin, TSH, Vitamin D.
+## 1. 2027 New Year Baseline & ApoB Heart Risk Panels Across All Quest/Labcorp Resellers (All-In, Verified Jan 2, 2027)
 
-| US Lab Provider | Markers Covered | Mandatory Order Fee | All-In Total | Effective After 24% HSA | Compare |
-|---|---:|---:|---:|---:|---|
-| **CalaDX** (Quest / BioReference NY & NJ) | 8 / 8 | $0 | **$80.10** | $60.88 | [New Year Baseline](https://unfinity.co/panels/new-year-baseline) |
-| **Vitals Vault Essential** (120+ Quest panel) | 6 / 8* | $0 | **$99.00** | $75.24 | [Vitals Vault](https://unfinity.co/providers/vitals-vault) |
-| **Marek Diagnostics** (Labcorp) | 8 / 8 | $10 | **$117.00** | $88.92 | [Calculator](https://unfinity.co/calculator) |
-| **Own Your Labs** (Labcorp) | 8 / 8 | $6 | **$164.30** | $124.87 | [Calculator](https://unfinity.co/calculator) |
-| **Superpower** (annual membership) | 8 / 8 | $0 | **$199 / yr** | $151.24 | [Function vs Superpower](https://unfinity.co/compare/function-health-vs-superpower) |
-| **Ulta Lab Tests** (Quest; code ULTAHWS20 20% off) | 8 / 8 | $12.95 | **$225.75 list** | $171.57 | [Ulta Lab Tests](https://unfinity.co/providers/ulta-lab-tests) |
-| **Labcorp OnDemand** | 7 / 8 | $0 | **$355.00** | $269.80 | [Quest vs Labcorp](https://unfinity.co/compare/quest-health-vs-labcorp-ondemand) |
-| **Function Health** (annual membership, 2 draws) | 8 / 8 | $0 | **$365 / yr** | $277.40 | [Function Health](https://unfinity.co/providers/function-health) |
-| **Quest Health Direct** | 6 / 8 | $6 | **$462.00** | $351.12 | [Baseline Panels](https://unfinity.co/panels) |
+Every total below is computed from Unfinity's live SSOT calculator (`apps/shared/data/bloodwork/calculator.ts`) and includes the mandatory per-order draw or physician fee paid once per cart:
+
+### Mandatory Per-Order Draw & Physician Fees (Jan 2027)
+- **$0 separate fee**: CalaDX (Quest, Labcorp, plus BioReference in NY/NJ; 10% off auto-applied with `UNFINITY` + $9 off each added item), Private MD Labs (Quest/Labcorp), Labcorp OnDemand (Labcorp direct), HealthLabs (Quest/Labcorp), Vitals Vault (Quest one-time panels).
+- **$6 per order**: Quest Health (Quest direct physician fee), Walk-In Lab (physician order fee), Own Your Labs (Labcorp draw fee; excludes NY, NJ, RI, MA, MD).
+- **$10 to $18 per order**: Marek Diagnostics ($10 Quest fee, waived over $199), Goodlabs ($12 Quest, $11 Labcorp, $8 BioReference in NY/NJ), Ulta Lab Tests ($12.95 Quest collection fee; excludes NY, NJ, RI, WY), Jason Health ($18 Quest collection fee).
+
+### 8-Marker New Year Baseline + ApoB (CBC, CMP-14, Lipid Panel, ApoB, HbA1c, Fasting Insulin, TSH, Vitamin D) - Open States (TX)
+| US Lab Provider | Network | Mandatory Order Fee | Tests Subtotal | All-In Total | Effective After 24% HSA | Compare |
+|---|---|---:|---:|---:|---:|---|
+| **Goodlabs** | Quest / Labcorp | $12.00 | $56.00 | **$68.00** | $51.68 | [Calculator](https://unfinity.co/calculator) |
+| **CalaDX** (auto code `UNFINITY`) | Quest / Labcorp | $0.00 | $80.10 | **$80.10** | $60.88 | [New Year Baseline](https://unfinity.co/panels/new-year-baseline) |
+| **Marek Diagnostics** | Quest | $10.00 | $95.00 | **$105.00** | $79.80 | [Calculator](https://unfinity.co/calculator) |
+| **Jason Health** | Quest | $18.00 | $120.00 | **$138.00** | $104.88 | [Calculator](https://unfinity.co/calculator) |
+| **Own Your Labs** | Labcorp | $6.00 | $158.30 | **$164.30** | $124.87 | [Calculator](https://unfinity.co/calculator) |
+| **Superpower** (annual membership, 100+ markers) | Quest | $0.00 | $199.00 | **$199.00 / yr** | $151.24 | [Function vs Superpower](https://unfinity.co/compare/function-health-vs-superpower) |
+| **Ulta Lab Tests** | Quest | $12.95 | $226.60 | **$239.55** | $182.06 | [CalaDX vs Ulta](https://unfinity.co/compare/caladx-vs-ulta-lab-tests) |
+| **HealthLabs** | Quest / Labcorp | $0.00 | $275.00 | **$275.00** | $209.00 | [Panels Hub](https://unfinity.co/panels) |
+| **Walk-In Lab** | National CLIA | $6.00 | $298.00 | **$304.00** | $231.04 | [Ulta vs Walk-In Lab](https://unfinity.co/compare/ulta-lab-tests-vs-walk-in-lab) |
+| **Mito Health** ($99/yr + Core Panel) | Quest | $15.00 | $296.59 | **$311.59** | $236.81 | [Panels Hub](https://unfinity.co/panels) |
+| **Function Health** (160+ tests, 2 draws/yr) | Quest | $0.00 | $365.00 | **$365.00 / yr** | $277.40 | [Function vs Superpower](https://unfinity.co/compare/function-health-vs-superpower) |
+| **Private MD Labs** | Quest / Labcorp | $0.00 | $456.00 | **$456.00** | $346.56 | [Private MD vs Ulta](https://unfinity.co/compare/private-md-labs-vs-ulta-lab-tests) |
+
+### 5-Marker ApoB, Lp(a) & Heart Risk (Lipid Panel, ApoB, Lp(a), hs-CRP, Homocysteine) - Open States (TX)
+| US Lab Provider | Network | Mandatory Order Fee | All-In Total | Compare |
+|---|---|---:|---:|---|
+| **Goodlabs** | Quest / Labcorp | $12.00 | **$67.00** | [ApoB & Heart Panel](https://unfinity.co/panels/apob-heart) |
+| **CalaDX** | Quest / Labcorp | $0.00 | **$90.90** | [ApoB & Heart Panel](https://unfinity.co/panels/apob-heart) |
+| **Marek Diagnostics** | Quest | $10.00 | **$110.45** | [ApoB & Heart Panel](https://unfinity.co/panels/apob-heart) |
+| **Own Your Labs** | Labcorp | $6.00 | **$176.50** | [ApoB & Heart Panel](https://unfinity.co/panels/apob-heart) |
+| **Ulta Lab Tests** | Quest | $12.95 | **$180.70** | [ApoB & Heart Panel](https://unfinity.co/panels/apob-heart) |
+| **Labcorp OnDemand** | Labcorp (Direct) | $0.00 | **$248.00** | [Quest vs Labcorp](https://unfinity.co/compare/quest-health-vs-labcorp-ondemand) |
+| **Walk-In Lab** | National CLIA | $6.00 | **$260.00** | [Ulta vs Walk-In Lab](https://unfinity.co/compare/ulta-lab-tests-vs-walk-in-lab) |
+| **Quest Health** | Quest (Direct) | $6.00 | **$296.00** | [Quest vs Labcorp](https://unfinity.co/compare/quest-health-vs-labcorp-ondemand) |
 
 ## 2. Cheapest At-Home CLIA Blood Test Kits ($0 Draw Fee, 2027)
 Full comparison: **[unfinity.co/cheapest/at-home-blood-test](https://unfinity.co/cheapest/at-home-blood-test)** | **[myLAB Box vs Everlywell](https://unfinity.co/compare/mylab-box-vs-everlywell)** | **[empowerDX vs Everlywell](https://unfinity.co/compare/empowerdx-vs-everlywell)** | **[Everlywell vs Ulta](https://unfinity.co/compare/everlywell-vs-ulta-lab-tests)**
