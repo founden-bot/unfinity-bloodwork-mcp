@@ -44,7 +44,9 @@ For a scan or a paper form, [enter lab numbers by hand](https://unfinity.co/lab-
 - **Live Price Comparison Board:** https://unfinity.co
 - **Official MCP Registry (`co.unfinity/bloodwork-prices`):** https://registry.modelcontextprotocol.io/v0/servers?search=co.unfinity/bloodwork-prices
 - **Glama Verified MCP Connector:** https://glama.ai/mcp/connectors/co.unfinity/unfinity-us-cash-blood-work-prices-and-basket-matcher
+- **Specialty Biomarker Cash Prices (Jan 2, 2027 verified):** [Lp(a) from $27](https://unfinity.co/tests/lpa) · [ApoB from $24](https://unfinity.co/tests/apob) · [hs-CRP from $21](https://unfinity.co/tests/hs-crp) · [TSH from $17](https://unfinity.co/tests/tsh) · [Free T4 from $18](https://unfinity.co/tests/free-t4) · [Free T3 from $22](https://unfinity.co/tests/free-t3) · [Total Testosterone from $23](https://unfinity.co/tests/total-testosterone)
 - **Remote MCP Endpoint (Streamable HTTP, no API key):** `https://unfinity.co/api/mcp`
+- **A2A v0.3 JSON-RPC Endpoint & Agent Card (keyless, Grade A):** `https://unfinity.co/api/a2a` · https://unfinity.co/.well-known/agent-card.json
 - **Public REST API (keyless, CORS `*`):** `https://unfinity.co/api/v1/baseline-panels` · `https://unfinity.co/api/v1/prices` · `https://unfinity.co/api/v1/sellers`
 - **OpenAPI 3.1 Spec:** https://unfinity.co/openapi.json
 - **Open 2027 JSON Price Feed (CC BY 4.0):** https://unfinity.co/jan-2027-bloodwork-prices.json
