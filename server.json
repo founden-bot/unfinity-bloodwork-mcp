@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.unfinity/bloodwork-prices",
-  "title": "Unfinity: US Cash Blood Work Prices, Jan 2027 Baseline Panels & Basket Matcher",
-  "description": "Compare 2027 US cash-pay blood test prices across 82 biomarkers & panels and 19 US labs (including ApoB, Lp(a), hormone, thyroid, metabolic, longevity panels, NY/NJ/RI rules, and CPT code Medicare CLFS benchmarks).",
+  "title": "Unfinity: US Cash Blood Work Prices, 2027 Panels & Basket Matcher",
+  "description": "Compare 2027 US cash-pay blood test prices across 82 biomarkers, 24 US labs, 14 read-only tools, draw fees, NY/NJ/RI rules, and InsideTracker/Function Health break-even math.",
   "repository": {
     "url": "https://github.com/founden-bot/unfinity-bloodwork-mcp",
     "source": "github"
   },
-  "version": "1.1.0",
-  "websiteUrl": "https://unfinity.co/without-insurance",
+  "version": "2.6.0",
+  "websiteUrl": "https://unfinity.co/calculator",
   "remotes": [
     {
       "type": "streamable-http",
