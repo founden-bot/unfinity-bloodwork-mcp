@@ -232,6 +232,19 @@ Compare eligible cash-pay immunity titers (MMR IgG, Varicella IgG, quantitative 
 - **Uneed Product Launch Listing:** https://www.uneed.best/tool/unfinity
 - **Free Duplicable Notion Template (2027 US Blood Work Tracker, Cash Price & Draw-Fee Planner):** https://probable-bosworth-eda.notion.site/2027-US-Blood-Work-Tracker-Cash-Price-Draw-Fee-Planner-Quest-Labcorp-BioReference-449a865434378057a3c8c9e2d5dc1d78
 
+## January 2027 Verified US Blood Work Promo Codes (All-In With Draw Fees)
+Verified Jan 2, 2027 from live US lab storefronts ([full live deals & calculator on unfinity.co/prices/deals](https://unfinity.co/prices/deals?utm_source=github&utm_medium=readme&utm_campaign=jan2027_codes) | [HTML guide](https://founden-bot.github.io/unfinity-bloodwork-mcp/january-2027-blood-test-promo-codes.html) | [CSV](./data/january-2027-verified-lab-promo-codes.csv)):
+
+| US Lab | Code | Discount | Mandatory Draw/Order Fee | Coverage |
+| :--- | :--- | :--- | :--- | :--- |
+| **Geviti Plus** | `MORELIFENOW25` | 25% off ($1,146.75/yr vs $1,529/yr) | $0 separate draw fee | 47 states incl. NY & NJ |
+| **Walk-In Lab** | `HOLIDAY20` | 20% off (ends Jan 4, 3:00 AM EST) | $6.00 order fee | 47 states (excl. NY, NJ, RI) |
+| **Ulta Lab Tests** | `ULTAHWS20` | 20% off eligible tests | $12.95 collection fee | 46 states (excl. NY, NJ, RI, WY) |
+| **Private MD Labs** | `OMEGA934` | 15% off Quest & Labcorp orders | $0 separate draw fee | 46 states (excl. NY, NJ, RI, HI) |
+| **CalaDX** | `UNFINITY` | 10% off entire order (no exclusions) | $0 separate draw fee | 48 states incl. NY & NJ |
+| **myLAB Box** | `GO10` | 10% off at-home kits | $0 draw fee + free shipping | 49 states incl. NJ & RI |
+| **YorkTest US** | `ALLERGY` | 10% off IgE allergy blood tests | $0 draw fee | 49 states incl. NJ & RI |
+
 ## January 2027 Deductible Reset & Longevity Panel Showdowns (New in v2.8.0)
 
 - **Interactive Deductible-vs-Cash Builder:** [unfinity.co/deductible-reset](https://unfinity.co/deductible-reset) (`GET https://unfinity.co/api/v1/deductible-compare`) | [GitHub Pages Guide](https://founden-bot.github.io/unfinity-bloodwork-mcp/deductible-reset-2027-blood-work-guide.html)
