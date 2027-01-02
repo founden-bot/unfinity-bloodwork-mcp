@@ -28,8 +28,8 @@ Every all-in total below includes mandatory per-order blood-draw and physician f
 | ApoB, Lp(a) & Heart Risk | 5 | $67.00 (Goodlabs) / $90.90 (CalaDX) vs $296 Quest | $88.00 (Goodlabs) / $96.30 (CalaDX) | 50-state MD Labcorp order (DrHouse $129) | [Compare](https://unfinity.co/panels/apob-heart) |
 | Metabolic, HbA1c & Insulin | 7 | $51.00 (Goodlabs) / $62.10 (CalaDX) | $105.00 (Goodlabs) / $107.10 (CalaDX) | 50-state MD Labcorp order (DrHouse $129) or empowerDX | [Compare](https://unfinity.co/panels/metabolic-hba1c) |
 | Full Thyroid, Iron & Fatigue | 10 | $88.00 (Goodlabs) / $144.90 (CalaDX) vs $432 Quest | $204.00 (Goodlabs) / $219.60 (CalaDX) | 50-state MD Labcorp order (DrHouse $129) or empowerDX | [Compare](https://unfinity.co/panels/thyroid-fatigue) |
-| Men's Hormone & TRT Baseline | 9 | $142.00 (Goodlabs) / $371.00 (Private MD Labs) vs $493 Labcorp | $231.00 (Goodlabs) or 50-state MD referral | 50-state MD Labcorp order (DrHouse $129) | [Compare](https://unfinity.co/panels/mens-hormone-baseline) |
-| Women's Hormone & Thyroid | 9 | $88.00 (Goodlabs) / $137.70 (CalaDX) vs $621 Labcorp | $277.00 (Goodlabs) / $287.10 (CalaDX) | 50-state MD Labcorp order (DrHouse $129) or empowerDX | [Compare](https://unfinity.co/panels/womens-hormone-baseline) |
+| Men's Hormone & TRT Baseline | 9 | $65.00 (Goodlabs) / $137.70-$210.60 (CalaDX) vs $493 Labcorp | $210.60 (CalaDX) or 50-state MD referral | 50-state MD Labcorp order (DrHouse $129) | [Compare](https://unfinity.co/panels/mens-hormone-baseline) |
+| Women's Hormone & Thyroid | 9 | $75.00 (Goodlabs) / $137.70 (CalaDX) vs $621 Labcorp | $243.00 (Goodlabs) / $287.10 (CalaDX) | 50-state MD Labcorp order (DrHouse $129) or empowerDX | [Compare](https://unfinity.co/panels/womens-hormone-baseline) |
 
 ## 1. 2027 New Year Baseline & ApoB Heart Risk Panels Across All Quest/Labcorp Resellers (All-In, Verified Jan 2, 2027)
 
