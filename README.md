@@ -213,3 +213,15 @@ Compare eligible cash-pay immunity titers (MMR IgG, Varicella IgG, quantitative 
   - [`data/us-immunity-titers-tb-cash-2027.csv`](data/us-immunity-titers-tb-cash-2027.csv) (32 verified cash-pay offers with base prices, order fees, lab networks, numeric vs words-only report evidence, and sample PDF links)
   - [`data/us-clinical-program-checklists-2027.csv`](data/us-clinical-program-checklists-2027.csv) (7 primary-source `.edu` clinical placement checklists with numeric format requirements, deadlines, campus clinic subtotals, and official source links)
 - **Remote MCP Tool (`https://unfinity.co/api/mcp`):** `compare_placement_labs` (resolves format before price, flags Labcorp OnDemand words-only varicella mismatches, retains program numeric rules, and suppresses independent quotes when a school assigns the lab).
+
+## January 2, 2027 Verified Guides, Mirrors & AI Registries
+
+- **Lp(a), ApoB, Mandatory Draw Fees & Function Health vs Superpower vs Vitals Vault Break-Even Guide (GitHub Pages):** https://founden-bot.github.io/unfinity-bloodwork-mcp/lpa-apob-function-health-2027.html
+- **SlideShare 3-Page Branded PDF Price Guide (Jan 2027):** https://www.slideshare.net/slideshow/2027-us-self-pay-blood-work-mandatory-draw-fee-price-guide-lp-a-apob-baseline-panels/289744561
+- **Hashnode Engineering Deep-Dive (Keyless Streamable HTTP MCP Server):** https://unfinityco.hashnode.dev/building-a-keyless-streamable-http-mcp-server-for-us-clinical-lab-biomarker-data
+- **Kaggle Public CC BY 4.0 Dataset (4 CSVs):** https://www.kaggle.com/datasets/unfinityco/us-cash-blood-work-and-lab-panel-prices-jan-2027
+- **Figshare Permanent CC BY 4.0 DOI:** https://doi.org/10.6084/m9.figshare.35537110
+- **A2A v0.3 Registry Listing (Grade A 100/100 AgentCard):** https://www.a2a-registry.org/agent/co.unfinity.unfinity
+- **Official MCP Registry (`co.unfinity/bloodwork-prices`) & Glama Catalog:** https://glama.ai/mcp/servers/@founden-bot/unfinity-bloodwork-mcp
+- **Uneed Product Launch Listing:** https://www.uneed.best/tool/unfinity
+
