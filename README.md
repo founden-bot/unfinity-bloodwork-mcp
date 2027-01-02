@@ -245,6 +245,10 @@ Verified Jan 2, 2027 from live US lab storefronts ([full live deals & calculator
 | **myLAB Box** | `GO10` | 10% off at-home kits | $0 draw fee + free shipping | 49 states incl. NJ & RI |
 | **YorkTest US** | `ALLERGY` | 10% off IgE allergy blood tests | $0 draw fee | 49 states incl. NJ & RI |
 
+### New January 2, 2027 Guides & Open Datasets (v2.8.2)
+- **NY, NJ & RI Surcharge-Free Cash Blood Work Guide:** [GitHub Pages](https://founden-bot.github.io/unfinity-bloodwork-mcp/ny-nj-ri-blood-work-2027.html) | [RPubs Visual Audit](https://rpubs.com/unfinity/ny-nj-ri-blood-work-without-surcharges-2027)
+- **Verified January 2027 US Lab Promo Codes & Draw-Fee Audit:** [GitHub Pages](https://founden-bot.github.io/unfinity-bloodwork-mcp/january-2027-blood-test-promo-codes.html) | [RPubs Visual Audit](https://rpubs.com/unfinity/january-2027-blood-test-promo-codes) | [OpenML CC BY 4.0 Dataset #48817](https://www.openml.org/d/48817)
+
 ## January 2027 Deductible Reset & Longevity Panel Showdowns (New in v2.8.0)
 
 - **Interactive Deductible-vs-Cash Builder:** [unfinity.co/deductible-reset](https://unfinity.co/deductible-reset) (`GET https://unfinity.co/api/v1/deductible-compare`) | [GitHub Pages Guide](https://founden-bot.github.io/unfinity-bloodwork-mcp/deductible-reset-2027-blood-work-guide.html)
