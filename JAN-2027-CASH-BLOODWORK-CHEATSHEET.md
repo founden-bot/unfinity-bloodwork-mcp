@@ -107,3 +107,19 @@ Full guide: **[unfinity.co/deductible-reset](https://unfinity.co/deductible-rese
   - [Ways2Well vs Superpower ($499 one-time vs $199/yr membership)](https://unfinity.co/compare/ways2well-vs-superpower)
   - [Everlywell vs Ulta Lab Tests ($49 at-home kits vs Quest walk-in draws)](https://unfinity.co/compare/everlywell-vs-ulta-lab-tests)
 - **Interactive 2027 Panel & Basket Tools:** [2027 Baseline Panels](https://unfinity.co/panels) | [Total-Cost Basket Calculator](https://unfinity.co/calculator) | [At-Home Blood Test Kits](https://unfinity.co/cheapest/at-home-blood-test) | [Remote MCP (`https://unfinity.co/api/mcp`)](https://unfinity.co/llms-jan-2027.txt)
+
+## Additional January 2027 Visual Reports, Guides & Video Explainers
+
+- **RPubs Interactive HTML Reports (Unfinity Cash Blood Work Price Index):**
+  - [2027 US Cash-Pay Blood Work Price Index (7 Panels TX/NY + ApoB/Lp(a))](https://rpubs.com/unfinity/us-cash-bloodwork-prices-2027)
+  - [InsideTracker ($489/yr) vs Function Health ($365/yr) vs Vitals Vault ($99/yr) Break-Even](https://rpubs.com/unfinity/insidetracker-vs-function-health-vitals-vault-2027)
+  - [Thyroid, Women's Hormone & Men's TRT Cash Blood Work Prices (2027)](https://rpubs.com/unfinity/thyroid-hormone-trt-bloodwork-prices-2027)
+  - [How to Order Your Own Blood Work in NY, NJ, and RI Without Insurance (2027 Rules)](https://rpubs.com/unfinity/ny-nj-ri-self-order-bloodwork-rules-2027)
+- **Long-Form Buyer Guides:**
+  - [2027 Deductible Reset: Why the Exact Same Quest or Labcorp Blood Panel Costs $80 vs $489 (Medium)](https://medium.com/@hello_81777/2027-deductible-reset-why-the-exact-same-quest-or-labcorp-blood-panel-costs-80-vs-489-e06212ddb04f)
+  - [InsideTracker ($489/yr) vs Function Health ($365/yr) vs Direct Cash Blood Panels in 2027 (Medium)](https://medium.com/@hello_81777/insidetracker-489-yr-vs-function-health-365-yr-vs-direct-cash-blood-panels-in-2027-bbc91c5917fc)
+  - [2027 Deductible Reset Blood Work Guide (Substack)](https://unfinityco.substack.com/p/2027-deductible-reset-blood-work)
+- **Short Video Explainers (Vimeo):**
+  - [2027 Deductible Reset Blood Work Without Insurance ($80 vs $489)](https://vimeo.com/1259208947)
+  - [ApoB & Lp(a) Cash Blood Test Prices in 2027 ($90.90 vs $296)](https://vimeo.com/1259209353)
+  - [Ordering Your Own Blood Work in NY, NJ, and RI in 2027](https://vimeo.com/1259209871)
