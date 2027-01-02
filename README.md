@@ -1,5 +1,7 @@
 # Unfinity | Compare US cash prices for blood tests
 
+> **Interactive January 2027 All-In Panel & Draw-Fee Table (GitHub Pages):** [https://founden-bot.github.io/unfinity-bloodwork-mcp/](https://founden-bot.github.io/unfinity-bloodwork-mcp/) | **Live 50-State Comparator:** [unfinity.co/panels](https://unfinity.co/panels) | **Custom Marker Basket:** [unfinity.co/calculator](https://unfinity.co/calculator)
+
 Compare the cost of a new self-pay order in your state. See the tests, lab network and listed fees for one visit. For developers, the read-only MCP server and REST API work without an API key.
 
 ## January 2027 Pre-Treatment & Baseline Blood Panel Totals (All-In Cash)
