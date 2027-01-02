@@ -234,6 +234,7 @@ Compare eligible cash-pay immunity titers (MMR IgG, Varicella IgG, quantitative 
 
 ## January 2027 Verified US Blood Work Promo Codes (All-In With Draw Fees)
 Verified Jan 2, 2027 from live US lab storefronts ([full live deals & calculator on unfinity.co/prices/deals](https://unfinity.co/prices/deals?utm_source=github&utm_medium=readme&utm_campaign=jan2027_codes) | [HTML guide](https://founden-bot.github.io/unfinity-bloodwork-mcp/january-2027-blood-test-promo-codes.html) | [CSV](./data/january-2027-verified-lab-promo-codes.csv)):
+- [2027 Quest vs Labcorp Draw Fees, NY/NJ/RI Rules & Men's TRT / Longevity Panel Cash Prices](https://founden-bot.github.io/unfinity-bloodwork-mcp/quest-vs-labcorp-draw-fees-2027.html) ([RPubs mirror](https://rpubs.com/unfinity/quest-vs-labcorp-draw-fees-trt-2027))
 
 | US Lab | Code | Discount | Mandatory Draw/Order Fee | Coverage |
 | :--- | :--- | :--- | :--- | :--- |
