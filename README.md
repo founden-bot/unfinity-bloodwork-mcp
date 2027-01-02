@@ -237,3 +237,8 @@ Compare eligible cash-pay immunity titers (MMR IgG, Varicella IgG, quantitative 
 - **AI Agent & MCP Discovery Listings (Verified Jan 2, 2027):**
   - **MCPub Registry:** `https://mcpub.dev/mcp` (registered live: `https://unfinity.co/api/mcp`)
   - **A2A Directory:** https://a2a.directory/agents/unfinity-us-cash-blood-work-price-agent
+  - **MCPcmd Directory:** https://www.mcpcmd.com (submitted live Jan 2, 2027)
+  - **AiAgents.Directory:** https://aiagents.directory (submitted Jan 2, 2027)
+  - **RPubs Visual Audit Report #5 (Inline SVG Chart):** https://rpubs.com/unfinity/deductible-reset-geviti-pepti-2027
+  - **Interactive Google Colab Notebook (Deductible Reset API + Geviti/Pepti CSV):** https://colab.research.google.com/github/founden-bot/unfinity-bloodwork-mcp/blob/main/notebooks/2027_deductible_reset_and_longevity_panel_calculator.ipynb
+  - **Longevity Memberships & Deductible Math CSV:** [`data/january-2027-longevity-memberships-and-deductible-math.csv`](./data/january-2027-longevity-memberships-and-deductible-math.csv)
