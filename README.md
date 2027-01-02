@@ -228,3 +228,12 @@ Compare eligible cash-pay immunity titers (MMR IgG, Varicella IgG, quantitative 
 - **Official MCP Registry (`co.unfinity/bloodwork-prices`) & Glama Catalog:** https://glama.ai/mcp/servers/@founden-bot/unfinity-bloodwork-mcp
 - **Uneed Product Launch Listing:** https://www.uneed.best/tool/unfinity
 - **Free Duplicable Notion Template (2027 US Blood Work Tracker, Cash Price & Draw-Fee Planner):** https://probable-bosworth-eda.notion.site/2027-US-Blood-Work-Tracker-Cash-Price-Draw-Fee-Planner-Quest-Labcorp-BioReference-449a865434378057a3c8c9e2d5dc1d78
+
+## January 2027 Deductible Reset & Longevity Panel Showdowns (New in v2.8.0)
+
+- **Interactive Deductible-vs-Cash Builder:** [unfinity.co/deductible-reset](https://unfinity.co/deductible-reset) (`GET https://unfinity.co/api/v1/deductible-compare`) | [GitHub Pages Guide](https://founden-bot.github.io/unfinity-bloodwork-mcp/deductible-reset-2027-blood-work-guide.html)
+- **Geviti Plus ($1,529/yr; $1,146.75/yr w/ code `MORELIFENOW25`, 47 states incl. NY/NJ) vs Function Health ($365/yr; ~$615 NY/NJ) vs Superpower ($199/yr; $399 NY/NJ):** [unfinity.co/compare/geviti-vs-function-health](https://unfinity.co/compare/geviti-vs-function-health) | [unfinity.co/compare/geviti-vs-superpower](https://unfinity.co/compare/geviti-vs-superpower) | [GitHub Pages Comparison](https://founden-bot.github.io/unfinity-bloodwork-mcp/geviti-pepti-longevity-panels-2027.html)
+- **Pepti At-Home Blood Panels ($149 one-time, $0 draw fee, 49 states + DC incl. NY, NJ & RI) vs Everlywell & Arsynl Rx:** [unfinity.co/compare/pepti-vs-everlywell](https://unfinity.co/compare/pepti-vs-everlywell) | [unfinity.co/compare/pepti-vs-arsynl-rx](https://unfinity.co/compare/pepti-vs-arsynl-rx)
+- **AI Agent & MCP Discovery Listings (Verified Jan 2, 2027):**
+  - **MCPub Registry:** `https://mcpub.dev/mcp` (registered live: `https://unfinity.co/api/mcp`)
+  - **A2A Directory:** https://a2a.directory/agents/unfinity-us-cash-blood-work-price-agent
