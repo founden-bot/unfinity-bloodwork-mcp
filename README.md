@@ -224,4 +224,4 @@ Compare eligible cash-pay immunity titers (MMR IgG, Varicella IgG, quantitative 
 - **A2A v0.3 Registry Listing (Grade A 100/100 AgentCard):** https://www.a2a-registry.org/agent/co.unfinity.unfinity
 - **Official MCP Registry (`co.unfinity/bloodwork-prices`) & Glama Catalog:** https://glama.ai/mcp/servers/@founden-bot/unfinity-bloodwork-mcp
 - **Uneed Product Launch Listing:** https://www.uneed.best/tool/unfinity
-
+- **Free Duplicable Notion Template (2027 US Blood Work Tracker, Cash Price & Draw-Fee Planner):** https://probable-bosworth-eda.notion.site/2027-US-Blood-Work-Tracker-Cash-Price-Draw-Fee-Planner-Quest-Labcorp-BioReference-449a865434378057a3c8c9e2d5dc1d78
