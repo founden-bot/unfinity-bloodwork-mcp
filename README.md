@@ -243,3 +243,4 @@ Compare eligible cash-pay immunity titers (MMR IgG, Varicella IgG, quantitative 
   - **Interactive Google Colab Notebook (Deductible Reset API + Geviti/Pepti CSV):** https://colab.research.google.com/github/founden-bot/unfinity-bloodwork-mcp/blob/main/notebooks/2027_deductible_reset_and_longevity_panel_calculator.ipynb
   - **Longevity Memberships & Deductible Math CSV:** [`data/january-2027-longevity-memberships-and-deductible-math.csv`](./data/january-2027-longevity-memberships-and-deductible-math.csv)
   - **OpenML CC BY 4.0 Dataset (571 Verified Quotes, ID 48796):** https://www.openml.org/d/48796
+  - **OpenML CC BY 4.0 Longevity & At-Home Panel Comparison Dataset (ID 48797):** https://www.openml.org/d/48797
